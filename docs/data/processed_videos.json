@@ -40869,6 +40869,298 @@
         "AMZN": 254.12,
         "GOOGL": 274.96
       }
+    },
+    "VMYAAk3YXxQ": {
+      "channel": "CouchInvestor",
+      "title": "I Just Sold Half of a Long Term Position. Here's Why",
+      "upload_date": "20261129",
+      "url": "https://www.youtube.com/watch?v=VMYAAk3YXxQ",
+      "processed_at": "2026-11-29T18:39:26.496692",
+      "analysis": {
+        "buy_recommendations": [
+          {
+            "ticker": "AMZN",
+            "company_name": "Amazon",
+            "reason": "Stock held support at $245 and is currently trading around $254. The creator notes it is still doing well and has held key support levels, with next resistance just $1 above current price, suggesting limited downside risk. Amazon remains a core holding in the portfolio.",
+            "when_to_buy": "Current levels around $254, above $245 support",
+            "target_price": "Next resistance approximately $255",
+            "cautions": null
+          },
+          {
+            "ticker": "AMD",
+            "company_name": "Advanced Micro Devices",
+            "reason": "Stock saw nice rebound and is trading around $424. The creator identifies a buy zone between $395-$430, suggesting this is an attractive entry range. AMD is positioned to benefit substantially if market sentiment flips toward AI story given its exposure to AI infrastructure.",
+            "when_to_buy": "Buy zone between $395-$430",
+            "target_price": "Major resistance at $553",
+            "cautions": "Creator noted could have added more under $400 but chose not to, suggesting some caution on timing before it moves significantly higher."
+          },
+          {
+            "ticker": "GOOGL",
+            "company_name": "Alphabet Inc.",
+            "reason": "Google is trading above the $268 floor support level and the creator added Google as a new position. Creator believes Google is undervalued and positioned to benefit substantially from AI market sentiment shift. It's identified as a beaten-down name that could appreciate significantly faster than more stable positions like DLO when market sentiment improves.",
+            "when_to_buy": "Above $268 support level, creator recently added new position",
+            "target_price": "Next resistance at $322",
+            "cautions": "Still in recovery phase after recent weakness."
+          },
+          {
+            "ticker": "META",
+            "company_name": "Meta Platforms",
+            "reason": "Meta closed the week at $628 with nice rebound. Creator states: 'I do still think it's undervalued. We are in an area where we would like to form a base. Still, in my opinion, quite a good buy going forward.' Meta is now number three in the portfolio and is positioned to appreciate substantially faster than slower-growth names when AI sentiment improves, making it a core holding for long-term investors.",
+            "when_to_buy": "Current levels around $628",
+            "target_price": "Next resistance at $676",
+            "cautions": "Still forming a base after recent drawdown, but creator considers it undervalued at current levels."
+          },
+          {
+            "ticker": "NEBS",
+            "company_name": "Nebulon Inc.",
+            "reason": "Nebus is a beaten-down name that reclaimed floor area at $85.39 and is still in buy zone. Creator indicates this is extremely undervalued given AI infrastructure tailwinds and positions it as one of the names that could appreciate 'substantially and substantially faster' when market flips on AI sentiment. It's the number one position in the portfolio.",
+            "when_to_buy": "Buy zone, with floor at $85.39",
+            "target_price": "First resistance at $110; big resistance at $181",
+            "cautions": "Still a beaten-down name with significant downside risk; long way to go to major resistance levels."
+          },
+          {
+            "ticker": "SOFI",
+            "company_name": "SoFi Technologies",
+            "reason": "SoFi is now number two position in portfolio at $13.37. Creator believes it is undervalued and positioned as a beaten-down name that could appreciate substantially faster than defensive positions when market sentiment improves. It's part of the core concentrated bets on higher-conviction undervalued names.",
+            "when_to_buy": "Buy zone, with floor at $12",
+            "target_price": "Resistance at $15.80",
+            "cautions": "Still trading near floor, suggesting it could move lower in adverse market conditions."
+          },
+          {
+            "ticker": "BRCM",
+            "company_name": "Broadcom",
+            "reason": "Broadcom floor sits at $300, closed week at $312, and is still in the buy zone. Creator states 'valuation wise I still believe this is one that is mispriced.' As a semiconductor company benefiting from AI infrastructure buildout and capex cycles, Broadcom is positioned to appreciate substantially when sentiment improves. It's identified as an addition candidate for deploying cash into beaten-down names.",
+            "when_to_buy": "Buy zone around $312; creator considered adding before earnings report",
+            "target_price": "Resistance at $342",
+            "cautions": "Company has not yet reported quarterly earnings, adding execution risk. Creator noted adding before earnings is a riskier move."
+          },
+          {
+            "ticker": "MRVL",
+            "company_name": "Marvell Technology",
+            "reason": "Marvell is identified as 'probably the most important ones for us in this whole AI semiconductor buildout' and will report earnings Tuesday before the open. Creator has added Marvell to the copyable portfolio, indicating conviction in the name as beneficiary of AI infrastructure spending and capex cycles.",
+            "when_to_buy": "Creator added as new position; earnings coming Tuesday before open",
+            "target_price": null,
+            "cautions": "Earnings imminent (Tuesday before open) creates near-term volatility and uncertainty."
+          },
+          {
+            "ticker": "SNWD",
+            "company_name": "Snowflake",
+            "reason": "Snowflake is identified as one of the most important earnings reports coming (Wednesday after close). Creator considers it part of the AI software buildout story. As a data platform, it benefits from increased AI workloads and enterprise spending on AI infrastructure.",
+            "when_to_buy": "Earnings coming Wednesday after close",
+            "target_price": null,
+            "cautions": "Earnings imminent creates near-term volatility. Creator did not provide specific technical levels or conviction ratings."
+          },
+          {
+            "ticker": "CRM",
+            "company_name": "Salesforce",
+            "reason": "Salesforce is identified as one of the most important earnings reports (Wednesday after close). As enterprise software platform benefiting from AI integration, it represents software/IT services names that creator notes are trading at higher multiples than pure AI names, suggesting better valuation. Benefits from broad AI adoption across enterprises.",
+            "when_to_buy": "Earnings coming Wednesday after close",
+            "target_price": null,
+            "cautions": "Earnings imminent creates near-term volatility. Creator views software as already commanding higher multiples than AI infrastructure names, suggesting valuations are less extreme."
+          },
+          {
+            "ticker": "MU",
+            "company_name": "Micron Technology",
+            "reason": "Creator provides detailed bullish analysis: Micron is the only US-based HBM maker, critical for AI infrastructure buildout. Despite 47% drawdown, stock is up 104% YTD. Valuation metrics are extremely attractive: PE 3.7x, price-to-FCF 5.2x, trailing PE 8.7x. Expected earnings growth: 362% YoY this quarter, then 185%, 75.5%, 42.3%, 28.3%. Free cash flow expected to grow 141% in fiscal 27, then 22% in fiscal 28. Market cap of $728B with potential to reach $1 trillion represents significant upside. Creator states: 'even if let's say it goes back to a trillion, I think the returns there are very very attractive.' Will report within 2-3 weeks, providing near-term catalyst.",
+            "when_to_buy": "Current levels offering attractive entry; creator considered adding before earnings but chose to wait",
+            "target_price": "Upside to $1 trillion market cap (from $728B currently) suggested as achievable",
+            "cautions": "Creator noted adding before earnings is riskier; stock could drop further post-earnings if numbers disappoint. Expectations for free cash flow growth have already begun declining (fiscal 29 FCF expected to drop 5.8%). This is semiconductor cycle play with earnings execution risk."
+          },
+          {
+            "ticker": "SKX",
+            "company_name": "SK Hynix",
+            "reason": "Creator identifies SK Hynix as major HBM and NAND memory player with very low 2027 valuation (trading at approximately 1x 2027 earnings). As primary supplier of HBM for AI chips alongside ownership stake in Kioxia (NAND), it provides leveraged exposure to AI infrastructure capex boom. Benefits from accelerating HBM demand from AI labs. Situational Awareness letter suggests memory names are significantly undervalued relative to future earnings.",
+            "when_to_buy": "Current valuation levels representing 1x 2027 earnings",
+            "target_price": null,
+            "cautions": "Creator is discussing this as comparison to Micron rather than explicit recommendation; also notes owning SK Hynix gives indirect Kioxia exposure through joint venture. International stock with FX and geopolitical risks."
+          },
+          {
+            "ticker": "AXON",
+            "company_name": "Axon Enterprise",
+            "reason": "Axon had a strong week closing at $363 with potential upside. While not explicitly recommended, creator is tracking it as growth name and includes it in portfolio discussion as profitable business benefiting from enterprise modernization trends.",
+            "when_to_buy": "Current levels around $363",
+            "target_price": "Resistance close to $400, then $430",
+            "cautions": "Creator did not provide detailed valuation or conviction analysis for this holding."
+          },
+          {
+            "ticker": "UBER",
+            "company_name": "Uber Technologies",
+            "reason": "Uber closed week around $66.60 and doesn't move much. Creator identifies it as profitable business with stable characteristics. Included as holding in portfolio but not highlighted as aggressive buy. Benefits from autonomous vehicle deployment trends accelerating over long term.",
+            "when_to_buy": "Current levels around $66.60",
+            "target_price": "Resistance around $68-69, potentially $70",
+            "cautions": "Limited volatility and movement suggests limited near-term catalyst; creator has not sized this as high-conviction position."
+          },
+          {
+            "ticker": "RKLB",
+            "company_name": "Rocket Lab USA",
+            "reason": "Despite trading at $50 (lower valuations), creator suggests long-term investors may still find value. Notes 'even at 50 is not the cheapest. It's just way less expensive than before.' Potential recovery play if space industry benefits from satellite broadband or government spending.",
+            "when_to_buy": "Current levels around $50 represent depressed valuation",
+            "target_price": "First resistance at $56, then $61",
+            "cautions": "Explicitly stated as 'in no man's land' - uncertain recovery path. Creator considers it cheaper but not cheap, suggesting caution despite lower absolute price."
+          },
+          {
+            "ticker": "DLOC",
+            "company_name": "The Local (DLocal)",
+            "reason": "Creator sold almost half position but kept remaining 50% stake. Rationale: 'these are good companies. These are not expensive companies.' DLOC held up well during recent market crash and shows stability. Remains profitable and trading at reasonable valuation. Better alternative to cash, though creator prefers to redeploy into more undervalued AI infrastructure names. Currently up 15.5% on position.",
+            "when_to_buy": "Creator already in position; unlikely to add given capital allocation to more beaten-down names",
+            "target_price": null,
+            "cautions": "Creator sold half position due to limited catalysts ('What are the catalysts? A sentiment switch towards what payments? Probably not'). Unlikely to outperform more undervalued AI-exposed names. Good company but limited upside relative to risk/reward compared to current portfolio emphasis."
+          },
+          {
+            "ticker": "RDDT",
+            "company_name": "Reddit",
+            "reason": "Reddit is in 'no man's land' but trading around $100. Creator suggests looking at it as recovering from depressed levels: 'we're still waiting for certain catalyst to change the sentiment with regards to that name. As of right now, let's see if we can get back above $100.' Included in portfolio holdings showing some conviction for long-term position.",
+            "when_to_buy": "Current levels around $100 represent depressed valuation",
+            "target_price": "Resistance at $133 and $150",
+            "cautions": "Still waiting for catalyst to change sentiment; uncertain recovery path. Creator did not provide detailed valuation support for holding."
+          },
+          {
+            "ticker": "NFLX",
+            "company_name": "Netflix",
+            "reason": "Creator did not sell Netflix despite market weakness. Reasoning: 'these are good companies. These are not expensive companies.' Netflix is profitable business with strong free cash generation and margins 'doing a bit better than expected.' Creator identifies Netflix as 'hated name going into 27' suggesting market undervaluing profitable, cash-generative business. On paper, it's profitable with improving metrics.",
+            "when_to_buy": "Current levels represent depressed valuation for quality business",
+            "target_price": "Creator wants to see it back above $70 (currently reclaimed $60)",
+            "cautions": "Still in 'no man's land' suggesting uncertain near-term direction. Limited AI exposure means unlikely to outperform more AI-infrastructure-exposed names when market sentiment shifts."
+          },
+          {
+            "ticker": "MSTR",
+            "company_name": "MicroStrategy",
+            "reason": "Creator mentions this is a 'falling knife' name that may require significant time for recovery. At one point went under $40 (closed at $44.15). Creator suggests market will eventually need to decide if this is worth significantly more or if it fails. This is speculative turnaround candidate.",
+            "when_to_buy": "Only for contrarian/speculative investors; creator did not recommend adding",
+            "target_price": "First resistance close to $68, next at $86.30",
+            "cautions": "Explicitly called a 'falling knife' - high risk. Creator stated 'this is a name where at one point or another market will have to decide whether this is worth way more than where we are right now or this is a name that will go under.' This is binary outcome risk."
+          },
+          {
+            "ticker": "CRWD",
+            "company_name": "CrowdStrike",
+            "reason": "Creator still owns 2028 call options despite being in the red. Reasoning: 'I still believe corewave is a name that I'd like to get exposure to.' Maintains conviction in company's long-term value despite recent underperformance, suggesting patience on turnaround thesis.",
+            "when_to_buy": "Creator already in through call options; not adding at this time",
+            "target_price": null,
+            "cautions": "Position currently underwater. Creator is using call options (capped loss at premium) rather than stock directly, suggesting elevated risk. Long-dated 2028 calls suggest multi-year recovery thesis needed."
+          }
+        ],
+        "stocks_to_avoid": [
+          {
+            "ticker": "ENTC",
+            "company_name": "Entropic",
+            "reason": "Creator expresses skepticism about Entropic's outsized valuation and the extreme bull thesis from Situational Awareness letter, noting conflict of interest (Leopold's wife works with Dario at Anthropic). Creator questions why a fund 'blowing up twice in one year' using Claude should inspire confidence in AI intelligence. While creator sees potential, the valuation is premature and aggressive given unproven returns.",
+            "risk": "Currently trading $91.70; creator suggests only $50 position as 'punt.' Fund heavily invested in Entropic with acknowledged conflict of interest suggests overvaluation risk."
+          }
+        ],
+        "key_warnings": [
+          "The Situational Awareness letter presents extreme bull thesis that creator considers largely unrealistic. It assumes AI will capture $600B-$1T+ of economic value by end of 2027, with real estate values collapsing due to robot construction and 400+ S&P 500 companies becoming worthless. Creator is skeptical: 'this whole thesis here is quite extreme... it does read like someone that lives in a bubble where he thinks that the whole world already uses AI every single day.' Creator warns this bubble-like thinking forgets that 'humans and societies, they don't move as fast.' While bullish on AI, creator emphasizes reality check: AI not in >50% of workflows today, robots not building buildings/roads soon, autonomous vehicles not dominating roads imminently. Best-case scenarios not needed for returns\u2014normal case sufficient.",
+          "Memory semiconductor sector faces valuation compression if expectations decline. Free cash flow growth estimates for Micron have already begun declining (fiscal 29 FCF expected to drop 5.8% from prior estimates), showing analysts are already cutting numbers. Expectations reset risk for entire HBM/memory complex could pressure valuations even if absolute performance remains strong.",
+          "Earnings risk concentrated in key names: Rubrik (Monday), Marvell/Credo (Tuesday), Snowflake/Salesforce (Wednesday), and Docusign/Ulta/UiPath/Sentinel One/PagerDuty (Thursday). Additionally Micron, Oracle, and Broadcom will report within 2-3 weeks. Market could gap lower on any negative beats given elevated expectations on AI infrastructure plays.",
+          "Fed decision in ~10 days likely 25bps hike (10% chance of no hike, prior speculation of 50bps fade). Uncertainty on 2027 rate path remains. While accommodative bias helps equities, further rate expectations could pressure multiple expansion for growth stocks.",
+          "Market breadth and concentration risk: Creator notes many quality names were in 'no man's land' after crashes, but recovery could reverse. Portfolio heavy on AI infrastructure beneficiaries that could face sharp reversal if AI spending slows or capex cycle compresses faster than expected. Cash position increased, suggesting defensive posture into key earnings/Fed decision.",
+          "Extreme short positioning by hedge funds in AI disruption names has caused damage to portfolio. 'New alpha shorts on AI disruption names did much of the damage' according to Situational Awareness letter. While lows may be in, mean reversion could be violent both directions, creating whipsaw risk.",
+          "Conflict of interest and credibility concerns with major bull case: Situational Awareness letter author (Leopold) has wife working at Anthropic, the company his fund is heavily invested in. Creator questions this: 'I mean there's a huge conflict of interest here... I don't know how this is not a conflict of interest but fine.' This undermines credibility of the extreme bull thesis underlying AI valuation case."
+        ],
+        "tickers_mentioned": [
+          "AMZN",
+          "AMD",
+          "GOOGL",
+          "GOOG",
+          "META",
+          "NEBS",
+          "SOFI",
+          "BRCM",
+          "MRVL",
+          "SNWD",
+          "CRM",
+          "MU",
+          "SKX",
+          "AXON",
+          "UBER",
+          "RKLB",
+          "DLOC",
+          "RDDT",
+          "NFLX",
+          "MSTR",
+          "CRWD",
+          "ENTC",
+          "NVDA",
+          "ASML",
+          "ORCL",
+          "MSFT",
+          "AAPL"
+        ]
+      },
+      "price_at_recommendation": {
+        "GOOGL": 274.96,
+        "DLOC": 0.0,
+        "AXON": 363.48,
+        "UBER": 66.63,
+        "CRWD": 217.2,
+        "RDDT": 93.83,
+        "RKLB": 50.88,
+        "AMD": 424.54,
+        "MU": 646.95,
+        "SOFI": 13.37,
+        "MSTR": 81.62,
+        "MRVL": 140.54,
+        "NFLX": 60.93,
+        "META": 628.96,
+        "CRM": 198.21,
+        "AMZN": 254.12
+      }
+    },
+    "hkKziQNBkx0": {
+      "channel": "Jose Najarro Stocks",
+      "title": "If You Own Nvidia Stock ... GET READY!!",
+      "upload_date": "20261129",
+      "url": "https://www.youtube.com/watch?v=hkKziQNBkx0",
+      "processed_at": "2026-11-29T18:39:52.330643",
+      "analysis": {
+        "buy_recommendations": [
+          {
+            "ticker": "NVDA",
+            "company_name": "Nvidia Corporation",
+            "reason": "Despite near-term headwinds from export controls and competitive pressures, Nvidia remains undervalued on a forward PE basis at roughly 10x, well below typical valuations. The creator believes demand for AI compute far exceeds supply and will continue to grow faster than supply can keep up. The export controls to Southeast Asia are a licensing delay, not a ban, with US-headquartered companies exempt. Direct revenue exposure to restricted regions is small (Singapore revenue dropped from 18.1% to 3.9% after billing changes). The creator maintains the investment thesis that in a supply-constrained market, owning GPUs and compute will generate returns until demand catches up with supply, which may never happen within the next 2-3 years. Nvidia is also innovating beyond just chips, investing in power, land, shell, and ecosystem partnerships to maintain moat and improve total cost of ownership for data centers.",
+            "when_to_buy": "Current levels appear attractive due to market fear, but timing unclear given near-term volatility from December congressional hearings and export control guidance",
+            "target_price": "If Nvidia achieves typical valuations, could become an $8 trillion company based on current consensus earnings; creator suggests upside is significant",
+            "cautions": "Extreme volatility expected near-term; congressional hearings December 1st and 3rd with Jensen Huang will likely create additional price swings. Export control uncertainty with no execution guidance yet creates regulatory risk. Competition from Amazon Trainium 3 and Google TPUs showing competitive performance on inference benchmarks, though Vera Rubin positioning remains unclear. Media noise around alleged Chinese company purchases and data center collateral pledges in Shanghai creating fear and uncertainty. Demand destruction risk if export loophole truly accounted for significant volume (reports suggest 24% of China's AI compute came from remote data centers in restricted regions)."
+          },
+          {
+            "ticker": "MRVL",
+            "company_name": "Marvell Technology",
+            "reason": "Creator states this will be bullish for companies like Marvell that help AWS with their Trainium chips. As AWS scales Trainium 3 deployment (shown to be 2.28x better than GB300 on benchmark), Marvell as a key partner in the ASIC supply chain will benefit from the massive AI infrastructure spending.",
+            "when_to_buy": null,
+            "target_price": null,
+            "cautions": null
+          },
+          {
+            "ticker": "AVGO",
+            "company_name": "Broadcom",
+            "reason": "Creator identifies Broadcom as a major player in the ASIC space alongside MediaTek. With massive AI spending expected across the industry and multiple players like AWS scaling ASIC alternatives to Nvidia, Broadcom will have significant opportunities as companies build out competing AI chip ecosystems.",
+            "when_to_buy": null,
+            "target_price": null,
+            "cautions": null
+          }
+        ],
+        "stocks_to_avoid": [],
+        "key_warnings": [
+          "Export control uncertainty and regulatory risk: US government has implemented new export licensing requirements for advanced chips to Indonesia, Malaysia, Singapore, Thailand, and Brazil, effective with a 90-day implementation window but no execution guidance yet. This is creating chaos and uncertainty. While US-headquartered companies are exempt, the real risk is whether demand from Chinese cloud providers accessing compute through data centers in these restricted regions represented material revenue, with reports suggesting 24% of China's AI compute came from remote data centers in restricted regions.",
+          "Competition intensifying in AI chips: Amazon's Trainium 3 and Google's TPU chips now show competitive performance on inference benchmarks with significantly lower total cost of ownership ($1 per unit vs $2.31 for GB300 according to Semi-Analysis cost modeling). This suggests the competitive moat is shifting from pure chip performance to ecosystem, supply chain, and total cost of ownership. Vera Rubin comparisons are being withheld, creating information asymmetry.",
+          "Media-driven noise and uncertainty compounding volatility: Multiple unconfirmed or allegations-based reports are driving market fear, including: CBS News investigation alleging two California companies buying Nvidia chips are Chinese-owned; allegations of super-micro executive controlling Nvidia allocations; reports of Blackwell servers in Shanghai being used as collateral for loans. While no wrongdoing has been alleged by US government, this cascade of stories is creating significant market fear and uncertainty.",
+          "Congressional hearings December 1st and 3rd expected to create significant volatility: Jensen Huang will testify before three congressional committees on export controls. This is a known catalyst for near-term stock volatility and potential policy changes that could impact Nvidia and the broader AI supply chain.",
+          "GPU pricing signals are mixed and contradictory: SpaceX reduced rental rates for Blackwell GPUs on small clusters (below 5,000 units), but Elon Musk clarified that large coherent blocks configured for high bandwidth training are increasing in price significantly, with overall average rental price per GPU rising. H100 and H200 show pockets of declining prices, but from elevated levels. This confusion creates uncertainty about true demand dynamics, though creator argues this is a reversal from peaks, not a return to baseline pricing."
+        ],
+        "tickers_mentioned": [
+          "NVDA",
+          "MRVL",
+          "AVGO",
+          "MTTR",
+          "CLSK",
+          "IRBT",
+          "FSM"
+        ]
+      },
+      "price_at_recommendation": {
+        "AVGO": 312.34,
+        "MRVL": 140.54,
+        "NVDA": 150.49
+      }
     }
   },
   "channel_ids": {

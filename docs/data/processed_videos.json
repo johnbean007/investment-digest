@@ -41161,6 +41161,90 @@
         "MRVL": 140.54,
         "NVDA": 150.49
       }
+    },
+    "eqxMGBnmmY8": {
+      "channel": "CouchInvestor",
+      "title": "$2.99 Feels Like $2, and Stores Know It",
+      "upload_date": "20261130",
+      "url": "https://www.youtube.com/watch?v=eqxMGBnmmY8",
+      "processed_at": "2026-11-30T11:04:00.690562",
+      "analysis": {
+        "buy_recommendations": [],
+        "stocks_to_avoid": [],
+        "key_warnings": [],
+        "tickers_mentioned": []
+      },
+      "price_at_recommendation": {}
+    },
+    "sUhE43DlSo0": {
+      "channel": "CouchInvestor",
+      "title": "Nobody Has Lost a Penny of Insured Bank Money Since 1934",
+      "upload_date": "20261130",
+      "url": "https://www.youtube.com/watch?v=sUhE43DlSo0",
+      "processed_at": "2026-11-30T11:04:07.736562",
+      "analysis": {
+        "buy_recommendations": [],
+        "stocks_to_avoid": [],
+        "key_warnings": [],
+        "tickers_mentioned": []
+      },
+      "price_at_recommendation": {}
+    },
+    "r5Nip9-GvGA": {
+      "channel": "The Traveling Trader",
+      "title": "Another Bull Trap? The Market is About to Enter Madness for December",
+      "upload_date": "20261129",
+      "url": "https://www.youtube.com/watch?v=r5Nip9-GvGA",
+      "processed_at": "2026-11-30T11:04:28.292112",
+      "analysis": {
+        "buy_recommendations": [
+          {
+            "ticker": "TSM",
+            "company_name": "Taiwan Semiconductor Manufacturing Company",
+            "reason": "TSM is described as an absolute monopoly that is down 35% and considered a steal at current levels. The creator views this as an opportune entry point despite broader semiconductor sector weakness, as certain corners of the market like semiconductors are in deep bear markets but present compelling long-term buying opportunities.",
+            "when_to_buy": "Current levels after 35% decline; creator mentions not trying to time the absolute bottom but looking to accumulate",
+            "target_price": null,
+            "cautions": "Semiconductor sector remains in a bear market; timing of recovery uncertain despite attractive valuation"
+          },
+          {
+            "ticker": "QQQ",
+            "company_name": "Invesco QQQ Trust",
+            "reason": "Creator mentions QQQ buys and dollar cost averaging strategies. Historical analysis shows QQQ has only had one green December in a midterm year (2010) since its 1999 inception, but the creator views current conditions as potentially marking a bottom. Volume patterns and high yield spreads suggest market is closer to a bottom than a top.",
+            "when_to_buy": "Dollar cost averaging approach mentioned; looking for entry near 21 EMA for potential shorts before longer-term accumulation",
+            "target_price": null,
+            "cautions": "Creator expects more volatility throughout December; does not think pain is over yet. OPEX low is expected to be taken out. Historical pattern shows severe December weakness in midterm years."
+          },
+          {
+            "ticker": "SPY",
+            "company_name": "SPDR S&P 500 ETF Trust",
+            "reason": "Creator mentions SPY buys as part of accumulation strategy. Discussion of S&P 500 positioning suggests creator is selectively buying into weakness, particularly after the market clearing events expected in December.",
+            "when_to_buy": "Current weakness; creator not trying to time absolute bottom",
+            "target_price": null,
+            "cautions": "Creator notes huge hedge bet at 7250 for December expiration on S&P 500, suggesting significant downside protection is being purchased"
+          }
+        ],
+        "stocks_to_avoid": [],
+        "key_warnings": [
+          "December historically shows severe weakness in midterm years \u2014 QQQ has been negative every December in a midterm year except 2010 since its 1999 inception. The combination of red October and November is rare and only occurred in 2018 during a midterm year, suggesting 2025 may resemble the 2018 market downturn pattern.",
+          "VIX is in backwardation, indicating elevated panic and uncertainty. The VIX currently trades higher than all future expiration dates, which is atypical and suggests market stress levels remain elevated despite recent bounces.",
+          "OPEX low from November 20th has not been taken out by SPY or QQQ despite coming very close on the Wednesday before Thanksgiving. Historical data shows 45 of the last 45 OPEX lows have been taken out, and creator expects this pattern to continue, potentially triggering further downside.",
+          "Jensen Huang hearings (December 1 private; December 3 public) represent binary catalysts that could trigger significant market moves. Creator views these along with FOMC on December 9th and CPI on December 10th as a collective clearing event that will determine 2027 market direction.",
+          "High yield spreads recently made new highs, which has historically marked market bottoms in August 2024 and April 2025, suggesting the market is approaching a bottom but further volatility is expected before capitulation.",
+          "Current market structure shows an asymmetric short is no longer viable. The risk/reward for shorting has deteriorated; creator now views market as closer to end of this volatile period than to the beginning, suggesting downside is limited relative to upside potential.",
+          "Semiconductor and memory sectors are in deep bear markets. While TSM and select names present value, the broader semiconductor complex remains under pressure."
+        ],
+        "tickers_mentioned": [
+          "QQQ",
+          "SPY",
+          "NVDA",
+          "TSM"
+        ]
+      },
+      "price_at_recommendation": {
+        "SPY": 728.32,
+        "QQQ": 650.99,
+        "TSM": 353.34
+      }
     }
   },
   "channel_ids": {
@@ -41172,7 +41256,7 @@
     "JoseNajarroStocks": "UC5cEHfCr6WOE1R1zcohd1IA",
     "FinTek": "UCxdWHEhEPiYhCADMrn4PdhQ"
   },
-  "last_eval_week": "2026-W48",
+  "last_eval_week": "2026-W49",
   "alerts": {
     "fallback": "2026-11-23T08:57:49.022737"
   }

@@ -41259,6 +41259,432 @@
         "tickers_mentioned": []
       },
       "price_at_recommendation": {}
+    },
+    "9P70FAtRtz4": {
+      "channel": "CouchInvestor",
+      "title": "Micron Earnings Are Coming! Memory Stocks Are Down 50% From the Highs",
+      "upload_date": "20261130",
+      "url": "https://www.youtube.com/watch?v=9P70FAtRtz4",
+      "processed_at": "2026-11-30T23:10:41.218774",
+      "analysis": {
+        "buy_recommendations": [
+          {
+            "ticker": "MU",
+            "company_name": "Micron Technology",
+            "reason": "Micron is trading at fundamentally cheap valuations with a trailing PE of 9.2x and forward PE of 3.8x, compared to a 10-year average of 10.8x trailing PE. Despite being down 43% from recent highs, the company is still up 118% year-to-date. The business has improved substantially with the inclusion of HBM technology, making it less cyclical than before. 75% of fiscal 2027 revenue is already sold out at higher prices. Management indicates robust demand with supply constraints, pricing is constructive, and customers are requesting 5+ years of volume commitments that exceed Micron's capacity. Free cash flow generation is at record levels ($171 billion across all memory companies), providing a margin of safety. Gross margins at all-time highs (80% gross, 75% operating) while remaining above any prior cycle peak even at floor prices. The risk-reward heavily favors upside given current valuations versus forward growth expectations.",
+            "when_to_buy": "Before Micron earnings report in December, as this could be a catalyst to push the stock upwards",
+            "target_price": "$1,500 (average analyst price target)",
+            "cautions": "The key market concern is whether elevated gross margins of 80% and operating margins of 75% are sustainable. Some analysts believe margins will compress mid-2027 as new supply arrives, though management believes even floor prices maintain margins above prior cycle peaks. Sequential quarter-over-quarter guidance growth is moderating (13% QoQ for next quarter vs. 31% previous), though still positive. If demand slows or pricing peaks sooner than expected, stock could face pressure. Forward estimates can change based on company guidance and analyst sentiment."
+          },
+          {
+            "ticker": "SK",
+            "company_name": "SK Hynix",
+            "reason": "SK Hynix shows similar fundamental strength to Micron with both DRM and HBM effectively sold out through 2029, indicating secured revenue visibility. The company is benefiting from the same supply-constrained environment and pricing power. HBM volume and pricing are already agreed with customers, and the HBM-to-standard DRAM margin gap is narrowing favorably. Like Micron, SK Hynix is trading at depressed valuations relative to its growth prospects and cash generation capability. Analyst reports indicate Samsung and SK Hynix DRAM prices up about 40% in 2027, with this being a pricing cycle rather than purely a volume cycle.",
+            "when_to_buy": null,
+            "target_price": null,
+            "cautions": "Same margin sustainability concerns as Micron. Some industry forecasters (Benbe Pariba) predict DRAM and NAND prices to fall by mid-2027 as new wafer supply arrives. Sequential growth rates are moderating. Subject to same demand and pricing risks if AI capex disappoints."
+          },
+          {
+            "ticker": "WDC",
+            "company_name": "Western Digital",
+            "reason": "Western Digital and its NAND storage business benefit from sold-out capacity through 2027 and hard drive repricing dynamics. Revenue is up 55% and the company maintains strong free cash flow generation alongside the broader memory sector. NAND is effectively sold out for 2027, providing pricing power and revenue visibility.",
+            "when_to_buy": null,
+            "target_price": null,
+            "cautions": "Western Digital shows lower growth rates (55%) compared to pure-play memory companies like Micron. Subject to same margin compression and pricing cycle risks. Hard drive market dynamics differ from DRAM/NAND."
+          },
+          {
+            "ticker": "SNDK",
+            "company_name": "SanDisk",
+            "reason": "SanDisk is benefiting from NAND sold-out conditions through 2027 with customers asking for more capacity. Long-term deals cover two-thirds of fiscal year 2028 bits, providing revenue visibility. Even at floor prices, the company achieves at least 80% gross margins every year. No capex increase required, maximizing free cash flow conversion. Strong cash generation provides margin of safety.",
+            "when_to_buy": null,
+            "target_price": null,
+            "cautions": "Facing output cuts on older nodes due to weak PC and phone demand, indicating some segments remain challenged. Subject to pricing cycle risks and margin compression if new supply arrives faster than expected."
+          },
+          {
+            "ticker": "KIOXIA",
+            "company_name": "Kioxia (Japanese company)",
+            "reason": "Kioxia calendar year 2027 capacity is completely sold out. Multi-year long-term agreements cover well over 50% of calendar year 2028 bits, providing strong revenue visibility. Data center SSD prices continue to rise. The company benefits from supply constraints and pricing power across the memory cycle. This Japanese memory player shows similar tight supply dynamics and contracted pricing with customers.",
+            "when_to_buy": null,
+            "target_price": null,
+            "cautions": "New Hiroshima supplier facility installation begins in second half of 2028 with output rising gradually after that, which could increase supply competition. Mobile NAND price increases are more moderate than data center. Subject to same demand and pricing risks as other memory players."
+          }
+        ],
+        "stocks_to_avoid": [],
+        "key_warnings": [
+          "NVIDIA faces significant near-term uncertainty due to U.S. Congressional hearings scheduled for December 1-3 (closed door December 1, public December 3). There is market fear that CEO Jensen Huang could invoke the Fifth Amendment, which would likely cause a sharp selloff not just in NVIDIA but across all AI-related and NVIDIA-dependent companies. This represents a potential make-or-break week for the AI trade heading into year-end.",
+          "Memory pricing cycle risks: Multiple industry analysts (Transforce, Benbe Pariba, GF Securities) are predicting DRAM and NAND contract price declines starting in Q1 2027 through mid-2027 as new wafer supply capacity comes online from Micron Idaho One and SK Hynix Hiroshima facility. While management believes margins remain healthy even at floor prices, there is a real risk of margin compression that could surprise investors expecting sustained high margins.",
+          "The bullish investment thesis for memory stocks depends on two key assumptions: (1) that elevated gross margins (80%) and operating margins (75%) can be maintained or slightly reduced while still supporting strong profitability, and (2) that volume growth can offset any price declines. If both assumptions fail simultaneously, downside risk is significant despite current cheap valuations. Market appears to be pricing in either stock price stagnation or decline based on skepticism about margin sustainability.",
+          "Forward earnings estimates for memory stocks can rapidly change based on company guidance revisions, industry supply/demand data, and analyst sentiment shifts. While current estimates show growth through fiscal 2028-2029, these are not guaranteed and could be cut if the pricing cycle peaks earlier than expected or demand softens."
+        ],
+        "tickers_mentioned": [
+          "MU",
+          "SK",
+          "SNDK",
+          "WDC",
+          "KIOXIA",
+          "NVDA",
+          "GOOGL",
+          "AVGO",
+          "ORCL"
+        ]
+      },
+      "price_at_recommendation": {
+        "WDC": 321.63,
+        "MU": 690.46,
+        "SNDK": 89.83,
+        "SK": 11.11
+      }
+    },
+    "QaYaZZW0Pok": {
+      "channel": "Daniel Pronk",
+      "title": "The 4 Best Stocks To Buy After The AI Crash",
+      "upload_date": "20261130",
+      "url": "https://www.youtube.com/watch?v=QaYaZZW0Pok",
+      "processed_at": "2026-11-30T23:11:12.365302",
+      "analysis": {
+        "buy_recommendations": [
+          {
+            "ticker": "VRT",
+            "company_name": "Vertiv Holdings",
+            "reason": "Vertiv sells power and cooling equipment for data centers. The company grew revenue 61% year-over-year in the last quarter, with operating profits up 90%, earnings per share up 91%, and free cash flow up 50%. The CEO reports more than 100% organic growth in orders year-over-year and believes the runway for growth is still very long. The AI buildout is accelerating, not slowing down. The business has broad-based growth across geographies: 75% in America, 48% in Asia, and 23% in Europe. The stock is down 50% from all-time highs, trading at a forward price-to-earnings ratio of 20.6, well below the company's historical median of 26.3.",
+            "when_to_buy": null,
+            "target_price": null,
+            "cautions": "About 80% of Vertiv's revenue is nonrecurring, meaning when the AI buildout eventually slows down, the business should see a slowdown and decline in margins. The stock could prove cyclical over the longer term and eventually see huge slowdowns or declines in growth. The creator views it similarly to chip stocks and has not purchased it, though acknowledges it could see very strong growth for quite some time."
+          },
+          {
+            "ticker": "AP",
+            "company_name": "Amphenol Corporation",
+            "reason": "Amphenol makes connection points inside electronic equipment including connectors, cables, antennas, and sensors. For data centers, it makes high-speed cables and connectors linking chips together, functioning as the nervous system of data centers. The company saw 65% revenue growth in the most recent quarter with 37% organic growth, earnings per share up 61%, and adjusted earnings per share up 74%. The CEO stated the revolution in electronics is continuing to accelerate, creating new innovations and exciting growth opportunities. The forward price-to-earnings ratio is 22.4, well below the long-term median of 26.2 and on the lower end of historical trading ranges, nearly matching co-crash lows of around 20.",
+            "when_to_buy": null,
+            "target_price": null,
+            "cautions": "Amphenol's revenues have historically been cyclical, declining in 2001, 2008, and 2020. Analysts currently expect revenue to peak in 2027 and decline into 2028, though the current cycle shows massive acceleration unlike anything seen before. Analysts expect earnings to continue growing but start declining back to 7 billion in 2028. The creator has stayed out due to huge question marks about future earnings potential, though acknowledges the stock looks interesting at current prices if growth continues."
+          },
+          {
+            "ticker": "IEES",
+            "company_name": "IEES Holdings",
+            "reason": "IEES is a giant contractor that physically builds electrical and network systems inside buildings like data centers. The company operates five business lines: communications, residential, infrastructure, commercial, and industrial/structural. In the most recent quarter, IEES increased revenues 55%, operating income 108%, and net income 79%. Their backlog hit a record high of $4.96 billion. The company made a major acquisition of DBM Global, a steel manufacturer, for $650 million, with DBM generating approximately $1.7 billion in annual revenue and $175 million in EBITDA. The combined company would have done about $832 million in EBITDA, and at IEES's historical 61% conversion rate to earnings, would have generated around $500 million in earnings on trailing 12 months. Trading at a market cap of $7.8 billion, the trailing 12-month price-to-earnings ratio is around 15. The stock trades at about 14 times forward earnings, the same level as during the Liberation Day selloff in 2025. Revenue growth has been remarkably consistent over the past decade and is clearly accelerating. The stock is down 51% from all-time highs set earlier this year.",
+            "when_to_buy": null,
+            "target_price": null,
+            "cautions": "IEES is specifically a new construction business, meaning when new construction slows down, the business will slow down as well. There is a real risk of eventual slowdown, just like VRT and AP. The creator was very close to buying shares multiple times but did not because he already owns a large position in Tasmea, an Australian contractor with similar risk factors. If the data center buildout slows down, both IEES and Tasmea would be hit simultaneously."
+          },
+          {
+            "ticker": "KKR",
+            "company_name": "KKR & Co. Inc.",
+            "reason": "KKR is a global asset manager similar to Brookfield Asset Management that invests investor capital and earns fees while also investing its own capital. KKR is trying to pursue more growth than Brookfield and takes slightly more risk, resulting in faster growth with fee-related earnings growing about 20% per year. In the most recent quarter, fee-related earnings grew 27% year-over-year, operating earnings grew 25%, and adjusted net income grew 29%. AUM is up 11% year-over-year. Over trailing 12 months, operating earnings are at $5.9 billion and total earnings including investment gains are at $7 billion. Fee-related earnings have compounded 24% annually since 2020 and are at an all-time high of $4.5 billion, actually exceeding Brookfield Asset Management's fee-related earnings. Operating earnings have compounded 30% annually since 2020 (excluding a 2022 slump) and are growing over 20% annually. The stock is down 42% from all-time highs and trades at a forward price-to-earnings ratio of 10.8, well below the historical median of 15.6. At this multiple, the business could theoretically deliver a 10% dividend yield if it paid out all earnings, yet it's still growing profits by 20% annually. KKR trades for less than half the multiple of Brookfield Asset Management (10x vs 24x) despite being the faster-growing business. The CEO bought back $900 million in shares, believing there's a disconnect between the business and market perception. Insiders and executives have been buying shares, with tens of millions purchased in early 2026 around $100 (near current price). Leadership owns about 30% of the company's share count, showing significant insider alignment. The business has an ownership culture encouraging employees to invest in stock.",
+            "when_to_buy": null,
+            "target_price": null,
+            "cautions": "The creator already owns a very large position in Brookfield Asset Management (nearly 8% of portfolio) and KKR carries similar risks to BAM. If the private equity space experiences a blow-up or fundamentals decline, both businesses would be hit simultaneously. The creator is debating whether to add KKR or trim BAM to add KKR, as everything suggests KKR looks cheaper, but BAM's high dividend yield provides a price floor that KKR lacks."
+          }
+        ],
+        "stocks_to_avoid": [],
+        "key_warnings": [
+          "AI buildout and data center buildout could eventually slow down, which would materially impact VRT, AP, and IEES. The creator believes the buildout will continue for the foreseeable future but acknowledges the slowdown is an eventuality. These stocks require timing the market well before it realizes growth could decline when the buildout slows.",
+          "VRT, AP, and IEES are all cyclical stocks with exposure to the same underlying demand driver (data center and AI infrastructure buildout). A slowdown in this sector would impact all three simultaneously. The creator is hesitant about these stocks because they need to be timed well before the market realizes fundamentals could decline.",
+          "Private equity space and asset manager fundamentals could decline, impacting both KKR and Brookfield Asset Management. The creator already has large BAM exposure and is cautious about doubling down on this sector risk."
+        ],
+        "tickers_mentioned": [
+          "VRT",
+          "AP",
+          "IEES",
+          "KKR",
+          "BAM",
+          "TASMA"
+        ]
+      },
+      "price_at_recommendation": {
+        "KKR": 96.43,
+        "AP": 6.35,
+        "VRT": 187.74
+      }
+    },
+    "rd5HN_xtZ8k": {
+      "channel": "FinTek",
+      "title": "The Smart Money Just Doubled Down",
+      "upload_date": "20261130",
+      "url": "https://www.youtube.com/watch?v=rd5HN_xtZ8k",
+      "processed_at": "2026-11-30T23:12:56.097850",
+      "analysis": {
+        "buy_recommendations": [
+          {
+            "ticker": "NFLX",
+            "company_name": "Netflix Inc.",
+            "reason": "Bill Ackman increased his Netflix holdings by 18% this quarter. Ackman favors the company because it has more than 300 million paid memberships with a subscription model that generates recurring revenue from customers around the world. It represents a tech stock that is not directly tied to the AI boom, providing diversification away from concentrated AI exposure while maintaining strong cash flow characteristics that Ackman values in his concentrated portfolio.",
+            "when_to_buy": null,
+            "target_price": null,
+            "cautions": null
+          },
+          {
+            "ticker": "ICE",
+            "company_name": "Intercontinental Exchange",
+            "reason": "Bill Ackman opened a completely new position in Intercontinental Exchange this quarter. The company owns the New York Stock Exchange and sells financial data to investors. Ackman values it because it produces substantial cash flow and is not super correlated with tech stocks. People continue to pay exchange fees even when markets are down, making it a defensive, cash-generative business aligned with Ackman's strategy of holding high cash flow businesses.",
+            "when_to_buy": null,
+            "target_price": null,
+            "cautions": null
+          },
+          {
+            "ticker": "ACL",
+            "company_name": "Alcon",
+            "reason": "Bill Ackman opened a completely new position in Alcon, one of the largest eye care companies in the world, this quarter. Ackman favors this business because it produces a ton of cash and is not super correlated with tech. People do not cut their eye care spending when markets are down, making it a defensive, cash-generative business that fits Ackman's investment philosophy of holding stable, recurring revenue businesses.",
+            "when_to_buy": null,
+            "target_price": null,
+            "cautions": null
+          },
+          {
+            "ticker": "MSFT",
+            "company_name": "Microsoft Corporation",
+            "reason": "Bill Ackman sold 35% of his Microsoft shares in the filing period but then revealed two days after the filing became public that he bought roughly 2 million deep in-the-money Microsoft call options in July. These options move almost like shares but require way less cash upfront, allowing him to bet on Microsoft increasing in price from here without putting as much capital on the table while taking on extra risk from expiration timing. This represents his continued belief in Microsoft's value despite trimming his direct share position.",
+            "when_to_buy": null,
+            "target_price": null,
+            "cautions": "Call options expire and require timing precision. These contracts carry extra risk from expiration timing compared to holding shares directly."
+          },
+          {
+            "ticker": "NVDA",
+            "company_name": "Nvidia Corporation",
+            "reason": "Brad Gersner's Altimeter Capital increased its Nvidia holdings by 6%, making it the fund's largest position at roughly 22% of their total holdings. Gersner compared today's AI market to Google in 2005, stating that Anthropic and OpenAI are separating themselves dramatically from the pack and will capture the lion's share of economic value, indicating he believes it is still early days for AI. This represents a conviction bet on AI continuing to grow despite recent volatility and the September warning about rising interest rates.",
+            "when_to_buy": null,
+            "target_price": null,
+            "cautions": "Gersner warned that if 10-year Treasury rates rise to 5.5%, that will be a big burden on the equity market. The 10-year yield was sitting near 4.9% at the time of the video, not far away from this warning level. Rising rates make expensive AI stocks less attractive as money flows out toward safer Treasury investments."
+          },
+          {
+            "ticker": "MU",
+            "company_name": "Micron Technology",
+            "reason": "Brad Gersner's Altimeter Capital increased its Micron holdings by 24% this quarter as part of a broader AI infrastructure bet. Micron benefits from increased demand for memory and storage chips needed to build out AI systems. The position reflects Gersner's belief that AI infrastructure buildout will continue and require significant semiconductor components.",
+            "when_to_buy": null,
+            "target_price": null,
+            "cautions": "Gersner actively bought put options against the SMH semiconductor ETF as a hedge, indicating concern that if the AI market falls, expensive semiconductor stocks could drop significantly. Semiconductor supply chain stocks face downside risk if AI investment slows."
+          },
+          {
+            "ticker": "META",
+            "company_name": "Meta Platforms Inc.",
+            "reason": "Brad Gersner's Altimeter Capital increased its Meta holdings by 25% this quarter as part of its AI infrastructure bet. Meta is developing significant AI capabilities and infrastructure. Gersner's large increase in position size despite the stock's historical volatility indicates conviction that Meta will capture value from the AI opportunity.",
+            "when_to_buy": null,
+            "target_price": null,
+            "cautions": "Gersner is hedging semiconductor downside with put options on SMH, which could impact Meta if semiconductor stocks decline. Rising interest rates to 5.5% on the 10-year could burden Meta's equity valuation."
+          },
+          {
+            "ticker": "TSLA",
+            "company_name": "Tesla Inc.",
+            "reason": "Brad Gersner's Altimeter Capital opened a new Tesla position equal to 6.5% of the portfolio this quarter. This represents a meaningful conviction bet on Tesla as part of Gersner's AI and technology-focused strategy.",
+            "when_to_buy": null,
+            "target_price": null,
+            "cautions": null
+          },
+          {
+            "ticker": "AIRDH",
+            "company_name": "Anthropic",
+            "reason": "Brad Gersner's Altimeter Capital planned to buy as much as $5 billion in shares from Anthropic's IPO, which would be more than five times the largest IPO order the firm had ever placed. Gersner compared Anthropic to Google in 2005, saying it is separating itself dramatically from the pack in AI and will capture the lion's share of economic value. This massive IPO order indicates extreme conviction that Anthropic will be a dominant force in AI.",
+            "when_to_buy": "At Anthropic's IPO",
+            "target_price": null,
+            "cautions": null
+          },
+          {
+            "ticker": "WMT",
+            "company_name": "Warrior Met Coal",
+            "reason": "Monish Pabrai's holdings show Warrior Met Coal as his largest position at 45% of his portfolio after adding another 7% this quarter. Pabrai explained that Warrior Met Coal can move its coal by rail or barge, giving it multiple access routes to customers and protecting its profit margins from any single transportation provider's leverage. Pabrai's heavy concentration in this position indicates conviction in its cash generation and valuation.",
+            "when_to_buy": null,
+            "target_price": null,
+            "cautions": "The EIA expects Brent crude prices to fall to roughly $77 per barrel by the fourth quarter of 2027, which could reduce energy demand and potentially impact coal demand long-term. Pabrai cut his other coal stock, Alpha Metallurgical Resources, by 67% due to its reliance on a single railroad, suggesting concentration risk in coal can be problematic."
+          },
+          {
+            "ticker": "RIG",
+            "company_name": "Transocean Ltd.",
+            "reason": "Monish Pabrai's second biggest holding is Transocean at about 41% of his portfolio after adding another 40% more shares this quarter. Transocean owns deepwater drilling rigs that oil companies rent to drill offshore wells. Pabrai first bought this stock in the third quarter of 2025, about five months before the Gulf War began on February 28th. Since then, the market has seen a huge supply shock in the Gulf with higher oil prices (Brent crude climbed above $100 per barrel), making it easier for oil companies to justify hiring Transocean rigs. Pabrai's 40% increase this quarter indicates conviction in continued strong demand.",
+            "when_to_buy": null,
+            "target_price": null,
+            "cautions": "The EIA expects Brent crude prices to fall to roughly $77 per barrel by the fourth quarter of 2027, which could make offshore drilling projects less attractive long-term and reduce demand for Transocean's rigs."
+          },
+          {
+            "ticker": "KASPI",
+            "company_name": "Kaspi (Kazakhstan fintech)",
+            "reason": "Monish Pabrai increased his holdings in Kaspi, a Kazakhstan-based fintech super app, by over 12,000% this quarter (from roughly $150,000 to nearly $20 million). Pabrai values Kaspi because it produces an incredible amount of cash flow\u2014there is no other company in Kazakhstan that produces $2 billion of cash flow. Kaspi is a super app that people in Kazakhstan use for payments and shopping. Pabrai's strategy is to buy cheap ignored assets that produce cash at prices where he literally never needs to sell it; simply holding and collecting the dividend could eventually pay for itself.",
+            "when_to_buy": null,
+            "target_price": null,
+            "cautions": null
+          },
+          {
+            "ticker": "NVDA",
+            "company_name": "Nvidia Corporation",
+            "reason": "Michael Burry was a major short against Nvidia but swapped his short stock positions for put options this quarter, then made a pretty big change by selling three quarters of his Nvidia puts and buying long-dated Nvidia call options, which gain money if Nvidia's stock price rises. Within a few days of buying the calls, Jensen Huang returned as CEO and sent the stock price soaring, and Burry benefited. Burry still owns some short-dated Nvidia puts, suggesting a hedge play where the calls provide some protection if Nvidia rebounds but the remaining puts will still benefit if the stock drops.",
+            "when_to_buy": null,
+            "target_price": null,
+            "cautions": "Burry still retains short-dated Nvidia puts, indicating he is not fully convinced the crash is over and is maintaining downside protection. His strategy is dynamic and risky, requiring quick adjustments as the market moves."
+          },
+          {
+            "ticker": "ADBE",
+            "company_name": "Adobe Inc.",
+            "reason": "Michael Burry bought Adobe in the low 220s this quarter. Burry's strategy is to buy value\u2014he is willing to invest in companies that most investors have given up on when they fall enough in price to show value. Adobe had fallen significantly below its recent highs, meeting Burry's criteria for value investing.",
+            "when_to_buy": "In the low $220s per share",
+            "target_price": null,
+            "cautions": null
+          },
+          {
+            "ticker": "MELI",
+            "company_name": "Mercado Libre Inc.",
+            "reason": "Michael Burry is buying Mercado Libre as part of his value strategy. Burry bought the stock after it had fallen in value enough for him to see value in it, following the same strategy he used last quarter. This represents his willingness to invest in companies most investors have given up on when they reach attractive valuations.",
+            "when_to_buy": null,
+            "target_price": null,
+            "cautions": null
+          },
+          {
+            "ticker": "JD",
+            "company_name": "JD.com Inc.",
+            "reason": "Michael Burry is buying JD.com as part of his value strategy. Burry bought the stock after it had fallen in value enough for him to see value in it, following the same strategy he used last quarter. This represents his willingness to invest in companies most investors have given up on when they reach attractive valuations.",
+            "when_to_buy": null,
+            "target_price": null,
+            "cautions": null
+          },
+          {
+            "ticker": "BYD",
+            "company_name": "BYD Company Limited",
+            "reason": "Michael Burry is buying BYD as part of his value strategy. Burry bought the stock after it had fallen in value enough for him to see value in it, following the same strategy he used last quarter. This represents his willingness to invest in companies most investors have given up on when they reach attractive valuations.",
+            "when_to_buy": null,
+            "target_price": null,
+            "cautions": null
+          },
+          {
+            "ticker": "TCEHY",
+            "company_name": "Tencent Holdings Limited",
+            "reason": "Michael Burry is buying Tencent as part of his value strategy. Burry bought the stock after it had fallen in value enough for him to see value in it, following the same strategy he used last quarter. This represents his willingness to invest in companies most investors have given up on when they reach attractive valuations.",
+            "when_to_buy": null,
+            "target_price": null,
+            "cautions": null
+          },
+          {
+            "ticker": "LEN",
+            "company_name": "Lennar Corporation",
+            "reason": "Warren Buffett's Berkshire Hathaway nearly doubled its investment in Lennar, one of America's largest home builders, this quarter. Berkshire made this bet because Zillow's July report estimated that America was short 4.7 million homes (after accounting for roughly 3.4 million empty homes available to rent or buy). There is already underlying demand, and if interest rates drop, demand for homes could increase significantly as people become more able to afford them. The bet reflects Buffett's patient, opportunistic strategy of buying big when he sees opportunity.",
+            "when_to_buy": null,
+            "target_price": null,
+            "cautions": "If interest rates continue to rise instead of fall, home demand could weaken. However, Berkshire has $377 billion in cash, so they can afford to wait for the right moment if rates move higher."
+          },
+          {
+            "ticker": "BRK.B",
+            "company_name": "Berkshire Hathaway Inc.",
+            "reason": "Warren Buffett and Greg Abel doubled down on Berkshire stock buybacks, spending $9.6 billion buying back Berkshire stock this quarter (compared to $4.5 billion last quarter). According to Berkshire's buyback policy, this means Greg Abel, after speaking with Warren Buffett, must believe that Berkshire shares currently trade below what they are worth. The massive increase in buyback spending signals strong conviction in the company's intrinsic value at current prices.",
+            "when_to_buy": null,
+            "target_price": null,
+            "cautions": "Berkshire is still a net seller of other stocks overall (selling 62% of their Capital One position, for example), suggesting Buffett and Abel believe most of the broader market is too expensive outside of their own stock and a few specific companies."
+          }
+        ],
+        "stocks_to_avoid": [
+          {
+            "ticker": "META",
+            "company_name": "Meta Platforms Inc.",
+            "reason": "Bill Ackman reduced his Meta holdings by 11% this quarter, indicating he is trimming exposure to the company despite its AI investments. While Ackman did not completely exit, the reduction suggests growing concerns about Meta's valuation or competitive position relative to other opportunities available.",
+            "risk": null
+          },
+          {
+            "ticker": "AMAT",
+            "company_name": "Applied Materials Inc.",
+            "reason": "Brad Gersner's Altimeter Capital completely sold out of Applied Materials this quarter. Applied Materials is part of the chip design and manufacturing supply chain. Gersner's exit suggests concern that semiconductor supply chain stocks face vulnerability if the AI market falters or experiences a correction.",
+            "risk": null
+          },
+          {
+            "ticker": "KLAC",
+            "company_name": "KLA Corporation",
+            "reason": "Brad Gersner's Altimeter Capital completely sold out of KLA this quarter. KLA is part of the chip design and manufacturing supply chain. Gersner's exit suggests concern that semiconductor supply chain stocks face vulnerability if the AI market falters or experiences a correction.",
+            "risk": null
+          },
+          {
+            "ticker": "LRCX",
+            "company_name": "Lam Research Corporation",
+            "reason": "Brad Gersner's Altimeter Capital completely sold out of Lam Research this quarter. Lam Research is part of the chip design and manufacturing supply chain. Gersner's exit suggests concern that semiconductor supply chain stocks face vulnerability if the AI market falters or experiences a correction.",
+            "risk": null
+          },
+          {
+            "ticker": "QCOM",
+            "company_name": "Qualcomm Inc.",
+            "reason": "Brad Gersner's Altimeter Capital completely sold out of Qualcomm this quarter. Qualcomm is part of the chip design and manufacturing supply chain. Gersner's exit suggests concern that semiconductor supply chain stocks face vulnerability if the AI market falters or experiences a correction.",
+            "risk": null
+          },
+          {
+            "ticker": "SNPS",
+            "company_name": "Synopsys Inc.",
+            "reason": "Brad Gersner's Altimeter Capital completely sold out of Synopsys this quarter. Synopsys is part of the chip design and manufacturing supply chain. Gersner's exit suggests concern that semiconductor supply chain stocks face vulnerability if the AI market falters or experiences a correction.",
+            "risk": null
+          },
+          {
+            "ticker": "GOOGL",
+            "company_name": "Alphabet Inc.",
+            "reason": "Brad Gersner's Altimeter Capital exited a small position in Alphabet this quarter. Despite Gersner's bullish stance on AI generally, he is reducing exposure to Alphabet, suggesting concerns about the company's specific position or valuation relative to pure-play AI companies like Anthropic and OpenAI.",
+            "risk": null
+          },
+          {
+            "ticker": "CORE",
+            "company_name": "CoreWeave",
+            "reason": "Brad Gersner's Altimeter Capital cut their CoreWeave holdings by 21% this quarter, which was pretty good timing considering what has happened to the stock since then. CoreWeave provides AI infrastructure but Gersner's reduction suggests concern about its valuation or competitive position in the rapidly evolving AI infrastructure space.",
+            "risk": null
+          },
+          {
+            "ticker": "AMAT",
+            "company_name": "Alpha Metallurgical Resources",
+            "reason": "Monish Pabrai cut his Alpha Metallurgical Resources holdings by 67% this quarter. Pabrai explained that Alpha Met relies much more heavily on one railroad for moving coal, and in Pabrai's words, that railroad behaves like it owns the mine. If one railroad controls all your access to customers, that railroad can take a much bigger piece of the profit, creating unacceptable margin risk. This demonstrates Pabrai's focus on avoiding businesses with dangerous concentration risk in their supply chain.",
+            "risk": null
+          }
+        ],
+        "key_warnings": [
+          "Rising interest rates pose a significant risk to expensive AI stocks. Brad Gersner warned that if 10-year Treasury rates rise to 5.5%, that will be a big burden on the equity market. The 10-year yield was sitting near 4.9% at the time of the video, not far away from this warning level. When even the safest investment (Treasuries) pays 5%, money flows out of expensive AI stocks and debt becomes more expensive. Michael Burry also warned that private lenders, private equity firms, and insurers financing the AI build-out would face higher borrowing costs if interest rates rise, potentially causing problems throughout the AI market.",
+          "Semiconductor supply chain vulnerability: Brad Gersner completely exited positions in Applied Materials, KLA, Lam Research, Qualcomm, and Synopsys, and actively bought put options against SMH (semiconductor ETF) worth $512 million as a hedge. This suggests conviction that if the AI market experiences a correction, semiconductor stocks\u2014which have soared on AI demand\u2014face significant downside risk. The hedge structure indicates Gersner is protecting against a scenario where expensive semiconductor stocks fall sharply.",
+          "AI market still faces fundamental questions: Multiple investors are hedging their AI bets. Michael Burry still owns short-dated Nvidia puts and half of his Nasdaq 100 puts despite buying Nvidia calls, suggesting the market volatility is not over. Even Brad Gersner, who is aggressively buying AI, acknowledged the risk by purchasing put options on the semiconductor ETF. This indicates that while these investors believe in AI's long-term potential, they have concerns about near-term valuations and the trajectory of the sell-off.",
+          "Long-term commodity price forecasts suggest headwinds: The EIA expects Brent crude prices to fall to roughly $77 per barrel by the fourth quarter of 2027, which could make offshore drilling projects (like those requiring Transocean's rigs) less attractive and reduce the profitability of energy-related investments. This creates long-term downside risk for Monish Pabrai's major Transocean position (41% of portfolio).",
+          "Most equity market valuations appear expensive relative to cash: Warren Buffett and Greg Abel are building record cash positions ($377 billion) and have been net sellers of stocks throughout 2025, spending accumulated cash only on Berkshire buybacks and Lennar. This indicates Buffett believes most of the market is overvalued and they are waiting for better entry points. The massive cash hoard suggests Buffett expects either market volatility or the emergence of attractive opportunities at lower prices."
+        ],
+        "tickers_mentioned": [
+          "NFLX",
+          "ICE",
+          "ACL",
+          "MSFT",
+          "META",
+          "NVDA",
+          "MU",
+          "TSLA",
+          "AIRDH",
+          "WMT",
+          "RIG",
+          "KASPI",
+          "ADBE",
+          "MELI",
+          "JD",
+          "BYD",
+          "TCEHY",
+          "LEN",
+          "BRK.B",
+          "AMAT",
+          "KLAC",
+          "LRCX",
+          "QCOM",
+          "SNPS",
+          "GOOGL",
+          "CORE",
+          "SMH",
+          "QQQ",
+          "COL",
+          "AMR"
+        ]
+      },
+      "price_at_recommendation": {
+        "BYD": 76.39,
+        "JD": 26.6,
+        "KLAC": 145.97,
+        "RIG": 5.08,
+        "LRCX": 198.08,
+        "WMT": 130.03,
+        "AMAT": 331.63,
+        "MELI": 1542.0,
+        "ADBE": 226.43,
+        "MSFT": 487.2,
+        "META": 633.47,
+        "SNPS": 427.39,
+        "MU": 690.46,
+        "TSLA": 413.73,
+        "GOOGL": 295.16,
+        "NVDA": 152.55,
+        "ICE": 178.16,
+        "NFLX": 61.58,
+        "LEN": 82.28,
+        "TCEHY": 45.01,
+        "QCOM": 170.73
+      }
     }
   },
   "channel_ids": {

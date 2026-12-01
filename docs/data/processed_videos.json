@@ -41685,6 +41685,155 @@
         "TCEHY": 45.01,
         "QCOM": 170.73
       }
+    },
+    "ysQBNwKk7h8": {
+      "channel": "CouchInvestor",
+      "title": "Your Lottery Ticket Is Worth 67 Cents",
+      "upload_date": "20261201",
+      "url": "https://www.youtube.com/watch?v=ysQBNwKk7h8",
+      "processed_at": "2026-12-01T17:09:04.965638",
+      "analysis": {
+        "buy_recommendations": [],
+        "stocks_to_avoid": [],
+        "key_warnings": [],
+        "tickers_mentioned": []
+      },
+      "price_at_recommendation": {}
+    },
+    "4-zzuQJnSkQ": {
+      "channel": "CouchInvestor",
+      "title": "If You Own AI Stocks, Watch This Before You Sell",
+      "upload_date": "20261201",
+      "url": "https://www.youtube.com/watch?v=4-zzuQJnSkQ",
+      "processed_at": "2026-12-01T17:09:21.671150",
+      "analysis": {
+        "buy_recommendations": [
+          {
+            "ticker": "RBRK",
+            "company_name": "Rubrik Inc.",
+            "reason": "The company delivered a very good quarter with revenue up 32% year-over-year, subscription ARR up 32%, net new subscription ARR up 25%, and free cash flow margin of 20.9%. All metrics beat estimates. The company is showing strong operating leverage that is increasing over time. If material rights (one-time cloud migration revenue) are excluded, underlying revenue growth is 40% year-over-year. AI is a pure tailwind for the cybersecurity sector, with identity resilience being one of the fastest growing product lines and Agent Cloud trials converting to paid contracts. The creator stated he would buy back in if valuation becomes more attractive and the company continues to execute.",
+            "when_to_buy": "when valuation becomes more attractive; creator currently does not own due to high valuation premium",
+            "target_price": null,
+            "cautions": "Stock is currently trading at a very high valuation premium despite being a good company. Adjusted cloud net new ARR growth slowed to 17% from the usual 20%+, which should be monitored. Net revenue retention declined slightly to 119% from the usual 120%+. Q4 revenue guidance is below Q3 due to APEC hardware exits. Fiscal 2028 revenue growth guidance is slower than ARR growth. The stock has experienced massive drawdowns historically despite being up 31% year-to-date."
+          }
+        ],
+        "stocks_to_avoid": [],
+        "key_warnings": [
+          "Market volatility remains high with potential for further downside. While technical indicators suggest a possible market bottom in the tech and semiconductor sectors, this has not been 100% confirmed. The creator noted that while some names have rallied 20-30% from lows, most semiconductor and AI stocks remain significantly down from October and September highs, so significant downside risk could still materialize.",
+          "Nvidia faces regulatory scrutiny with closed-door House questions scheduled and a public Senate Banking hearing on December 3rd. Jensen Huang is involved in these proceedings this week, which could provide negative or positive catalysts for the stock.",
+          "Cybersecurity stocks broadly are trading at expensive valuations. While the sector benefits from AI tailwinds, valuation multiples across most cybersecurity names remain elevated.",
+          "Fed policy remains a key variable. While the market has already factored in expectations for a 25 basis point rate increase at the next meeting, the amount of rate hikes planned for 2025 and Fed commentary around future policy are not yet fully priced in. CPI data for November (released in December) will be critical, though it looks retrospectively at October data when price at pump was already falling."
+        ],
+        "tickers_mentioned": [
+          "RBRK",
+          "NVDA",
+          "NBUS",
+          "MU",
+          "AMD",
+          "CORIF",
+          "CEREBRAS",
+          "DELL",
+          "QQQ",
+          "SMH",
+          "AMZN"
+        ]
+      },
+      "price_at_recommendation": {
+        "RBRK": 100.67
+      }
+    },
+    "IkZ-Bhpp96g": {
+      "channel": "CouchInvestor",
+      "title": "Apple Sells More Watches Than All of Switzerland",
+      "upload_date": "20261201",
+      "url": "https://www.youtube.com/watch?v=IkZ-Bhpp96g",
+      "processed_at": "2026-12-01T17:09:29.278174",
+      "analysis": {
+        "buy_recommendations": [],
+        "stocks_to_avoid": [],
+        "key_warnings": [],
+        "tickers_mentioned": []
+      },
+      "price_at_recommendation": {}
+    },
+    "PTWrIytnl00": {
+      "channel": "CouchInvestor",
+      "title": "Printer Ink Costs $10,000 a Litre. Champagne Is $80",
+      "upload_date": "20261201",
+      "url": "https://www.youtube.com/watch?v=PTWrIytnl00",
+      "processed_at": "2026-12-01T17:09:36.523994",
+      "analysis": {
+        "buy_recommendations": [],
+        "stocks_to_avoid": [],
+        "key_warnings": [],
+        "tickers_mentioned": [
+          "HPQ"
+        ]
+      },
+      "price_at_recommendation": {}
+    },
+    "vfvNY3WpEx4": {
+      "channel": "Jose Najarro Stocks",
+      "title": "If You Are an Nvidia Shareholder...GET READY!!",
+      "upload_date": "20261201",
+      "url": "https://www.youtube.com/watch?v=vfvNY3WpEx4",
+      "processed_at": "2026-12-01T17:10:00.187137",
+      "analysis": {
+        "buy_recommendations": [
+          {
+            "ticker": "NVDA",
+            "company_name": "Nvidia Corporation",
+            "reason": "Nvidia is single-handedly saving the AI market with multiple bullish catalysts. Jensen Huang testified before Congress stating Nvidia did not sell chips to China, did not divert chips to China, complied with all export controls, and that the US cannot cede AI infrastructure leadership to China. The company is launching the Vera Rubin NV72 space computing platform in partnership with SpaceX, expanding inference capabilities through partnerships with Cerebras, releasing open models (Neotron 4) for robotics, autonomous driving, and other applications, making agents faster and safer through CUDA platform innovations, and continues to innovate across multiple domains. The stock was up 4% pre-market at time of recording. Nvidia's strategy of working with multiple partners regardless of competitive concerns (including AMD and OpenAI partners) demonstrates strength in locking supply chain and maintaining total cost of ownership advantages.",
+            "when_to_buy": null,
+            "target_price": null,
+            "cautions": null
+          },
+          {
+            "ticker": "SPCE",
+            "company_name": "SpaceX",
+            "reason": "SpaceX announced a major partnership with Nvidia launching the Vera Rubin NV72 space computing platform, branded as Kyber Galaxy. This new architecture is one-third the size of typical NVL72 systems and can be used both in space and on Earth. SpaceX will be providing this as a reference architecture to other players wanting to design with this baseline, creating a potential margin business through rocket sales, transport services, and maintenance. The company is positioning itself as essential infrastructure for space data centers, which suggests significant long-term opportunity. Stock was up 7% at time of recording.",
+            "when_to_buy": null,
+            "target_price": null,
+            "cautions": "Creator speculates SpaceX is holding certain proprietary solutions to itself, which is appropriate given they were the primary innovators on this project."
+          },
+          {
+            "ticker": "CBRS",
+            "company_name": "Cerebras Systems",
+            "reason": "Cerebras announced a major collaboration with Nvidia to accelerate AI inference, specifically for gentech inference applications. The stock was up 17% at time of recording. Cerebras has become a major cloud player and cloud server provider, and this Nvidia partnership expands their addressable market and customer base significantly. The partnership enables Cerebras to introduce more Nvidia solutions onto their cloud services, opening up to more customers and markets. Cerebras is exploring the Nvidia NVLink Fusion platform for potential future custom ASIC connections. The company has four major strategic partnerships: Amazon, AMD, Nvidia, and OpenAI, demonstrating strong industry positioning.",
+            "when_to_buy": null,
+            "target_price": null,
+            "cautions": "Questions remain about what is happening with Grock and whether Cerebras is being used by Nvidia as a supply chain lock-in strategy. The creator speculates Nvidia may be intentionally working with Cerebras to reduce available inference solutions for competing platforms."
+          },
+          {
+            "ticker": "AMZN",
+            "company_name": "Amazon",
+            "reason": "Amazon announced a $13 billion private offering of convertible senior notes due January 15, 2030 with an option for an additional $2 billion, using cap call option buys similar to other cloud players. The massive capital raise for AI infrastructure despite market narratives about AI weakness or regulatory headwinds suggests extremely strong demand for AI solutions globally. The creator interprets this as evidence that the whole market has been wrong about AI demand slowdown, and that there is 'crazy demand for AI all over the world' even with small hiccups. This capital raise for AI infrastructure contradicts bearish narratives about China and Asia slowdowns.",
+            "when_to_buy": null,
+            "target_price": null,
+            "cautions": "Stock was down 1-2% at time of recording. Creator notes this contradicts narratives of AI market weakness, but does not address why the stock is trading down despite the bullish capital raise news."
+          }
+        ],
+        "stocks_to_avoid": [],
+        "key_warnings": [
+          "Jensen Huang was testifying before Congress regarding chip exports to China at the time of recording, which could create stock market volatility. However, his initial statements were reassuring regarding export compliance and that the US cannot cede AI infrastructure leadership to China.",
+          "Questions exist about Grock's role in Nvidia's inference strategy after the Cerebras partnership announcement, suggesting potential weakness or strategic shift in that solution that may affect companies relying on Grock.",
+          "Market narratives suggest AI weakness due to new regulations and China/Asia slowdowns, but multiple large capital raises and infrastructure announcements contradict this, creating uncertainty about the true state of AI demand globally."
+        ],
+        "tickers_mentioned": [
+          "NVDA",
+          "SPCE",
+          "CBRS",
+          "AMZN",
+          "AMD",
+          "MRVL"
+        ]
+      },
+      "price_at_recommendation": {
+        "NVDA": 157.09,
+        "SPCE": 1.23,
+        "CBRS": 123.42,
+        "AMZN": 256.05
+      }
     }
   },
   "channel_ids": {

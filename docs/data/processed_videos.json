@@ -41834,6 +41834,146 @@
         "CBRS": 123.42,
         "AMZN": 256.05
       }
+    },
+    "7c4Qg1MIil4": {
+      "channel": "CouchInvestor",
+      "title": "Disney Is a Theme Park Company That Makes Movies",
+      "upload_date": "20261202",
+      "url": "https://www.youtube.com/watch?v=7c4Qg1MIil4",
+      "processed_at": "2026-12-02T14:36:05.066159",
+      "analysis": {
+        "buy_recommendations": [],
+        "stocks_to_avoid": [],
+        "key_warnings": [
+          "Disney's business model is fundamentally dependent on the success of its film and entertainment content. If Disney experiences a few film flops or faces a recession that causes families to cancel holidays, the profitability of its theme parks, cruises, and merchandise business could be severely impacted. The company's high pricing power in parks is sustainable only while consumers maintain strong demand for Disney films and characters.",
+          "Disney's expansion into cruise ships represents increased operational leverage and fixed costs. These 'floating theme parks you can't walk out of' amplify both upside and downside risk \u2014 if demand softens, the company faces significant pressure given the capital intensity and inability for customers to exit during downturns."
+        ],
+        "tickers_mentioned": [
+          "DIS"
+        ]
+      },
+      "price_at_recommendation": {}
+    },
+    "BPxikM62cfw": {
+      "channel": "CouchInvestor",
+      "title": "Why Nvidia's Space AI Rack Needs Four Tennis Courts",
+      "upload_date": "20261202",
+      "url": "https://www.youtube.com/watch?v=BPxikM62cfw",
+      "processed_at": "2026-12-02T14:36:12.383090",
+      "analysis": {
+        "buy_recommendations": [],
+        "stocks_to_avoid": [],
+        "key_warnings": [],
+        "tickers_mentioned": []
+      },
+      "price_at_recommendation": {}
+    },
+    "j0mXMZc68PE": {
+      "channel": "CouchInvestor",
+      "title": "MARVELL EARNINGS BREAKDOWN | MARKET CLOSE",
+      "upload_date": "20261201",
+      "url": "https://www.youtube.com/watch?v=j0mXMZc68PE",
+      "processed_at": "2026-12-02T14:36:41.531234",
+      "analysis": {
+        "buy_recommendations": [
+          {
+            "ticker": "MRVL",
+            "company_name": "Marvell Technology",
+            "reason": "CEO Matt Murphy outlined a fiscal 2031 target model of $80 billion in revenue at the midpoint, representing a 10x increase from fiscal 2026, with non-GAAP EPS of more than $30. The company raised fiscal 2028 revenue guidance to over $22 billion, representing more than 80% year-over-year growth, with data center revenue expected to double year-over-year. The company is seeing accelerating demand across interconnect, switching, and custom businesses driven by AI infrastructure buildout. CEO stated confidence has only increased in achieving these targets, and the company is experiencing broad-based growth across all data center businesses with strong demand for 1.6T interconnect solutions, scaleup optics (expected to exceed $1 billion annual run rate by end of fiscal 2028), and Ethernet-based switching solutions. The pending acquisition of Lumentum is expected to close by end of calendar 2027, creating significant revenue synergies ($11 billion by fiscal 2031) and cost synergies (over $1 billion in run-rate savings).",
+            "when_to_buy": null,
+            "target_price": null,
+            "cautions": "Stock fell 5.5% after earnings call and continued to decline in after-hours trading despite beating guidance and raising forward guidance. The Lumentum acquisition overhang continues to weigh on the stock despite strategic and financial benefits outlined. Market concerns about AI infrastructure sustainability in calendar 2028 and beyond remain despite management confidence in company-specific growth drivers."
+          },
+          {
+            "ticker": "CREDO",
+            "company_name": "Credo Semiconductor",
+            "reason": "Company delivered a double beat on earnings with revenue up 102% year-over-year and EPS up 103% year-over-year. While beats were described as low single digits, the company's business remains focused on improving the economics of AI through connectivity solutions. The stock is down significantly from October highs (down approximately 50% from $231 to $115), creating potential for reversal if the company can demonstrate margin stabilization. Free cash flow margin stands at 27.6% and operating margin at 31.7%, indicating a profitable business with strong fundamentals.",
+            "when_to_buy": null,
+            "target_price": null,
+            "cautions": "Stock down 10.5% after earnings despite beats, primarily due to gross margin concerns. Gross margins were down 10 basis points year-over-year (67.6% versus 67.8% expected), continuing a trend of falling margins that the hosts noted has historically been a long and painful process for companies with strong revenue growth but margin compression. This margin story has caused significant stock volatility, including previous 20% single-day declines."
+          },
+          {
+            "ticker": "GTLB",
+            "company_name": "GitLab",
+            "reason": "GitLab was identified as a potential winner of the day, up 22% after earnings with strong execution. The company represents a growth-oriented play in the software/DevOps space.",
+            "when_to_buy": null,
+            "target_price": null,
+            "cautions": "Limited detail provided on GitLab's specific earnings results or investment thesis in the transcript."
+          }
+        ],
+        "stocks_to_avoid": [
+          {
+            "ticker": "OCTA",
+            "company_name": "Okta Inc.",
+            "reason": "Despite beating both EPS ($1.14 actual vs $0.94 expected) and revenue ($834 million actual vs $815 million expected), the stock fell 7% due to guidance disappointment. For Q4, Wall Street expected EPS of $1.13 but the company guided $0.98, representing a miss on adjusted EPS. Additionally, the company missed on operating income guidance for the fourth quarter.",
+            "risk": "Stock down 7% on earnings day despite double beats due to forward guidance weakness; continued pressure likely if guidance concerns persist."
+          },
+          {
+            "ticker": "MNGO",
+            "company_name": "MongoDB Inc.",
+            "reason": "Despite beating on revenue, adjusted EPS, next quarter guidance, next year guidance, and showing strong RPO growth (up 55% year-over-year) and free cash flow growth (up 21% year-over-year), the stock fell 10% after announcing the acquisition of Firebolt for $164 million in net cash. The market's negative reaction to earnings despite strong fundamentals remains unexplained and concerning.",
+            "risk": "Stock down 10% on earnings day despite comprehensive beats across all metrics; unexplained negative reaction to earnings suggests sentiment-driven selling that could continue."
+          }
+        ],
+        "key_warnings": [
+          "Market concerns about AI infrastructure sustainability and capex growth in calendar 2028 and beyond remain elevated. While Marvell management expressed confidence in company-specific growth drivers and outlined several new revenue streams beyond traditional data center acceleration (custom XPU business, XPU attached products, scaleup optics), the broader macro environment for AI capex remains uncertain.",
+          "Nvidia faces regulatory and political headwinds related to alleged dealings with China. While Jensen Huang testified under oath that he was never briefed by intelligence agencies and stated he does not believe he discussed China-related deals, media reports continue to cite unnamed sources. This regulatory overhang continues to pressure the broader semiconductor complex, with Nvidia down 0.9% and multiple other chip stocks showing weakness after hours.",
+          "Supply chain remains extremely tight with limited indications of relief. Marvell management confirmed supply is still very constrained and that upside is being driven by aggressive supplier partnerships and capital prepayments rather than industry-wide capacity coming online. This continues to create execution risk for the entire semiconductor sector.",
+          "Semiconductor stocks showing broad-based weakness in after-hours trading despite earnings season developments: Broadcom down 1.3%, AMD commentary bullish but stock pressure continues, Micron down 2%, Enthropic down 1.9%, TSM down 1%. This suggests sector-wide selling pressure that may continue into the next trading session."
+        ],
+        "tickers_mentioned": [
+          "MRVL",
+          "NVDA",
+          "MU",
+          "CREDO",
+          "OCTA",
+          "MNGO",
+          "NFLX",
+          "GTLB",
+          "NET",
+          "BOX",
+          "TCOM",
+          "ASANA",
+          "SNOW",
+          "CRM",
+          "LUMN",
+          "BROADCOM",
+          "BROA",
+          "AMD",
+          "TSM",
+          "CEREBRAS",
+          "ROCKET",
+          "RKT",
+          "ETCHED"
+        ]
+      },
+      "price_at_recommendation": {
+        "MRVL": 149.81,
+        "GTLB": 54.96
+      }
+    },
+    "rYA0FvKCA7Q": {
+      "channel": "FinTek",
+      "title": "Michael Burry\u2019s Warning for Anthropic Stock",
+      "upload_date": "20261202",
+      "url": "https://www.youtube.com/watch?v=rYA0FvKCA7Q",
+      "processed_at": "2026-12-02T14:36:54.274755",
+      "analysis": {
+        "buy_recommendations": [],
+        "stocks_to_avoid": [
+          {
+            "ticker": "ANTHROPIC",
+            "company_name": "Anthropic",
+            "reason": "Anthropic spent approximately $18.8 billion on computing and infrastructure in the first nine months of 2026 while earning $33.2 billion in revenue, meaning 57 cents of every dollar earned goes directly toward computer costs. The company has contractual agreements that require them to pay for computing resources regardless of whether they actually utilize them, creating a fixed cost burden that becomes problematic if AI demand lessens or grows slower than expected.",
+            "risk": "Structural cost burden and demand risk could significantly impact profitability if AI adoption slows"
+          }
+        ],
+        "key_warnings": [
+          "Anthropic faces a critical vulnerability in its business model: locked-in computing infrastructure costs that must be paid regardless of actual usage or demand fluctuations. If AI demand growth decelerates or fails to materialize as expected, the company will remain obligated to pay these massive bills while revenue potentially stagnates, creating a severe margin compression risk."
+        ],
+        "tickers_mentioned": []
+      },
+      "price_at_recommendation": {}
     }
   },
   "channel_ids": {

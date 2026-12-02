@@ -41974,6 +41974,20 @@
         "tickers_mentioned": []
       },
       "price_at_recommendation": {}
+    },
+    "HwStYSCEQyA": {
+      "channel": "CouchInvestor",
+      "title": "Warren Buffett Made 99% of His Money After 50",
+      "upload_date": "20261202",
+      "url": "https://www.youtube.com/watch?v=HwStYSCEQyA",
+      "processed_at": "2026-12-02T15:40:49.073622",
+      "analysis": {
+        "buy_recommendations": [],
+        "stocks_to_avoid": [],
+        "key_warnings": [],
+        "tickers_mentioned": []
+      },
+      "price_at_recommendation": {}
     }
   },
   "channel_ids": {

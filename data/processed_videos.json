@@ -41988,6 +41988,33 @@
         "tickers_mentioned": []
       },
       "price_at_recommendation": {}
+    },
+    "k26TOTjkKFQ": {
+      "channel": "CouchInvestor",
+      "title": "Warren Buffett Never Left His $31,500 House",
+      "upload_date": "20261203",
+      "url": "https://www.youtube.com/watch?v=k26TOTjkKFQ",
+      "processed_at": "2026-12-03T09:18:54.283834",
+      "transcript_fails": 1,
+      "last_reason": "error"
+    },
+    "ws66j-k530k": {
+      "channel": "CouchInvestor",
+      "title": "SNOWFLAKE & SALESFORCE EARNINGS, MORE AI NEWS | MARKET CLOSE WITH THE GANG",
+      "upload_date": "20261202",
+      "url": "https://www.youtube.com/watch?v=ws66j-k530k",
+      "processed_at": "2026-12-03T09:18:56.731059",
+      "transcript_fails": 1,
+      "last_reason": "error"
+    },
+    "cRAhLgo60Xw": {
+      "channel": "CouchInvestor",
+      "title": "The AI Winners Everyone Forgot Are Still Down Hard. Here's What I'd Buy",
+      "upload_date": "20261202",
+      "url": "https://www.youtube.com/watch?v=cRAhLgo60Xw",
+      "processed_at": "2026-12-03T09:18:59.179832",
+      "transcript_fails": 1,
+      "last_reason": "error"
     }
   },
   "channel_ids": {
@@ -42001,6 +42028,6 @@
   },
   "last_eval_week": "2026-W49",
   "alerts": {
-    "fallback": "2026-11-23T08:57:49.022737"
+    "fallback": "2026-12-03T09:18:59.351202"
   }
 }

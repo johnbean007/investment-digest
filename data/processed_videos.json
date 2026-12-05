@@ -42015,6 +42015,15 @@
       "processed_at": "2026-12-03T09:18:59.179832",
       "transcript_fails": 1,
       "last_reason": "error"
+    },
+    "k4LyL_0BQw0": {
+      "channel": "CouchInvestor",
+      "title": "Why Walt Disney Really Built Epcot",
+      "upload_date": "20261204",
+      "url": "https://www.youtube.com/watch?v=k4LyL_0BQw0",
+      "processed_at": "2026-12-05T13:12:58.097035",
+      "transcript_fails": 1,
+      "last_reason": "error"
     }
   },
   "channel_ids": {
@@ -42028,6 +42037,6 @@
   },
   "last_eval_week": "2026-W49",
   "alerts": {
-    "fallback": "2026-12-03T09:18:59.351202"
+    "fallback": "2026-12-05T13:13:32.563220"
   }
 }

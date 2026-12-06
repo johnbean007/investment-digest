@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-05T16:38:55.092940",
-  "video_count": 146,
-  "stock_count": 168,
+  "generated_at": "2026-12-06T23:31:11.642226",
+  "video_count": 141,
+  "stock_count": 153,
   "stocks": [
     {
       "ticker": "6752",
@@ -31,75 +31,13 @@
       "description": "Manufactures electronics, batteries, appliances, and industrial equipment"
     },
     {
-      "ticker": "AAOI",
-      "company_name": "Applied Optoelectronics Inc.",
-      "buy_count": 0,
-      "avoid_count": 1,
-      "first_mention_date": "05 Nov 2026",
-      "price_at_first_mention": 46.89,
-      "pct_change_since_rec": -16.3,
-      "market": {
-        "ticker": "AAOI",
-        "name": "Applied Optoelectronics, Inc.",
-        "currency": "USD",
-        "sector": "Technology",
-        "industry": "Communication Equipment",
-        "market_cap": 3562781440,
-        "current_price": 39.25,
-        "daily_change_pct": -10.24,
-        "month_change_pct": -16.29,
-        "week52_high": 233.67,
-        "week52_high_date": "13 May 2026",
-        "week52_low": 26.8,
-        "week52_low_date": "05 Dec 2025",
-        "rsi": 36.5,
-        "rsi_label": "neutral",
-        "ma50": 70.29,
-        "ma200": 114.71,
-        "ma_signal": "death_cross",
-        "pe_trailing": null,
-        "pe_forward": 11.681548,
-        "peg_ratio": null,
-        "revenue_growth": 1.275,
-        "earnings_growth": null,
-        "free_cashflow": -1309291520,
-        "profit_margins": -0.043870002,
-        "debt_to_equity": 15.625,
-        "beta": 4.107,
-        "short_percent": 0.2197,
-        "dividend_yield": 0.0,
-        "analyst_buy": 3,
-        "analyst_hold": 3,
-        "analyst_sell": 0,
-        "analyst_target": 109.0,
-        "analyst_upside_pct": 177.7,
-        "earnings_date": null,
-        "earnings_days": null
-      },
-      "buys": [],
-      "avoids": [
-        {
-          "channel": "CouchInvestor",
-          "title": "BLOODBATH DAY! Iren (AAOI, NET) Earnings Call | Q3 2026 Breakdown",
-          "url": "https://www.youtube.com/watch?v=nDyrDwrSvdQ",
-          "upload_date": "20261105",
-          "date_label": "05 Nov 2026",
-          "ticker": "AAOI",
-          "company_name": "Applied Optoelectronics Inc.",
-          "reason": "AAOI beat on both revenue and EPS but guided down significantly on 2027 capacity expansion. Revenue of $173M was up 336% YoY (beat). EPS was 7 cents. However, the company stated that their 2027 capacity expansion plan in the US will take longer to complete than expected due to inability to obtain necessary electrical power and other construction-related issues. This impacts their mid-2027 targets. The stock fell 10% on the day and another 6% after hours despite beating earnings.",
-          "risk": "Stock was at $108 last week and fell below $50 by the day of the call. The guidance miss suggests significant delays in the data center buildout thesis that was driving the stock higher."
-        }
-      ],
-      "description": "Manufactures fiber-optic networking products for data centers and telecommunications"
-    },
-    {
       "ticker": "AAPL",
       "company_name": "Apple Inc.",
-      "buy_count": 3,
+      "buy_count": 2,
       "avoid_count": 0,
-      "first_mention_date": "05 Nov 2026",
-      "price_at_first_mention": 344.17,
-      "pct_change_since_rec": 0.5,
+      "first_mention_date": "07 Nov 2026",
+      "price_at_first_mention": 342.37,
+      "pct_change_since_rec": 1.0,
       "market": {
         "ticker": "AAPL",
         "name": "Apple Inc.",
@@ -139,19 +77,6 @@
         "earnings_days": null
       },
       "buys": [
-        {
-          "channel": "Mr. FIRED Up Wealth",
-          "title": "Why I'm Buying This Stock Market Crash, Best Stocks to Buy Now!",
-          "url": "https://www.youtube.com/watch?v=K6uRyW2JK5A",
-          "upload_date": "20261105",
-          "date_label": "05 Nov 2026",
-          "ticker": "AAPL",
-          "company_name": "Apple Inc.",
-          "reason": "Core holding mentioned as part of creator's long-term portfolio philosophy. Owned since 2012 (mentioned alongside Microsoft). Represents quality large-cap tech that creator has held for decade+.",
-          "when_to_buy": null,
-          "target_price": null,
-          "cautions": null
-        },
         {
           "channel": "CouchInvestor",
           "title": "2027 Market Predictions: Here\u2019s What We\u2019re Actually Doing",
@@ -392,33 +317,6 @@
       "description": "Provides digital media and customer experience software for creative professionals"
     },
     {
-      "ticker": "AFFIRM",
-      "company_name": "Affirm Holdings Inc.",
-      "buy_count": 1,
-      "avoid_count": 0,
-      "first_mention_date": "05 Nov 2026",
-      "price_at_first_mention": null,
-      "pct_change_since_rec": null,
-      "market": null,
-      "buys": [
-        {
-          "channel": "CouchInvestor",
-          "title": "BLOODBATH DAY! Iren (AAOI, NET) Earnings Call | Q3 2026 Breakdown",
-          "url": "https://www.youtube.com/watch?v=nDyrDwrSvdQ",
-          "upload_date": "20261105",
-          "date_label": "05 Nov 2026",
-          "ticker": "AFFIRM",
-          "company_name": "Affirm Holdings Inc.",
-          "reason": "Affirm beat on both EPS and revenue. EPS beat by 24% (47 cents vs 38 cents expected) with 104% year-over-year growth. Revenue beat by 4% ($1.26B vs $1.21B expected) with 35% year-over-year growth. Strong execution on both metrics despite market selloff.",
-          "when_to_buy": null,
-          "target_price": null,
-          "cautions": "Stock was down 5.43% after hours despite the double beat, suggesting market-wide pressure overriding positive earnings."
-        }
-      ],
-      "avoids": [],
-      "description": "Provides point-of-sale financing for online and in-store purchases"
-    },
-    {
       "ticker": "AI INFRASTRUCTURE STOCKS GENERALLY (STANLEY DRUCKENMILLER PERSPECTIVE)",
       "company_name": "AI Infrastructure sector",
       "buy_count": 0,
@@ -442,33 +340,6 @@
         }
       ],
       "description": null
-    },
-    {
-      "ticker": "AIRBNB",
-      "company_name": "Airbnb Inc.",
-      "buy_count": 1,
-      "avoid_count": 0,
-      "first_mention_date": "05 Nov 2026",
-      "price_at_first_mention": null,
-      "pct_change_since_rec": null,
-      "market": null,
-      "buys": [
-        {
-          "channel": "CouchInvestor",
-          "title": "BLOODBATH DAY! Iren (AAOI, NET) Earnings Call | Q3 2026 Breakdown",
-          "url": "https://www.youtube.com/watch?v=nDyrDwrSvdQ",
-          "upload_date": "20261105",
-          "date_label": "05 Nov 2026",
-          "ticker": "AIRBNB",
-          "company_name": "Airbnb Inc.",
-          "reason": "Airbnb beat on both EPS and revenue. EPS beat by 11% (316 cents vs 285 cents expected) with 43% year-over-year growth. Revenue beat by 3% ($4.8B vs $4.75B expected) with 19% year-over-year growth. All five core markets (US, France, UK, Canada, Australia) achieved double-digit night growth in Q3. The company generated $4.9 billion in free cash flow over the last year with 35% margins and authorized a $12 billion share buyback program. The business has finally broken out after years of consolidation since its COVID-era IPO.",
-          "when_to_buy": null,
-          "target_price": null,
-          "cautions": "Stock was up 7% for the year despite being a strong performer. Part of the overall market weakness on the day, though the business fundamentals appear sound."
-        }
-      ],
-      "avoids": [],
-      "description": "Online marketplace for short-term rental accommodations and experiences"
     },
     {
       "ticker": "AIRDH",
@@ -500,11 +371,11 @@
     {
       "ticker": "AMAT",
       "company_name": "Applied Materials Inc.",
-      "buy_count": 1,
+      "buy_count": 0,
       "avoid_count": 2,
-      "first_mention_date": "05 Nov 2026",
-      "price_at_first_mention": 319.25,
-      "pct_change_since_rec": 0.7,
+      "first_mention_date": "30 Nov 2026",
+      "price_at_first_mention": 331.63,
+      "pct_change_since_rec": -3.0,
       "market": {
         "ticker": "AMAT",
         "name": "Applied Materials, Inc.",
@@ -543,21 +414,7 @@
         "earnings_date": null,
         "earnings_days": null
       },
-      "buys": [
-        {
-          "channel": "Mr. FIRED Up Wealth",
-          "title": "Why I'm Buying This Stock Market Crash, Best Stocks to Buy Now!",
-          "url": "https://www.youtube.com/watch?v=K6uRyW2JK5A",
-          "upload_date": "20261105",
-          "date_label": "05 Nov 2026",
-          "ticker": "AMAT",
-          "company_name": "Applied Materials Inc.",
-          "reason": "Creator mentions this stock with 44-45 potential downside in worst case scenarios. Semiconductor equipment play that could be impacted by data center slowdown. Trading with earnings today creating uncertainty and volatility.",
-          "when_to_buy": "Wait for 44-45 range if looking for entry; currently experiencing significant selling pressure",
-          "target_price": "Creator indicated potential worst case of $37 with more likely support at $44-$45",
-          "cautions": "Earnings tonight (at time of video) creates uncertainty. Creator explicitly warns this is speculative and not highest quality stock. Significant downside risk in scenario where data center buildout is delayed. Stock down 24% for creator despite small position size."
-        }
-      ],
+      "buys": [],
       "avoids": [
         {
           "channel": "FinTek",
@@ -587,11 +444,11 @@
     {
       "ticker": "AMD",
       "company_name": "Advanced Micro Devices",
-      "buy_count": 16,
+      "buy_count": 15,
       "avoid_count": 2,
-      "first_mention_date": "05 Nov 2026",
-      "price_at_first_mention": 404.4,
-      "pct_change_since_rec": 11.6,
+      "first_mention_date": "08 Nov 2026",
+      "price_at_first_mention": 449.04,
+      "pct_change_since_rec": 0.5,
       "market": {
         "ticker": "AMD",
         "name": "Advanced Micro Devices, Inc.",
@@ -631,19 +488,6 @@
         "earnings_days": null
       },
       "buys": [
-        {
-          "channel": "Mr. FIRED Up Wealth",
-          "title": "Why I'm Buying This Stock Market Crash, Best Stocks to Buy Now!",
-          "url": "https://www.youtube.com/watch?v=K6uRyW2JK5A",
-          "upload_date": "20261105",
-          "date_label": "05 Nov 2026",
-          "ticker": "AMD",
-          "company_name": "Advanced Micro Devices",
-          "reason": "Creator likes the stock but notes it's still trading at high valuations even after 4.5% decline to $415. Previously recommended but creator has been trimming rather than buying given valuation. Just reported strong earnings but being sold off with broader market fear. Has 52% growth with 8.4 P/E gap ratio which is relatively expensive.",
-          "when_to_buy": "Creator not buying at current levels; prefers to trim; would only consider buying if valuation becomes more attractive",
-          "target_price": null,
-          "cautions": "Trading at 84 P/E gap ratio which is expensive relative to growth. Creator specifically states 'we have not been buying AMD, we've been trimming it.' Despite strong earnings beat, sentiment is so negative it's being sold off anyway."
-        },
         {
           "channel": "Jose Najarro Stocks",
           "title": "Nvidia Stock Down 22% \u2014 Is Its 13x Forward P/E a STEAL?",
@@ -1316,33 +1160,6 @@
       "description": "Develops mobile game monetization and analytics software platform"
     },
     {
-      "ticker": "ARISTA",
-      "company_name": "Arista Networks Inc.",
-      "buy_count": 1,
-      "avoid_count": 0,
-      "first_mention_date": "05 Nov 2026",
-      "price_at_first_mention": null,
-      "pct_change_since_rec": null,
-      "market": null,
-      "buys": [
-        {
-          "channel": "Mr. FIRED Up Wealth",
-          "title": "Why I'm Buying This Stock Market Crash, Best Stocks to Buy Now!",
-          "url": "https://www.youtube.com/watch?v=K6uRyW2JK5A",
-          "upload_date": "20261105",
-          "date_label": "05 Nov 2026",
-          "ticker": "ARISTA",
-          "company_name": "Arista Networks Inc.",
-          "reason": "Just crushed earnings but being indiscriminately sold off with all other data center infrastructure plays. Represents quality company being caught in broad sector selloff due to Texas data center policy uncertainty. Creator using this as example of good companies being discounted by fear.",
-          "when_to_buy": null,
-          "target_price": null,
-          "cautions": "Being sold off despite excellent earnings due to sector-wide fear and uncertainty about Texas policy. Market hates uncertainty regardless of fundamentals."
-        }
-      ],
-      "avoids": [],
-      "description": "Designs network switches and software for cloud data centres"
-    },
-    {
       "ticker": "ARM",
       "company_name": "Arm Holdings plc",
       "buy_count": 1,
@@ -1511,8 +1328,8 @@
         "analyst_buy": 38,
         "analyst_hold": 3,
         "analyst_sell": 1,
-        "analyst_target": 2071.86,
-        "analyst_upside_pct": 56.6,
+        "analyst_target": 2070.73,
+        "analyst_upside_pct": 56.5,
         "earnings_date": null,
         "earnings_days": null
       },
@@ -1585,33 +1402,6 @@
       ],
       "avoids": [],
       "description": "Manufactures lithography systems for semiconductor chip production"
-    },
-    {
-      "ticker": "ASTERA",
-      "company_name": "Astera Labs Inc.",
-      "buy_count": 1,
-      "avoid_count": 0,
-      "first_mention_date": "05 Nov 2026",
-      "price_at_first_mention": null,
-      "pct_change_since_rec": null,
-      "market": null,
-      "buys": [
-        {
-          "channel": "Mr. FIRED Up Wealth",
-          "title": "Why I'm Buying This Stock Market Crash, Best Stocks to Buy Now!",
-          "url": "https://www.youtube.com/watch?v=K6uRyW2JK5A",
-          "upload_date": "20261105",
-          "date_label": "05 Nov 2026",
-          "ticker": "ASTERA",
-          "company_name": "Astera Labs Inc.",
-          "reason": "Creator previously recommended at $150 or less for DCA accumulation. Stock ripped to $500 then pulled back. Example of successful parabolic trade where taking profits and having a retracement zone worked out. Now trading after massive selloff with 50% retracement zone lower than original entry.",
-          "when_to_buy": "Creator recommended $150 or less DCA originally; stock has now sold off from $500 highs creating new opportunities at much lower levels",
-          "target_price": "Potential 50% retracement zone would be substantially lower than $500",
-          "cautions": "Extremely volatile spec stock. Crushed earnings but still being sold off. Requires strong conviction and long holding period."
-        }
-      ],
-      "avoids": [],
-      "description": null
     },
     {
       "ticker": "AVGO",
@@ -1772,10 +1562,10 @@
       "ticker": "AXON",
       "company_name": "Axon Enterprise Inc.",
       "buy_count": 6,
-      "avoid_count": 2,
-      "first_mention_date": "05 Nov 2026",
-      "price_at_first_mention": 382.56,
-      "pct_change_since_rec": -4.0,
+      "avoid_count": 1,
+      "first_mention_date": "15 Nov 2026",
+      "price_at_first_mention": 315.43,
+      "pct_change_since_rec": 16.4,
       "market": {
         "ticker": "AXON",
         "name": "Axon Enterprise, Inc.",
@@ -1895,17 +1685,6 @@
         }
       ],
       "avoids": [
-        {
-          "channel": "CouchInvestor",
-          "title": "BLOODBATH DAY! Iren (AAOI, NET) Earnings Call | Q3 2026 Breakdown",
-          "url": "https://www.youtube.com/watch?v=nDyrDwrSvdQ",
-          "upload_date": "20261105",
-          "date_label": "05 Nov 2026",
-          "ticker": "AXON",
-          "company_name": "Axon Enterprise Inc.",
-          "reason": "Axon had a double miss on both revenue and EPS. Revenue missed by 3% ($98M vs $93M expected). EPS missed by 9% ($1.72 vs $1.89 expected). The stock was already down 9% during the day and fell another 4% after hours. Additionally, the company guided lower on 2026 revenue expectations due to no longer expecting approximately $130 million of revenue from a federal customer in 2026.",
-          "risk": "Stock was down 14% after hours. The loss of a major federal customer contract and missing earnings suggests execution challenges. This was once an $800 stock but has been in decline since July 2025."
-        },
         {
           "channel": "CouchInvestor",
           "title": "My Worst Week In The Stock Market. An Honest Review",
@@ -2147,26 +1926,13 @@
     {
       "ticker": "BROADCOM",
       "company_name": "Broadcom Inc.",
-      "buy_count": 5,
+      "buy_count": 4,
       "avoid_count": 0,
-      "first_mention_date": "05 Nov 2026",
+      "first_mention_date": "08 Nov 2026",
       "price_at_first_mention": null,
       "pct_change_since_rec": null,
       "market": null,
       "buys": [
-        {
-          "channel": "Mr. FIRED Up Wealth",
-          "title": "Why I'm Buying This Stock Market Crash, Best Stocks to Buy Now!",
-          "url": "https://www.youtube.com/watch?v=K6uRyW2JK5A",
-          "upload_date": "20261105",
-          "date_label": "05 Nov 2026",
-          "ticker": "BROADCOM",
-          "company_name": "Broadcom Inc.",
-          "reason": "High quality company with strong fundamentals. Creator recommended it at $340 or less with DCA (dollar cost averaging). Currently trading around $301 after hitting a low of $292.80, which aligns with the creator's predicted support zone of $295. Being made a core 5% position in the community portfolio with multiple buys at these levels. Creator believes the stock should recover as a quality semiconductor/infrastructure play despite current data center uncertainty.",
-          "when_to_buy": "$295-$340 range for DCA accumulation; creator bought heavily around $325 average cost basis",
-          "target_price": "$340 fair value; creator thinks it could go higher",
-          "cautions": "Stock could potentially test lower levels around $280 in worst-case scenarios. Not a guaranteed recovery overnight; requires 2-3 year holding horizon. Impacted by potential Texas data center slowdowns from political changes."
-        },
         {
           "channel": "Jose Najarro Stocks",
           "title": "Nvidia Stock Down 22% \u2014 Is Its 13x Forward P/E a STEAL?",
@@ -2518,33 +2284,6 @@
       "description": "Exchange-traded fund tracking cybersecurity company stocks"
     },
     {
-      "ticker": "CLOUDFLARE",
-      "company_name": "Cloudflare Inc.",
-      "buy_count": 1,
-      "avoid_count": 0,
-      "first_mention_date": "05 Nov 2026",
-      "price_at_first_mention": null,
-      "pct_change_since_rec": null,
-      "market": null,
-      "buys": [
-        {
-          "channel": "CouchInvestor",
-          "title": "BLOODBATH DAY! Iren (AAOI, NET) Earnings Call | Q3 2026 Breakdown",
-          "url": "https://www.youtube.com/watch?v=nDyrDwrSvdQ",
-          "upload_date": "20261105",
-          "date_label": "05 Nov 2026",
-          "ticker": "CLOUDFLARE",
-          "company_name": "Cloudflare Inc.",
-          "reason": "Cloudflare beat on both revenue and EPS. Revenue beat by 6% ($782.5M vs $739.7M expected) with 39% year-over-year growth. EPS beat by 12% (38 cents vs 34 cents expected) with 41% year-over-year growth. The company is part of the AI infrastructure ecosystem and is well-positioned as a critical networking and content delivery player. Strong execution on guidance appears to be supporting continued upside.",
-          "when_to_buy": null,
-          "target_price": null,
-          "cautions": "Stock was already down 7% during the day of the call before earnings. The broader market selloff and macro concerns about data center buildout may continue to pressure growth stocks. The creator noted the stock got to $355 at one point but has pulled back significantly."
-        }
-      ],
-      "avoids": [],
-      "description": "Provides internet security, performance, and reliability services"
-    },
-    {
       "ticker": "COHG",
       "company_name": "Coherent",
       "buy_count": 1,
@@ -2610,12 +2349,12 @@
     },
     {
       "ticker": "COHR",
-      "company_name": "Coherent Corp.",
-      "buy_count": 2,
+      "company_name": "Coherent Corp",
+      "buy_count": 1,
       "avoid_count": 0,
-      "first_mention_date": "05 Nov 2026",
-      "price_at_first_mention": 169.76,
-      "pct_change_since_rec": 43.9,
+      "first_mention_date": "19 Nov 2026",
+      "price_at_first_mention": 187.22,
+      "pct_change_since_rec": 30.5,
       "market": {
         "ticker": "COHR",
         "name": "Coherent Corp.",
@@ -2655,19 +2394,6 @@
         "earnings_days": null
       },
       "buys": [
-        {
-          "channel": "Mr. FIRED Up Wealth",
-          "title": "Why I'm Buying This Stock Market Crash, Best Stocks to Buy Now!",
-          "url": "https://www.youtube.com/watch?v=K6uRyW2JK5A",
-          "upload_date": "20261105",
-          "date_label": "05 Nov 2026",
-          "ticker": "COHR",
-          "company_name": "Coherent Corp.",
-          "reason": "Photonics/optical play that creator previously owned. Originally bought at $65 and trimmed at much higher levels. Currently crushed with stock at $168 but creator who held 'house shares' is not stressed about drawdown due to profit-taking strategy.",
-          "when_to_buy": "Creator mentions this as historical reference showing importance of trimming parabolic runs. Could represent buying opportunity at these levels for patient investors",
-          "target_price": null,
-          "cautions": "Stock went from $440 all-time high to $168, demonstrating extreme volatility. Profit margins not specified as strongly as competitors. Speculative play requiring long holding horizon and small position size. Exposure to potential data center demand destruction."
-        },
         {
           "channel": "Mr. FIRED Up Wealth",
           "title": "Why I'm Buying These 10 Stocks! Best Stocks to Buy Now!",
@@ -3113,8 +2839,8 @@
         "ma50": 220.2,
         "ma200": 197.37,
         "ma_signal": "golden_cross",
-        "pe_trailing": 16.489477,
-        "pe_forward": 11.246843,
+        "pe_trailing": 16.063278,
+        "pe_forward": 11.179799,
         "peg_ratio": 0.37,
         "revenue_growth": 0.134,
         "earnings_growth": 0.128,
@@ -3191,8 +2917,8 @@
         "analyst_buy": 39,
         "analyst_hold": 12,
         "analyst_sell": 1,
-        "analyst_target": 250.42,
-        "analyst_upside_pct": -6.3,
+        "analyst_target": 251.27,
+        "analyst_upside_pct": -6.0,
         "earnings_date": null,
         "earnings_days": null
       },
@@ -3659,31 +3385,6 @@
       "description": "Delivers satellite-based high-speed internet to smartphones"
     },
     {
-      "ticker": "DRAFTKINGS",
-      "company_name": "DraftKings Inc.",
-      "buy_count": 0,
-      "avoid_count": 1,
-      "first_mention_date": "05 Nov 2026",
-      "price_at_first_mention": null,
-      "pct_change_since_rec": null,
-      "market": null,
-      "buys": [],
-      "avoids": [
-        {
-          "channel": "CouchInvestor",
-          "title": "BLOODBATH DAY! Iren (AAOI, NET) Earnings Call | Q3 2026 Breakdown",
-          "url": "https://www.youtube.com/watch?v=nDyrDwrSvdQ",
-          "upload_date": "20261105",
-          "date_label": "05 Nov 2026",
-          "ticker": "DRAFTKINGS",
-          "company_name": "DraftKings Inc.",
-          "reason": "DraftKings missed on both EPS and revenue. EPS missed by 112% (negative 53 cents vs negative 25 cents expected). Revenue missed by 4% ($1.32B vs $1.39B expected). EPS was down 104% year-over-year and the stock fell 20% immediately. The creator noted that prediction markets have really messed up the business models for sports betting companies, and the numbers are just not pretty on the print.",
-          "risk": "Stock down 20% on the day. Structural challenges to the business model from prediction markets."
-        }
-      ],
-      "description": "Operates daily fantasy sports and online sports betting platforms"
-    },
-    {
       "ticker": "EFV",
       "company_name": "iShares MSCI EAFE Value ETF",
       "buy_count": 1,
@@ -3850,11 +3551,11 @@
     {
       "ticker": "FICO",
       "company_name": "Fair Isaac Corporation",
-      "buy_count": 3,
+      "buy_count": 2,
       "avoid_count": 0,
-      "first_mention_date": "05 Nov 2026",
-      "price_at_first_mention": 707.4,
-      "pct_change_since_rec": -7.6,
+      "first_mention_date": "25 Nov 2026",
+      "price_at_first_mention": 699.81,
+      "pct_change_since_rec": -6.6,
       "market": {
         "ticker": "FICO",
         "name": "Fair Isaac Corporation",
@@ -3894,19 +3595,6 @@
         "earnings_days": null
       },
       "buys": [
-        {
-          "channel": "CouchInvestor",
-          "title": "We Need To Honestly Talk About This Crash...",
-          "url": "https://www.youtube.com/watch?v=p2fpLPGrA5c",
-          "upload_date": "20261105",
-          "date_label": "05 Nov 2026",
-          "ticker": "FICO",
-          "company_name": "Fair Isaac Corporation",
-          "reason": "Creator identifies FICO as a value hunting opportunity during the AI-driven market bloodbath. FICO had the most successful year in company history with revenue up 27% year-over-year, scores up 33%, software up 19%, non-GAAP EPS up 43% year-over-year. Full-year revenue up 27% with courses up 41%, non-GAAP EPS up 44%, non-GAAP net income up 35%, and free cash flow over $1 billion up 40%. Software segment shows 72% platform ARR growth, 156% platform net retention, trailing 12-month ACV bookings of $140 million up 36% year-over-year, and 30% software segment margins. The stock is down significantly year-to-date despite exceptional fundamentals due to political headwinds unrelated to business quality. Shares outstanding declined 10% over 12 months showing shareholder-friendly capital allocation.",
-          "when_to_buy": "During current market weakness; down significantly year-to-date despite strong results",
-          "target_price": null,
-          "cautions": "Stock has been down 50% year-to-date due to political fights in the US around housing affordability, not business fundamentals. Guidance for fiscal 27 was not given, creating uncertainty. Company is reducing transparency on score pricing (moving to customized pricing by lender kept private), which may create headline risk though it makes business sense for FICO. However, creator emphasizes business fundamentals remain very strong and political risk is likely temporary."
-        },
         {
           "channel": "CouchInvestor",
           "title": "The Jensen Pump Lasted One Day. Let's Talk About This Crash",
@@ -4002,11 +3690,11 @@
     {
       "ticker": "GLW",
       "company_name": "Corning Inc.",
-      "buy_count": 2,
+      "buy_count": 1,
       "avoid_count": 0,
-      "first_mention_date": "05 Nov 2026",
-      "price_at_first_mention": 103.43,
-      "pct_change_since_rec": 9.2,
+      "first_mention_date": "19 Nov 2026",
+      "price_at_first_mention": 94.38,
+      "pct_change_since_rec": 19.7,
       "market": {
         "ticker": "GLW",
         "name": "Corning Incorporated",
@@ -4048,19 +3736,6 @@
       "buys": [
         {
           "channel": "Mr. FIRED Up Wealth",
-          "title": "Why I'm Buying This Stock Market Crash, Best Stocks to Buy Now!",
-          "url": "https://www.youtube.com/watch?v=K6uRyW2JK5A",
-          "upload_date": "20261105",
-          "date_label": "05 Nov 2026",
-          "ticker": "GLW",
-          "company_name": "Corning Inc.",
-          "reason": "Small position initiated in community portfolio. Photonics play with exposure to data center buildout. Trading with reasonable profit margins at 36%. Down 13% representing potential entry point for quality infrastructure play that could benefit from long-term data center growth.",
-          "when_to_buy": "Creator added a small position around $100 price level",
-          "target_price": "Creator indicated $100 was approximate entry area with potential for $87.99 S3 support level",
-          "cautions": "Growth at 17.6% with valuation at 4.24 P/E is not cheap. Air pocket chart pattern suggests stock came down from parabolic run. Could go lower. Only add as small speculative position (1-2% of portfolio). Data center policy changes could impact demand."
-        },
-        {
-          "channel": "Mr. FIRED Up Wealth",
           "title": "Why I'm Buying These 10 Stocks! Best Stocks to Buy Now!",
           "url": "https://www.youtube.com/watch?v=mYiLeZ6r0_0",
           "upload_date": "20261119",
@@ -4079,11 +3754,11 @@
     {
       "ticker": "GOOGL",
       "company_name": "Alphabet Inc.",
-      "buy_count": 19,
+      "buy_count": 18,
       "avoid_count": 2,
-      "first_mention_date": "05 Nov 2026",
-      "price_at_first_mention": 282.57,
-      "pct_change_since_rec": 1.0,
+      "first_mention_date": "07 Nov 2026",
+      "price_at_first_mention": 284.78,
+      "pct_change_since_rec": 0.2,
       "market": {
         "ticker": "GOOGL",
         "name": "Alphabet Inc.",
@@ -4123,19 +3798,6 @@
         "earnings_days": null
       },
       "buys": [
-        {
-          "channel": "CouchInvestor",
-          "title": "We Need To Honestly Talk About This Crash...",
-          "url": "https://www.youtube.com/watch?v=p2fpLPGrA5c",
-          "upload_date": "20261105",
-          "date_label": "05 Nov 2026",
-          "ticker": "GOOGL",
-          "company_name": "Alphabet Inc.",
-          "reason": "Creator bought a little bit of Google during the market crash. He is leaning towards the big guys during the selloff. Google Cloud is growing significantly, with AWS also expected to grow over 40% over the next two years despite the current market panic around AI infrastructure spending.",
-          "when_to_buy": "During market weakness/crash conditions; creator was buying on the day of significant market decline",
-          "target_price": null,
-          "cautions": "Post-midterm election uncertainty around data center permitting, though the underlying growth thesis remains intact."
-        },
         {
           "channel": "CouchInvestor",
           "title": "2027 Market Predictions: Here\u2019s What We\u2019re Actually Doing",
@@ -4896,70 +4558,6 @@
       "description": null
     },
     {
-      "ticker": "IREN",
-      "company_name": "Iren (iRen)",
-      "buy_count": 1,
-      "avoid_count": 0,
-      "first_mention_date": "05 Nov 2026",
-      "price_at_first_mention": 18.03,
-      "pct_change_since_rec": -19.7,
-      "market": {
-        "ticker": "IREN",
-        "name": "IREN LIMITED",
-        "currency": "USD",
-        "sector": "Financial Services",
-        "industry": "Capital Markets",
-        "market_cap": 6144694784,
-        "current_price": 14.48,
-        "daily_change_pct": -11.17,
-        "month_change_pct": -19.69,
-        "week52_high": 70.71,
-        "week52_high_date": "03 Jun 2026",
-        "week52_low": 11.34,
-        "week52_low_date": "25 Nov 2026",
-        "rsi": 37.7,
-        "rsi_label": "neutral",
-        "ma50": 25.54,
-        "ma200": 40.48,
-        "ma_signal": "death_cross",
-        "pe_trailing": null,
-        "pe_forward": 53.629627,
-        "peg_ratio": null,
-        "revenue_growth": -0.05,
-        "earnings_growth": null,
-        "free_cashflow": -8780918784,
-        "profit_margins": -1.94332,
-        "debt_to_equity": 199.668,
-        "beta": 4.426,
-        "short_percent": 0.2827,
-        "dividend_yield": 0.0,
-        "analyst_buy": 15,
-        "analyst_hold": 5,
-        "analyst_sell": 0,
-        "analyst_target": 49.72,
-        "analyst_upside_pct": 243.4,
-        "earnings_date": null,
-        "earnings_days": null
-      },
-      "buys": [
-        {
-          "channel": "CouchInvestor",
-          "title": "BLOODBATH DAY! Iren (AAOI, NET) Earnings Call | Q3 2026 Breakdown",
-          "url": "https://www.youtube.com/watch?v=nDyrDwrSvdQ",
-          "upload_date": "20261105",
-          "date_label": "05 Nov 2026",
-          "ticker": "IREN",
-          "company_name": "Iren (iRen)",
-          "reason": "The company signed new multi-year contracts with leading Frontier AI labs, achieved $200M in AI cloud revenue (up 183% QoQ), doubled operating ARR to $1B, and improved adjusted EBITDAR margin from 14% to 29%. Most importantly, they secured contracts at $22M per megawatt on 5-year terms with 90% GPU capex prepaid by customers, plus shorter-term contracts at $40M per megawatt. The company owns land, power, data centers, and compute vertically, giving them control over delivery and economics. Operating capacity rose 127% in the quarter. The business model demonstrates strong unit economics with GPU paybacks around 18 months and the ability to fund growth through customer prepayments and equipment financing rather than expensive capital raises.",
-          "when_to_buy": "After significant pullback from $108 to below $50 on market-wide selloff unrelated to fundamentals",
-          "target_price": null,
-          "cautions": "The company disclosed a 35 gigawatt development pipeline but acknowledged in fine print that these are speculative projects at various stages with no assurance they will be secured or developed. Many projects have not yet executed grid connection agreements. The 4 billion of operating ARR target has been pushed from year-end 2026 to January/February 2027 due to customer design changes and supplier timing issues. Market sentiment and capital availability remain constrained."
-        }
-      ],
-      "avoids": [],
-      "description": "Owns and operates data centers and mines Bitcoin cryptocurrency"
-    },
-    {
       "ticker": "IRON",
       "company_name": "Iron (specific company not fully identified)",
       "buy_count": 0,
@@ -4976,7 +4574,7 @@
         "market_cap": 3951578624,
         "current_price": 86.77,
         "daily_change_pct": -1.54,
-        "month_change_pct": null,
+        "month_change_pct": 10.58,
         "week52_high": 99.5,
         "week52_high_date": "08 Dec 2025",
         "week52_low": 40.0,
@@ -5073,8 +4671,8 @@
         "analyst_buy": 32,
         "analyst_hold": 3,
         "analyst_sell": 1,
-        "analyst_target": 36.76,
-        "analyst_upside_pct": 46.2,
+        "analyst_target": 36.84,
+        "analyst_upside_pct": 46.5,
         "earnings_date": null,
         "earnings_days": null
       },
@@ -5546,11 +5144,11 @@
     {
       "ticker": "LUMN",
       "company_name": "Lumentum Holdings Inc.",
-      "buy_count": 2,
+      "buy_count": 1,
       "avoid_count": 1,
-      "first_mention_date": "05 Nov 2026",
-      "price_at_first_mention": 3.98,
-      "pct_change_since_rec": -2.8,
+      "first_mention_date": "07 Nov 2026",
+      "price_at_first_mention": 3.99,
+      "pct_change_since_rec": -3.0,
       "market": {
         "ticker": "LUMN",
         "name": "Lumen Technologies, Inc.",
@@ -5593,19 +5191,6 @@
         {
           "channel": "Mr. FIRED Up Wealth",
           "title": "Why I'm Buying This Stock Market Crash, Best Stocks to Buy Now!",
-          "url": "https://www.youtube.com/watch?v=K6uRyW2JK5A",
-          "upload_date": "20261105",
-          "date_label": "05 Nov 2026",
-          "ticker": "LUMN",
-          "company_name": "Lumentum Holdings Inc.",
-          "reason": "Photonics play with exceptional 47% profit margins, among the best in the semiconductor/optical segment. Sold off from parabolic levels creating 50% retracement opportunity. Creator has built position over time and is DCA into this pullback. Quality optical component play for data center infrastructure.",
-          "when_to_buy": "Looking for 50% retracement zone; opportunistic buying at current depressed levels after parabolic run from $22 to previous highs",
-          "target_price": null,
-          "cautions": "Stock is speculative with significant exposure to data center cycle. Could go substantially lower if semiconductor cycle deteriorates. Requires 2-3 year holding period. Not for short-term traders."
-        },
-        {
-          "channel": "Mr. FIRED Up Wealth",
-          "title": "Why I'm Buying This Stock Market Crash, Best Stocks to Buy Now!",
           "url": "https://www.youtube.com/watch?v=MyU2lMEaURY",
           "upload_date": "20261125",
           "date_label": "25 Nov 2026",
@@ -5633,75 +5218,13 @@
       "description": "Provides networking services including fiber, IP, and managed security"
     },
     {
-      "ticker": "LYFT",
-      "company_name": "Lyft Inc.",
-      "buy_count": 0,
-      "avoid_count": 1,
-      "first_mention_date": "05 Nov 2026",
-      "price_at_first_mention": 17.84,
-      "pct_change_since_rec": -5.7,
-      "market": {
-        "ticker": "LYFT",
-        "name": "Lyft, Inc.",
-        "currency": "USD",
-        "sector": "Technology",
-        "industry": "Software - Application",
-        "market_cap": 6359993856,
-        "current_price": 16.83,
-        "daily_change_pct": -1.12,
-        "month_change_pct": -5.66,
-        "week52_high": 23.25,
-        "week52_high_date": "05 Dec 2025",
-        "week52_low": 12.46,
-        "week52_low_date": "30 Mar 2026",
-        "rsi": 49.0,
-        "rsi_label": "neutral",
-        "ma50": 16.61,
-        "ma200": 15.19,
-        "ma_signal": "golden_cross",
-        "pe_trailing": 2.4970326,
-        "pe_forward": 8.1937685,
-        "peg_ratio": 0.0,
-        "revenue_growth": 0.081,
-        "earnings_growth": null,
-        "free_cashflow": 976841472,
-        "profit_margins": 0.40672,
-        "debt_to_equity": 43.203,
-        "beta": 2.005,
-        "short_percent": 0.21,
-        "dividend_yield": 0.0,
-        "analyst_buy": 13,
-        "analyst_hold": 31,
-        "analyst_sell": 1,
-        "analyst_target": 19.42,
-        "analyst_upside_pct": 15.4,
-        "earnings_date": null,
-        "earnings_days": null
-      },
-      "buys": [],
-      "avoids": [
-        {
-          "channel": "CouchInvestor",
-          "title": "BLOODBATH DAY! Iren (AAOI, NET) Earnings Call | Q3 2026 Breakdown",
-          "url": "https://www.youtube.com/watch?v=nDyrDwrSvdQ",
-          "upload_date": "20261105",
-          "date_label": "05 Nov 2026",
-          "ticker": "LYFT",
-          "company_name": "Lyft Inc.",
-          "reason": "Lyft returned to unprofitability, missing on EPS by 115% (negative 3 cents vs 20 cents expected). EPS was down 127% year-over-year. Revenue missed by 5% ($1.82B vs $1.91B expected) with only 8% year-over-year growth. The creator noted there must have been some accounting issue explaining the EPS miss, but the company clearly struggled.",
-          "risk": "Return to losses after previously being profitable represents a significant negative development."
-        }
-      ],
-      "description": "Operates peer-to-peer ridesharing network connecting drivers with riders"
-    },
-    {
       "ticker": "MELI",
-      "company_name": "Mercado Libre Inc.",
-      "buy_count": 9,
+      "company_name": "Mercado Libre",
+      "buy_count": 7,
       "avoid_count": 0,
-      "first_mention_date": "05 Nov 2026",
-      "price_at_first_mention": 1530.28,
-      "pct_change_since_rec": -3.3,
+      "first_mention_date": "07 Nov 2026",
+      "price_at_first_mention": 1510.0,
+      "pct_change_since_rec": -2.0,
       "market": {
         "ticker": "MELI",
         "name": "MercadoLibre, Inc.",
@@ -5741,32 +5264,6 @@
         "earnings_days": null
       },
       "buys": [
-        {
-          "channel": "CouchInvestor",
-          "title": "We Need To Honestly Talk About This Crash...",
-          "url": "https://www.youtube.com/watch?v=p2fpLPGrA5c",
-          "upload_date": "20261105",
-          "date_label": "05 Nov 2026",
-          "ticker": "MELI",
-          "company_name": "Mercado Libre Inc.",
-          "reason": "Creator states this is now the top position in his retirement portfolio and remains extremely bullish on it. The company achieved 30 consecutive quarters of over 30% revenue growth with 45% growth this quarter. Every cost lever shows deliberate investment choices: Brazil cost per shipment keeps falling, share gains in commerce and fintech in every major market are expanding, items sold per unique active buyer up 22% year-over-year, unique buyers up 22%, items per buyer up 12%, same-day/next-day shipments up 49%. The company is in an investment cycle with expanding GMV and user metrics that show the investments are working. Management is world-class with two decades of successful execution.",
-          "when_to_buy": "Long-term hold; suitable for patient investors who can tolerate the investment cycle and near-term margin compression",
-          "target_price": null,
-          "cautions": "Operating income is shrinking despite 45% revenue growth due to deliberate investments. Margins are coming down due to investment cycle. New investment areas keep appearing. Net interest margin, losses, and late-stage credit trends are softening. Q4 risks include fulfillment cost reversal after holiday season peak, net interest margin stabilization timing unclear, and Argentina peso plus Brazil labor cost impacts. Requires patience as investment cycle continues before efficiency gains materialize."
-        },
-        {
-          "channel": "Daniel Pronk",
-          "title": "I'm Buying More MELI Stock - Here's Why The Market's Wrong",
-          "url": "https://www.youtube.com/watch?v=WdkKqM8GPcA",
-          "upload_date": "20261105",
-          "date_label": "05 Nov 2026",
-          "ticker": "MELI",
-          "company_name": "Mercado Libre",
-          "reason": "The creator is buying more MELI stock despite a 12.4% sell-off after earnings because he believes the market is wrong about the company's value proposition. MELI is sacrificing short-term margins to invest in growth and market share, which the creator views as value-accretive. Revenue grew 45% year-over-year (41% FX-neutral), total payment volume grew 53% year-over-year to $109 billion, and gross merchandise volume grew 38% year-over-year to $23 billion. The company is expanding its fintech ecosystem (93 million monthly active users, up 29% YoY) alongside its e-commerce platform, with ecosystem users generating 3-4x higher average revenue per user. Brazil, their largest market, is accelerating to 50% revenue growth, and Mexico and fintech segments remain strong despite some deceleration. Non-performing loan ratios remain near record lows (15-90 day NPLs at 7%) despite 62% credit portfolio growth and macro headwinds in their operating regions. The creator argues that underlying profitability is actually increasing but being reinvested, and calculates potential hidden profits around $6 billion annually ($4B from fintech, $1B from advertising, $1B from e-commerce) on a $76 billion market cap, implying 13x forward earnings multiple. He believes the stock will be worth substantially more in 5-10 years with 20%+ annual growth continuing, and that the business has decades of compounding potential left in Latin America.",
-          "when_to_buy": "The creator bought more shares immediately following the post-earnings sell-off on the day of this video, indicating conviction in near-term entry despite near 52-week lows.",
-          "target_price": null,
-          "cautions": "Operating income declined 6% year-over-year despite 45% revenue growth, showing margin compression. Net interest margin in fintech declined from 21% to 20.1% due to aggressive credit portfolio growth. Over 90-day non-performing loans are uptrending to 19.3%, though the creator notes this is less material than 15-90 day NPLs. Mexico's commerce segment decelerated materially from 42% to 25% growth in GMV and 34% to 21% in items sold. Political landscape in Brazil poses potential short-term noise, though the creator dismisses this as non-material long-term. The creator explicitly acknowledges he does not know if the stock will rise in the next 1, 3, 6, or even 12 months, and that this thesis requires faith in long-term execution. Market is currently punishing the stock for investing rather than optimizing short-term profits."
-        },
         {
           "channel": "Daniel Pronk",
           "title": "2 Stocks I'm Buying While The Market Crashes",
@@ -5865,11 +5362,11 @@
     {
       "ticker": "META",
       "company_name": "Meta Platforms Inc.",
-      "buy_count": 18,
+      "buy_count": 17,
       "avoid_count": 1,
-      "first_mention_date": "05 Nov 2026",
-      "price_at_first_mention": 605.08,
-      "pct_change_since_rec": 3.4,
+      "first_mention_date": "07 Nov 2026",
+      "price_at_first_mention": 610.15,
+      "pct_change_since_rec": 2.5,
       "market": {
         "ticker": "META",
         "name": "Meta Platforms, Inc.",
@@ -5909,19 +5406,6 @@
         "earnings_days": null
       },
       "buys": [
-        {
-          "channel": "CouchInvestor",
-          "title": "We Need To Honestly Talk About This Crash...",
-          "url": "https://www.youtube.com/watch?v=p2fpLPGrA5c",
-          "upload_date": "20261105",
-          "date_label": "05 Nov 2026",
-          "ticker": "META",
-          "company_name": "Meta Platforms Inc.",
-          "reason": "Creator bought a little bit of Meta during the market crash. He is leaning towards the big guys during the selloff rather than smaller names. Meta's president indicated that while new data center permits may become more difficult post-midterms, expanding existing data centers should not face significant issues, and newly elected officials want to work with Meta to ensure job growth continues efficiently.",
-          "when_to_buy": "During market weakness/crash conditions; creator was buying on the day of significant market decline",
-          "target_price": null,
-          "cautions": "Post-midterm election uncertainty around data center permitting in the US, though existing expansions appear protected. This is a shorter-term tactical buy during panic rather than a long-term conviction call."
-        },
         {
           "channel": "CouchInvestor",
           "title": "2027 Market Predictions: Here\u2019s What We\u2019re Actually Doing",
@@ -6356,8 +5840,8 @@
         "ma50": 202.64,
         "ma200": 191.5,
         "ma_signal": "golden_cross",
-        "pe_trailing": 90.42262,
-        "pe_forward": 17.560673,
+        "pe_trailing": 94.94375,
+        "pe_forward": 17.55507,
         "peg_ratio": 18.58,
         "revenue_growth": 0.521,
         "earnings_growth": -0.659,
@@ -6460,11 +5944,11 @@
     {
       "ticker": "MSFT",
       "company_name": "Microsoft Corporation",
-      "buy_count": 4,
+      "buy_count": 3,
       "avoid_count": 1,
-      "first_mention_date": "05 Nov 2026",
-      "price_at_first_mention": 535.93,
-      "pct_change_since_rec": -16.0,
+      "first_mention_date": "10 Nov 2026",
+      "price_at_first_mention": 521.12,
+      "pct_change_since_rec": -13.6,
       "market": {
         "ticker": "MSFT",
         "name": "Microsoft Corporation",
@@ -6504,19 +5988,6 @@
         "earnings_days": null
       },
       "buys": [
-        {
-          "channel": "Mr. FIRED Up Wealth",
-          "title": "Why I'm Buying This Stock Market Crash, Best Stocks to Buy Now!",
-          "url": "https://www.youtube.com/watch?v=K6uRyW2JK5A",
-          "upload_date": "20261105",
-          "date_label": "05 Nov 2026",
-          "ticker": "MSFT",
-          "company_name": "Microsoft Corporation",
-          "reason": "Core long-term holding owned since 2012. Creator uses this as example of buy-and-hold-and-monitor strategy that has created wealth. Quality AI infrastructure play with strong competitive moat.",
-          "when_to_buy": null,
-          "target_price": null,
-          "cautions": null
-        },
         {
           "channel": "CouchInvestor",
           "title": "Jensen Huang Is Back at Nvidia. Here's What I'm Doing Now",
@@ -6574,12 +6045,12 @@
     },
     {
       "ticker": "MSTR",
-      "company_name": "MicroStrategy Inc.",
-      "buy_count": 2,
+      "company_name": "MicroStrategy",
+      "buy_count": 1,
       "avoid_count": 0,
-      "first_mention_date": "05 Nov 2026",
-      "price_at_first_mention": 129.3,
-      "pct_change_since_rec": -50.2,
+      "first_mention_date": "29 Nov 2026",
+      "price_at_first_mention": 81.62,
+      "pct_change_since_rec": -21.1,
       "market": {
         "ticker": "MSTR",
         "name": "Strategy Inc",
@@ -6620,19 +6091,6 @@
       },
       "buys": [
         {
-          "channel": "Mr. FIRED Up Wealth",
-          "title": "Why I'm Buying This Stock Market Crash, Best Stocks to Buy Now!",
-          "url": "https://www.youtube.com/watch?v=K6uRyW2JK5A",
-          "upload_date": "20261105",
-          "date_label": "05 Nov 2026",
-          "ticker": "MSTR",
-          "company_name": "MicroStrategy Inc.",
-          "reason": "Creator bought Marcato Libre (likely meant MicroStrategy based on context) explicitly stating personal conviction in the company despite detractors dismissing it. Represents contrarian buying during market pessimism on growth/speculative names.",
-          "when_to_buy": "Bought during market selloff at depressed valuations",
-          "target_price": null,
-          "cautions": "Creator explicitly states this is a personal choice and other investors may disagree with the quality assessment. High-risk speculative position. Subject to sentiment shifts in growth stocks."
-        },
-        {
           "channel": "CouchInvestor",
           "title": "I Just Sold Half of a Long Term Position. Here's Why",
           "url": "https://www.youtube.com/watch?v=VMYAAk3YXxQ",
@@ -6652,9 +6110,9 @@
     {
       "ticker": "MU",
       "company_name": "Micron Technology",
-      "buy_count": 17,
+      "buy_count": 16,
       "avoid_count": 0,
-      "first_mention_date": "05 Nov 2026",
+      "first_mention_date": "06 Nov 2026",
       "price_at_first_mention": 656.39,
       "pct_change_since_rec": 10.8,
       "market": {
@@ -6696,19 +6154,6 @@
         "earnings_days": null
       },
       "buys": [
-        {
-          "channel": "Mr. FIRED Up Wealth",
-          "title": "Why I'm Buying This Stock Market Crash, Best Stocks to Buy Now!",
-          "url": "https://www.youtube.com/watch?v=K6uRyW2JK5A",
-          "upload_date": "20261105",
-          "date_label": "05 Nov 2026",
-          "ticker": "MU",
-          "company_name": "Micron Technology",
-          "reason": "Trading well below intrinsic value with attractive technicals showing 50% retracement opportunity. Originally recommended at $65 in December 2024. Creator believes the stock should be worth significantly more than current $68.5 trading price based on fundamentals. Strong growth at 200%+ year-over-year with PEG ratio of 0.1, indicating extreme value relative to growth. Texas data center concerns are overblown as they don't impact existing projects/construction until 2028.",
-          "when_to_buy": "Buy zone in the $50-$68.5 range; use DCA strategy rather than lump sum",
-          "target_price": "Should be worth more than $68.5 based on fundamentals; creator implied significantly higher valuation justified",
-          "cautions": "Stock could test lower levels potentially into the $40-$50 range. Market fears the entire chip cycle is over, which creator disputes. Requires patience and 2-3 year investment horizon. Earnings and guidance could create additional near-term volatility."
-        },
         {
           "channel": "CouchInvestor",
           "title": "The Worst Business in Tech Just Printed an 80% Margin",
@@ -7038,33 +6483,6 @@
       "description": "Cloud infrastructure and AI computing services provider"
     },
     {
-      "ticker": "NBUS",
-      "company_name": "Nebius Group",
-      "buy_count": 1,
-      "avoid_count": 0,
-      "first_mention_date": "05 Nov 2026",
-      "price_at_first_mention": null,
-      "pct_change_since_rec": null,
-      "market": null,
-      "buys": [
-        {
-          "channel": "CouchInvestor",
-          "title": "We Need To Honestly Talk About This Crash...",
-          "url": "https://www.youtube.com/watch?v=p2fpLPGrA5c",
-          "upload_date": "20261105",
-          "date_label": "05 Nov 2026",
-          "ticker": "NBUS",
-          "company_name": "Nebius Group",
-          "reason": "Creator mentions Nebius reports next week and notes that it looks very attractive at current prices. Despite being down close to 15% on the day along with other neo-cloud names, the underlying fundamentals of AI infrastructure demand remain intact. Creator is considering whether to buy before earnings, indicating conviction in the long-term thesis despite short-term price weakness.",
-          "when_to_buy": "Before earnings report next week; currently trading at attractive valuations due to market panic",
-          "target_price": null,
-          "cautions": "Nebius is down over 50% from 52-week highs along with other neocloud names. Stock was down approximately 15% on day of video. Post-midterm election data center permitting concerns may impact US expansion, though Nebius does not have significant Texas data center portfolio and existing moratorium was already known. Creator acknowledges the volatility but sees the panic as overdone."
-        }
-      ],
-      "avoids": [],
-      "description": "Provides full-stack GPU cloud infrastructure for AI applications"
-    },
-    {
       "ticker": "NEBIUS",
       "company_name": "Nebius",
       "buy_count": 3,
@@ -7354,8 +6772,8 @@
         "analyst_buy": 23,
         "analyst_hold": 8,
         "analyst_sell": 3,
-        "analyst_target": 345.11,
-        "analyst_upside_pct": -10.1,
+        "analyst_target": 346.36,
+        "analyst_upside_pct": -9.8,
         "earnings_date": null,
         "earnings_days": null
       },
@@ -7672,11 +7090,11 @@
     {
       "ticker": "NVDA",
       "company_name": "Nvidia Corporation",
-      "buy_count": 39,
+      "buy_count": 37,
       "avoid_count": 5,
-      "first_mention_date": "05 Nov 2026",
-      "price_at_first_mention": 181.6,
-      "pct_change_since_rec": -23.6,
+      "first_mention_date": "07 Nov 2026",
+      "price_at_first_mention": 186.64,
+      "pct_change_since_rec": -25.6,
       "market": {
         "ticker": "NVDA",
         "name": "NVIDIA Corporation",
@@ -7716,32 +7134,6 @@
         "earnings_days": null
       },
       "buys": [
-        {
-          "channel": "Mr. FIRED Up Wealth",
-          "title": "Why I'm Buying This Stock Market Crash, Best Stocks to Buy Now!",
-          "url": "https://www.youtube.com/watch?v=K6uRyW2JK5A",
-          "upload_date": "20261105",
-          "date_label": "05 Nov 2026",
-          "ticker": "NVDA",
-          "company_name": "Nvidia Corporation",
-          "reason": "Creator added some shares around current levels despite high valuation (30 PEG ratio, 82% growth). This is positioned as a fringe play rather than core position. Creator has owned Nvidia since 2017 and maintains conviction on the company as essential AI infrastructure play. Not recommending massive buying but selective accumulation in this correction using DCA approach.",
-          "when_to_buy": "Creator buying in small amounts at these levels; targeting under $500 ideally but uncertainty about reaching that level",
-          "target_price": "Creator purchased around these levels (likely $180-$190 range based on context) but acknowledges uncertainty on lower bound",
-          "cautions": "Trading at premium valuation even after selloff. Could be one that goes significantly lower if AI cycle perception shifts. Creator explicitly calls this a 'fringe play' not a core holding, meaning it's speculative and position sizing should be small. Could test $480-$500 or potentially lower."
-        },
-        {
-          "channel": "CouchInvestor",
-          "title": "We Need To Honestly Talk About This Crash...",
-          "url": "https://www.youtube.com/watch?v=p2fpLPGrA5c",
-          "upload_date": "20261105",
-          "date_label": "05 Nov 2026",
-          "ticker": "NVDA",
-          "company_name": "Nvidia Corporation",
-          "reason": "Creator bought a little bit of Nvidia during the market crash despite the stock being down 6.7% on the day. AMD and Nvidia are still expected to grow at least 70-80% next year based on management guidance, which has not changed despite recent market turmoil. The capex spending from hyperscalers is still planned and committed, and the growth story for semiconductors remains intact based on actual reported results and management commentary.",
-          "when_to_buy": "During market weakness/crash conditions; creator was buying on the day of significant market decline",
-          "target_price": null,
-          "cautions": "Semiconductor sector experiencing significant sell-off pressure despite strong fundamentals. AMD reported amazing results and guidance but still fell 12% on the day, showing sentiment-driven rather than fundamentals-driven selling. Creator acknowledges the irrationality but sees it as opportunity."
-        },
         {
           "channel": "CouchInvestor",
           "title": "2027 Market Predictions: Here\u2019s What We\u2019re Actually Doing",
@@ -8350,53 +7742,52 @@
       "description": null
     },
     {
-      "ticker": "OPENDOOR",
-      "company_name": "OpenDoor Technologies Inc.",
-      "buy_count": 0,
-      "avoid_count": 1,
-      "first_mention_date": "05 Nov 2026",
-      "price_at_first_mention": null,
-      "pct_change_since_rec": null,
-      "market": null,
-      "buys": [],
-      "avoids": [
-        {
-          "channel": "CouchInvestor",
-          "title": "BLOODBATH DAY! Iren (AAOI, NET) Earnings Call | Q3 2026 Breakdown",
-          "url": "https://www.youtube.com/watch?v=nDyrDwrSvdQ",
-          "upload_date": "20261105",
-          "date_label": "05 Nov 2026",
-          "ticker": "OPENDOOR",
-          "company_name": "OpenDoor Technologies Inc.",
-          "reason": "OpenDoor had a double miss on both revenue and EPS. Revenue missed by 3% (just over $1B vs $1.03B expected). EPS missed by 35% (negative 23 cents vs negative 17 cents expected). Despite being a relatively close miss on revenue, the company clearly underperformed expectations.",
-          "risk": "Stock was up 4% after hours despite the double miss, suggesting market expectations were extremely low going in."
-        }
-      ],
-      "description": "Buys and sells residential properties using algorithmic pricing"
-    },
-    {
       "ticker": "ORCL",
       "company_name": "Oracle Corporation",
-      "buy_count": 6,
+      "buy_count": 5,
       "avoid_count": 1,
-      "first_mention_date": "05 Nov 2026",
-      "price_at_first_mention": 115.16,
-      "pct_change_since_rec": null,
-      "market": null,
+      "first_mention_date": "19 Nov 2026",
+      "price_at_first_mention": 101.19,
+      "pct_change_since_rec": -3.6,
+      "market": {
+        "ticker": "ORCL",
+        "name": "Oracle Corporation",
+        "currency": "USD",
+        "sector": "Technology",
+        "industry": "Software - Infrastructure",
+        "market_cap": 304038871040,
+        "current_price": 97.52,
+        "daily_change_pct": -9.44,
+        "month_change_pct": -15.32,
+        "week52_high": 250.25,
+        "week52_high_date": "01 Jun 2026",
+        "week52_low": 96.66,
+        "week52_low_date": "04 Dec 2026",
+        "rsi": 35.2,
+        "rsi_label": "neutral",
+        "ma50": 125.19,
+        "ma200": 150.1,
+        "ma_signal": "death_cross",
+        "pe_trailing": 15.285266,
+        "pe_forward": 8.818308,
+        "peg_ratio": 2.68,
+        "revenue_growth": 0.296,
+        "earnings_growth": 0.545,
+        "free_cashflow": -45853626368,
+        "profit_margins": 0.2636,
+        "debt_to_equity": 251.716,
+        "beta": 1.813,
+        "short_percent": 0.026800001,
+        "dividend_yield": 2.05,
+        "analyst_buy": 35,
+        "analyst_hold": 7,
+        "analyst_sell": 1,
+        "analyst_target": 236.18,
+        "analyst_upside_pct": 142.2,
+        "earnings_date": null,
+        "earnings_days": null
+      },
       "buys": [
-        {
-          "channel": "Mr. FIRED Up Wealth",
-          "title": "Why I'm Buying This Stock Market Crash, Best Stocks to Buy Now!",
-          "url": "https://www.youtube.com/watch?v=K6uRyW2JK5A",
-          "upload_date": "20261105",
-          "date_label": "05 Nov 2026",
-          "ticker": "ORCL",
-          "company_name": "Oracle Corporation",
-          "reason": "Long-term conviction play despite current struggles. Creator owns stock and continues buying at depressed levels. Believes hyperscalers will ultimately be winners in AI buildout, with Oracle eventually falling into that category. Creator has worked in the space for 10 years and understands the company fundamentally. Positioned for 2-3 year DCA accumulation strategy despite current unpopularity.",
-          "when_to_buy": "Creator buying at current depressed levels ($113 area); planning to DCA into weakness over 2-3 years",
-          "target_price": null,
-          "cautions": "Currently burning significant cash which makes it unfashionable. Stock could go below $100 before recovery. Not recommended if you need near-term gains. Requires conviction and long holding period. Company is still unprofitable/cash flow negative, making it vulnerable in downturns."
-        },
         {
           "channel": "Mr. FIRED Up Wealth",
           "title": "Why I'm Buying These 10 Stocks! Best Stocks to Buy Now!",
@@ -8477,31 +7868,6 @@
         }
       ],
       "description": "Cloud-based enterprise software and database systems"
-    },
-    {
-      "ticker": "PALANTIR",
-      "company_name": "Palantir Technologies Inc.",
-      "buy_count": 0,
-      "avoid_count": 1,
-      "first_mention_date": "05 Nov 2026",
-      "price_at_first_mention": null,
-      "pct_change_since_rec": null,
-      "market": null,
-      "buys": [],
-      "avoids": [
-        {
-          "channel": "Mr. FIRED Up Wealth",
-          "title": "Why I'm Buying This Stock Market Crash, Best Stocks to Buy Now!",
-          "url": "https://www.youtube.com/watch?v=K6uRyW2JK5A",
-          "upload_date": "20261105",
-          "date_label": "05 Nov 2026",
-          "ticker": "PALANTIR",
-          "company_name": "Palantir Technologies Inc.",
-          "reason": "Creator mentions buying this stock at $10 as historical reference to his past successes, but provides no current recommendation or analysis. Used only as example of past winners.",
-          "risk": null
-        }
-      ],
-      "description": "Data integration and analysis software for defense intelligence"
     },
     {
       "ticker": "PALO",
@@ -8628,70 +7994,6 @@
       ],
       "avoids": [],
       "description": "Designs, builds, and operates data centres for enterprise AI workloads"
-    },
-    {
-      "ticker": "PENN",
-      "company_name": "Penguin Solutions",
-      "buy_count": 1,
-      "avoid_count": 0,
-      "first_mention_date": "05 Nov 2026",
-      "price_at_first_mention": 17.34,
-      "pct_change_since_rec": 7.2,
-      "market": {
-        "ticker": "PENN",
-        "name": "PENN Entertainment, Inc.",
-        "currency": "USD",
-        "sector": "Consumer Cyclical",
-        "industry": "Resorts & Casinos",
-        "market_cap": 2494435328,
-        "current_price": 18.58,
-        "daily_change_pct": 0.81,
-        "month_change_pct": 7.15,
-        "week52_high": 22.36,
-        "week52_high_date": "16 Jun 2026",
-        "week52_low": 11.65,
-        "week52_low_date": "17 Feb 2026",
-        "rsi": 58.5,
-        "rsi_label": "neutral",
-        "ma50": 16.55,
-        "ma200": 17.38,
-        "ma_signal": "death_cross",
-        "pe_trailing": null,
-        "pe_forward": 13.321193,
-        "peg_ratio": null,
-        "revenue_growth": 0.071,
-        "earnings_growth": null,
-        "free_cashflow": 140487504,
-        "profit_margins": -0.00125,
-        "debt_to_equity": 575.896,
-        "beta": 1.287,
-        "short_percent": 0.15010001,
-        "dividend_yield": 0.0,
-        "analyst_buy": 12,
-        "analyst_hold": 8,
-        "analyst_sell": 0,
-        "analyst_target": 23.53,
-        "analyst_upside_pct": 26.6,
-        "earnings_date": null,
-        "earnings_days": null
-      },
-      "buys": [
-        {
-          "channel": "Mr. FIRED Up Wealth",
-          "title": "Why I'm Buying This Stock Market Crash, Best Stocks to Buy Now!",
-          "url": "https://www.youtube.com/watch?v=K6uRyW2JK5A",
-          "upload_date": "20261105",
-          "date_label": "05 Nov 2026",
-          "ticker": "PENN",
-          "company_name": "Penguin Solutions",
-          "reason": "Small speculative position initiated in community portfolio. Treated as speculative play without high margin profiles, making it riskier. Creator grouped it with other potential opportunities during market selloff but emphasized it is not a highest conviction or highest quality stock.",
-          "when_to_buy": "Initiated small position during market crash but treated as opportunistic spec play, not strategic allocation",
-          "target_price": null,
-          "cautions": "Explicitly stated as speculative play without high margin profiles. Creator recommends focusing on highest quality, highest conviction stocks rather than building basket of spec stocks. Small position size appropriate (1-2% max)."
-        }
-      ],
-      "avoids": [],
-      "description": "Operates casinos, racetracks, and online sports betting platforms"
     },
     {
       "ticker": "PLTR",
@@ -9116,8 +8418,8 @@
         "analyst_buy": 28,
         "analyst_hold": 0,
         "analyst_sell": 0,
-        "analyst_target": 124.46,
-        "analyst_upside_pct": 1.5,
+        "analyst_target": 125.18,
+        "analyst_upside_pct": 2.1,
         "earnings_date": null,
         "earnings_days": null
       },
@@ -9671,31 +8973,6 @@
       ],
       "avoids": [],
       "description": "Exchange-traded fund tracking high-dividend U.S. company stocks"
-    },
-    {
-      "ticker": "SHIFT4",
-      "company_name": "Shift4 Payments Inc.",
-      "buy_count": 0,
-      "avoid_count": 1,
-      "first_mention_date": "05 Nov 2026",
-      "price_at_first_mention": null,
-      "pct_change_since_rec": null,
-      "market": null,
-      "buys": [],
-      "avoids": [
-        {
-          "channel": "CouchInvestor",
-          "title": "We Need To Honestly Talk About This Crash...",
-          "url": "https://www.youtube.com/watch?v=p2fpLPGrA5c",
-          "upload_date": "20261105",
-          "date_label": "05 Nov 2026",
-          "ticker": "SHIFT4",
-          "company_name": "Shift4 Payments Inc.",
-          "reason": "Q3 results landed in line with guidance at $648 million gross revenue (less network fees) but growth is slowing significantly. Net revenue only up 10%, and Q4 guidance implies just 3-5% growth. For fiscal 2027, the company is looking at mid to high single-digit growth, well below the 9-13% organic range previously discussed. CEO explicitly stated 'now is not the time for ambitious targets.' EBITDA margins between 45-46% are down from 46-47%, and Global Blue exits 2026 at around $50 million synergies versus the $70 million target. This appears to be transitioning from a growth story to a potential value trap.",
-          "risk": "Growth deceleration to single digits in 2027. This is no longer a growth story and appears to be a value trap. Mid-2027 acceleration is possible but not guaranteed. Company is also negatively impacted by Middle East conflict."
-        }
-      ],
-      "description": "Processes payments for online and in-person merchants"
     },
     {
       "ticker": "SHOP",
@@ -10319,7 +9596,7 @@
         "ma50": 15.14,
         "ma200": 16.83,
         "ma_signal": "death_cross",
-        "pe_trailing": 23.962961,
+        "pe_trailing": 23.527271,
         "pe_forward": 14.417185,
         "peg_ratio": 5.27,
         "revenue_growth": 0.439,
@@ -11021,33 +10298,6 @@
       "description": "General merchandise retailer selling apparel, food, electronics, and household goods"
     },
     {
-      "ticker": "TRANSMETICS",
-      "company_name": "Transmetics",
-      "buy_count": 1,
-      "avoid_count": 0,
-      "first_mention_date": "05 Nov 2026",
-      "price_at_first_mention": null,
-      "pct_change_since_rec": null,
-      "market": null,
-      "buys": [
-        {
-          "channel": "CouchInvestor",
-          "title": "BLOODBATH DAY! Iren (AAOI, NET) Earnings Call | Q3 2026 Breakdown",
-          "url": "https://www.youtube.com/watch?v=nDyrDwrSvdQ",
-          "upload_date": "20261105",
-          "date_label": "05 Nov 2026",
-          "ticker": "TRANSMETICS",
-          "company_name": "Transmetics",
-          "reason": "Transmetics crushed earnings with a revenue beat of 15% ($203M vs $177M expected) and an EPS beat of 60% ($0.46 vs $0.29 expected). The stock was up nearly 12% after hours. The company has been crushing earnings lately and appears to be executing well despite market volatility.",
-          "when_to_buy": null,
-          "target_price": null,
-          "cautions": "The stock had been hit pretty hard before earnings, suggesting significant prior pessimism was already priced in."
-        }
-      ],
-      "avoids": [],
-      "description": null
-    },
-    {
       "ticker": "TSLA",
       "company_name": "Tesla Inc.",
       "buy_count": 3,
@@ -11442,11 +10692,11 @@
     {
       "ticker": "VGT",
       "company_name": "Vanguard Information Technology ETF",
-      "buy_count": 3,
+      "buy_count": 2,
       "avoid_count": 0,
-      "first_mention_date": "05 Nov 2026",
-      "price_at_first_mention": 107.06,
-      "pct_change_since_rec": -1.6,
+      "first_mention_date": "24 Nov 2026",
+      "price_at_first_mention": 103.32,
+      "pct_change_since_rec": 1.9,
       "market": {
         "ticker": "VGT",
         "name": "Vanguard Information Tech ETF",
@@ -11486,19 +10736,6 @@
         "earnings_days": null
       },
       "buys": [
-        {
-          "channel": "Mr. FIRED Up Wealth",
-          "title": "Why I'm Buying This Stock Market Crash, Best Stocks to Buy Now!",
-          "url": "https://www.youtube.com/watch?v=K6uRyW2JK5A",
-          "upload_date": "20261105",
-          "date_label": "05 Nov 2026",
-          "ticker": "VGT",
-          "company_name": "Vanguard Information Technology ETF",
-          "reason": "Broad-based technology exposure allowing participation in multiple high-quality tech stocks during selloff. Creator made several buys in VGT during market crash as diversified way to add to technology exposure. Preferred to adding individual spec stocks during extreme fear environment.",
-          "when_to_buy": "Multiple buys initiated during market selloff; heavy accumulation during correction phase",
-          "target_price": null,
-          "cautions": "ETF down significantly in market correction. Subject to broad market sentiment and sector rotation. Not suitable for those wanting concentrated bets on specific companies."
-        },
         {
           "channel": "Ticker Symbol: YOU",
           "title": "What Jensen's Return to NVIDIA Means for Every Investor",
@@ -11634,8 +10871,8 @@
         "analyst_buy": 25,
         "analyst_hold": 4,
         "analyst_sell": 0,
-        "analyst_target": 323.12,
-        "analyst_upside_pct": 68.7,
+        "analyst_target": 321.29,
+        "analyst_upside_pct": 67.7,
         "earnings_date": null,
         "earnings_days": null
       },
@@ -11659,12 +10896,12 @@
     },
     {
       "ticker": "VST",
-      "company_name": "Vistra Corp.",
-      "buy_count": 2,
+      "company_name": "Vistra Corp",
+      "buy_count": 1,
       "avoid_count": 0,
-      "first_mention_date": "05 Nov 2026",
-      "price_at_first_mention": 112.89,
-      "pct_change_since_rec": 14.3,
+      "first_mention_date": "19 Nov 2026",
+      "price_at_first_mention": 115.25,
+      "pct_change_since_rec": 12.0,
       "market": {
         "ticker": "VST",
         "name": "Vistra Corp.",
@@ -11704,19 +10941,6 @@
         "earnings_days": null
       },
       "buys": [
-        {
-          "channel": "Mr. FIRED Up Wealth",
-          "title": "Why I'm Buying This Stock Market Crash, Best Stocks to Buy Now!",
-          "url": "https://www.youtube.com/watch?v=K6uRyW2JK5A",
-          "upload_date": "20261105",
-          "date_label": "05 Nov 2026",
-          "ticker": "VST",
-          "company_name": "Vistra Corp.",
-          "reason": "Attractive DGIF (Dividend Growth Income Formula) compounder trading significantly below fair value. Trading at $112 with buy zone targeted at $120 and below. Growing at 10% with 7.7% dividend yield and six years of dividend growth. Trading at 12.97 P/E with sector median at 19.52, showing relative undervaluation. High quality energy stock with nice dividend plus share price appreciation potential.",
-          "when_to_buy": "Buy zone $120 and below; red buy area ideally $100-$120 range; has earnings tomorrow",
-          "target_price": "Creator indicated previous target around $125 before selloff; now potentially lower given market correction",
-          "cautions": "Texas data center policy changes could impact demand for power generation, though creator believes impact is overdone. Stock could test lower to around $100. Earnings tomorrow could add further volatility. Creator acknowledges uncertainty around Texas policy but views as temporary delay rather than fundamental impairment to existing projects."
-        },
         {
           "channel": "Mr. FIRED Up Wealth",
           "title": "Why I'm Buying These 10 Stocks! Best Stocks to Buy Now!",

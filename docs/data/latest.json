@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T01:46:52.299991",
+  "generated_at": "2026-12-07T02:49:59.428353",
   "video_count": 138,
   "stock_count": 152,
   "stocks": [
@@ -1328,8 +1328,8 @@
         "analyst_buy": 38,
         "analyst_hold": 3,
         "analyst_sell": 1,
-        "analyst_target": 2070.73,
-        "analyst_upside_pct": 56.5,
+        "analyst_target": 2070.29,
+        "analyst_upside_pct": 56.4,
         "earnings_date": null,
         "earnings_days": null
       },

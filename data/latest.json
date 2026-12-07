@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-06T23:31:11.642226",
-  "video_count": 141,
-  "stock_count": 153,
+  "generated_at": "2026-12-07T00:43:44.827246",
+  "video_count": 138,
+  "stock_count": 152,
   "stocks": [
     {
       "ticker": "6752",
@@ -1328,8 +1328,8 @@
         "analyst_buy": 38,
         "analyst_hold": 3,
         "analyst_sell": 1,
-        "analyst_target": 2070.73,
-        "analyst_upside_pct": 56.5,
+        "analyst_target": 2071.86,
+        "analyst_upside_pct": 56.6,
         "earnings_date": null,
         "earnings_days": null
       },
@@ -4395,11 +4395,11 @@
     {
       "ticker": "INTC",
       "company_name": "Intel Corporation",
-      "buy_count": 1,
+      "buy_count": 0,
       "avoid_count": 1,
-      "first_mention_date": "06 Nov 2026",
-      "price_at_first_mention": 56.28,
-      "pct_change_since_rec": 4.0,
+      "first_mention_date": "24 Nov 2026",
+      "price_at_first_mention": 54.8,
+      "pct_change_since_rec": 6.8,
       "market": {
         "ticker": "INTC",
         "name": "Intel Corporation",
@@ -4438,21 +4438,7 @@
         "earnings_date": null,
         "earnings_days": null
       },
-      "buys": [
-        {
-          "channel": "FinTek",
-          "title": "Is Intel Stock Catching up in AI?",
-          "url": "https://www.youtube.com/watch?v=1UOGDvj6aHw",
-          "upload_date": "20261106",
-          "date_label": "06 Nov 2026",
-          "ticker": "INTC",
-          "company_name": "Intel Corporation",
-          "reason": "Intel operates in the AI hardware space and reported revenue up 25% year-over-year in their most recent earnings. More importantly, their data center and AI products specifically grew 59% in the past year, which could show significant payoff at the bottom line in a few years. Additionally, Intel recently partnered with Nvidia to jointly develop AI infrastructure, with Nvidia investing $5 billion into Intel as part of this deal, signaling confidence from a major industry player. The creator notes that Intel seems to be making the right choices today in positioning itself for AI growth.",
-          "when_to_buy": null,
-          "target_price": null,
-          "cautions": "The creator emphasizes that even though Intel seems to be making the right choices today, the payoff from these strategic moves will not materialize for quite a ways down the road, suggesting this is a longer-term investment thesis."
-        }
-      ],
+      "buys": [],
       "avoids": [
         {
           "channel": "Ticker Symbol: YOU",
@@ -6109,12 +6095,12 @@
     },
     {
       "ticker": "MU",
-      "company_name": "Micron Technology",
-      "buy_count": 16,
+      "company_name": "Micron Technology Inc.",
+      "buy_count": 15,
       "avoid_count": 0,
-      "first_mention_date": "06 Nov 2026",
-      "price_at_first_mention": 656.39,
-      "pct_change_since_rec": 10.8,
+      "first_mention_date": "07 Nov 2026",
+      "price_at_first_mention": 690.0,
+      "pct_change_since_rec": 5.4,
       "market": {
         "ticker": "MU",
         "name": "Micron Technology, Inc.",
@@ -6154,19 +6140,6 @@
         "earnings_days": null
       },
       "buys": [
-        {
-          "channel": "CouchInvestor",
-          "title": "The Worst Business in Tech Just Printed an 80% Margin",
-          "url": "https://www.youtube.com/watch?v=o3LCKjQRvzc",
-          "upload_date": "20261106",
-          "date_label": "06 Nov 2026",
-          "ticker": "MU",
-          "company_name": "Micron Technology",
-          "reason": "Micron runs the same playbook as SK Hynix with an 80.7% operating margin. Operating chief Manish Bhatia stated that over 75% of fiscal 2027 shipments are already committed. Like SK Hynix, Micron has converted from a spot market to a reservation book model with locked-in demand from AI customers needing HBM chips. The long-term supply agreements protect margins and reduce cyclicality through 2030.",
-          "when_to_buy": null,
-          "target_price": null,
-          "cautions": "Supply may eventually catch up, though current trajectory suggests demand will outrun supply through 2030."
-        },
         {
           "channel": "CouchInvestor",
           "title": "2027 Market Predictions: Here\u2019s What We\u2019re Actually Doing",
@@ -9140,33 +9113,6 @@
       ],
       "avoids": [],
       "description": "Semiconductor manufacturer producing memory chips and displays"
-    },
-    {
-      "ticker": "SK HYNIX",
-      "company_name": "SK Hynix",
-      "buy_count": 1,
-      "avoid_count": 0,
-      "first_mention_date": "06 Nov 2026",
-      "price_at_first_mention": null,
-      "pct_change_since_rec": null,
-      "market": null,
-      "buys": [
-        {
-          "channel": "CouchInvestor",
-          "title": "The Worst Business in Tech Just Printed an 80% Margin",
-          "url": "https://www.youtube.com/watch?v=o3LCKjQRvzc",
-          "upload_date": "20261106",
-          "date_label": "06 Nov 2026",
-          "ticker": "SK Hynix",
-          "company_name": "SK Hynix",
-          "reason": "SK Hynix just printed an 80% operating margin, up from 47% a year ago, on record revenue. The company has signed long-term supply agreements with 14 major customers covering more than half of its 2027 and 2028 capacity. AI broke the traditional boom-bust cycle of the memory chip business by creating demand for HBM (high bandwidth memory) that is hard to manufacture and requires years to build new factories. SK Hynix expects demand to outrun supply through 2030, converting the memory market from a volatile spot market to a reservation book model with locked-in demand and scarce supply.",
-          "when_to_buy": null,
-          "target_price": null,
-          "cautions": "Supply may eventually catch up, which could pressure margins, though the creator suggests this is unlikely in the near term given the difficulty of building HBM production capacity."
-        }
-      ],
-      "avoids": [],
-      "description": "Manufactures DRAM and NAND flash memory semiconductors"
     },
     {
       "ticker": "SKH",

@@ -42024,6 +42024,15 @@
       "processed_at": "2026-12-05T13:12:58.097035",
       "transcript_fails": 1,
       "last_reason": "error"
+    },
+    "1B-3zjSocsQ": {
+      "channel": "CouchInvestor",
+      "title": "Why Tesla's Robotaxi Only Has Two Seats",
+      "upload_date": "20261210",
+      "url": "https://www.youtube.com/watch?v=1B-3zjSocsQ",
+      "processed_at": "2026-12-13T00:00:14.989417",
+      "transcript_fails": 1,
+      "last_reason": "error"
     }
   },
   "channel_ids": {
@@ -42037,6 +42046,6 @@
   },
   "last_eval_week": "2026-W49",
   "alerts": {
-    "fallback": "2026-12-05T13:13:32.563220"
+    "fallback": "2026-12-13T00:00:15.149469"
   }
 }

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T10:16:47.931467",
+  "generated_at": "2026-12-14T11:19:37.888482",
   "video_count": 101,
   "stock_count": 133,
   "stocks": [
@@ -1210,8 +1210,8 @@
         "analyst_buy": 38,
         "analyst_hold": 3,
         "analyst_sell": 1,
-        "analyst_target": 2061.59,
-        "analyst_upside_pct": 57.0,
+        "analyst_target": 2016.8,
+        "analyst_upside_pct": 53.6,
         "earnings_date": null,
         "earnings_days": null
       },
@@ -2363,8 +2363,8 @@
         "analyst_buy": 24,
         "analyst_hold": 13,
         "analyst_sell": 2,
-        "analyst_target": 1109.06,
-        "analyst_upside_pct": 5.7,
+        "analyst_target": 1114.39,
+        "analyst_upside_pct": 6.2,
         "earnings_date": null,
         "earnings_days": null
       },
@@ -4035,8 +4035,8 @@
         "analyst_buy": 32,
         "analyst_hold": 3,
         "analyst_sell": 1,
-        "analyst_target": 36.63,
-        "analyst_upside_pct": 34.4,
+        "analyst_target": 36.69,
+        "analyst_upside_pct": 34.7,
         "earnings_date": null,
         "earnings_days": null
       },
@@ -4166,8 +4166,8 @@
         "analyst_buy": 20,
         "analyst_hold": 2,
         "analyst_sell": 0,
-        "analyst_target": 121.77,
-        "analyst_upside_pct": 35.1,
+        "analyst_target": 121.45,
+        "analyst_upside_pct": 34.8,
         "earnings_date": null,
         "earnings_days": null
       },
@@ -4484,8 +4484,8 @@
         "analyst_buy": 29,
         "analyst_hold": 6,
         "analyst_sell": 0,
-        "analyst_target": 352.07,
-        "analyst_upside_pct": 93.3,
+        "analyst_target": 348.57,
+        "analyst_upside_pct": 91.4,
         "earnings_date": null,
         "earnings_days": null
       },
@@ -5024,7 +5024,7 @@
         "ma200": 51.62,
         "ma_signal": "death_cross",
         "pe_trailing": null,
-        "pe_forward": 120.58874,
+        "pe_forward": 113.05436,
         "peg_ratio": null,
         "revenue_growth": 1.909,
         "earnings_growth": null,
@@ -8655,8 +8655,8 @@
         "analyst_buy": 3,
         "analyst_hold": 0,
         "analyst_sell": 0,
-        "analyst_target": 83.41,
-        "analyst_upside_pct": 86.3,
+        "analyst_target": 83.55,
+        "analyst_upside_pct": 86.6,
         "earnings_date": null,
         "earnings_days": null
       },

@@ -42033,6 +42033,17 @@
       "processed_at": "2026-12-13T00:00:14.989417",
       "transcript_fails": 1,
       "last_reason": "error"
+    },
+    "GQsgJ5__EVg": {
+      "channel": "CouchInvestor",
+      "title": "STOCKS GO GREEN! BOTTOM IS IN BEFORE MICRON EARNINGS?",
+      "upload_date": "20261216",
+      "url": "https://www.youtube.com/watch?v=GQsgJ5__EVg",
+      "processed_at": "2026-12-16T22:59:49.027792",
+      "transcript_fails": 1,
+      "last_reason": "unavailable",
+      "terminal": true,
+      "skipped": "no transcript"
     }
   },
   "channel_ids": {

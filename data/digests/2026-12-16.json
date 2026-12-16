@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T12:14:18.052386",
+  "generated_at": "2026-12-16T13:17:21.336574",
   "video_count": 98,
   "stock_count": 128,
   "stocks": [
@@ -1184,7 +1184,7 @@
         "analyst_buy": 38,
         "analyst_hold": 3,
         "analyst_sell": 1,
-        "analyst_target": 1973.97,
+        "analyst_target": 1974.39,
         "analyst_upside_pct": 55.2,
         "earnings_date": null,
         "earnings_days": null
@@ -1518,7 +1518,7 @@
         "ma200": 170.77,
         "ma_signal": "golden_cross",
         "pe_trailing": 41.204044,
-        "pe_forward": 14.282174,
+        "pe_forward": 14.282184,
         "peg_ratio": 6.84,
         "revenue_growth": 0.054,
         "earnings_growth": 0.486,
@@ -3830,8 +3830,8 @@
         "analyst_buy": 32,
         "analyst_hold": 3,
         "analyst_sell": 1,
-        "analyst_target": 36.59,
-        "analyst_upside_pct": 37.8,
+        "analyst_target": 36.53,
+        "analyst_upside_pct": 37.6,
         "earnings_date": null,
         "earnings_days": null
       },
@@ -8195,7 +8195,7 @@
         "analyst_buy": 3,
         "analyst_hold": 0,
         "analyst_sell": 0,
-        "analyst_target": 83.31,
+        "analyst_target": 83.32,
         "analyst_upside_pct": 92.0,
         "earnings_date": null,
         "earnings_days": null

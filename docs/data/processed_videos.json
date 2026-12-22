@@ -42044,6 +42044,15 @@
       "last_reason": "unavailable",
       "terminal": true,
       "skipped": "no transcript"
+    },
+    "4fvb5mQeFlc": {
+      "channel": "Mr. FIRED Up Wealth",
+      "title": "5 Stocks I\u2019m Buying After Earnings and Downgrades | Best Stocks to Buy Now!",
+      "upload_date": "20261210",
+      "url": "https://www.youtube.com/watch?v=4fvb5mQeFlc",
+      "processed_at": "2026-12-22T13:54:07.250723",
+      "transcript_fails": 1,
+      "last_reason": "error"
     }
   },
   "channel_ids": {
@@ -42057,6 +42066,6 @@
   },
   "last_eval_week": "2026-W49",
   "alerts": {
-    "fallback": "2026-12-13T00:00:15.149469"
+    "fallback": "2026-12-22T13:54:31.834059"
   }
 }

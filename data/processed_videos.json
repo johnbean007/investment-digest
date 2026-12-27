@@ -42062,6 +42062,15 @@
       "processed_at": "2026-12-24T00:37:58.646281",
       "transcript_fails": 1,
       "last_reason": "error"
+    },
+    "0fmjqAjptKk": {
+      "channel": "CouchInvestor",
+      "title": "The AI Stock I Never Thought Would Get This Cheap",
+      "upload_date": "20261224",
+      "url": "https://www.youtube.com/watch?v=0fmjqAjptKk",
+      "processed_at": "2026-12-26T23:15:12.322676",
+      "transcript_fails": 1,
+      "last_reason": "error"
     }
   },
   "channel_ids": {
@@ -42074,5 +42083,7 @@
     "FinTek": "UCxdWHEhEPiYhCADMrn4PdhQ"
   },
   "last_eval_week": "2026-W49",
-  "alerts": {}
+  "alerts": {
+    "fallback": "2026-12-26T23:15:16.061250"
+  }
 }

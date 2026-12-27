@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T16:41:32.890025",
+  "generated_at": "2026-12-27T17:44:16.510600",
   "video_count": 24,
   "stock_count": 68,
   "stocks": [
@@ -222,7 +222,7 @@
         "ma200": 458.08,
         "ma_signal": "golden_cross",
         "pe_trailing": 102.79915,
-        "pe_forward": 27.32568,
+        "pe_forward": 27.253344,
         "peg_ratio": 13.59,
         "revenue_growth": 0.447,
         "earnings_growth": 0.938,

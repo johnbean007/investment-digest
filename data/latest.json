@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-27T23:59:03.015641",
-  "video_count": 24,
-  "stock_count": 68,
+  "generated_at": "2026-12-28T01:01:18.229533",
+  "video_count": 19,
+  "stock_count": 63,
   "stocks": [
     {
       "ticker": "ACL",
@@ -197,9 +197,9 @@
     {
       "ticker": "AMD",
       "company_name": "Advanced Micro Devices",
-      "buy_count": 2,
+      "buy_count": 1,
       "avoid_count": 0,
-      "first_mention_date": "27 Nov 2026",
+      "first_mention_date": "29 Nov 2026",
       "price_at_first_mention": 424.54,
       "pct_change_since_rec": 13.3,
       "market": {
@@ -243,19 +243,6 @@
       "buys": [
         {
           "channel": "CouchInvestor",
-          "title": "If You Put $10,000 in These 10 Stocks in January, Here's What You'd Have",
-          "url": "https://www.youtube.com/watch?v=ehv5PkZLOaA",
-          "upload_date": "20261127",
-          "date_label": "27 Nov 2026",
-          "ticker": "AMD",
-          "company_name": "Advanced Micro Devices",
-          "reason": "Revenue up 42% year-over-year with operating cash flow up 66% and free cash flow up 55%. While not as cheap as Nvidia, AMD is less expensive than before and offers a good valuation opportunity. With the significant stock decline, forward PE is now much more attractive than the high trailing PE.",
-          "when_to_buy": null,
-          "target_price": null,
-          "cautions": "Not as cheap or undervalued as Nvidia, though still a decent opportunity. Last 12 months earnings are very high, but forward earnings are much lower."
-        },
-        {
-          "channel": "CouchInvestor",
           "title": "I Just Sold Half of a Long Term Position. Here's Why",
           "url": "https://www.youtube.com/watch?v=VMYAAk3YXxQ",
           "upload_date": "20261129",
@@ -274,9 +261,9 @@
     {
       "ticker": "AMZN",
       "company_name": "Amazon",
-      "buy_count": 3,
+      "buy_count": 2,
       "avoid_count": 0,
-      "first_mention_date": "27 Nov 2026",
+      "first_mention_date": "29 Nov 2026",
       "price_at_first_mention": 254.12,
       "pct_change_since_rec": 7.9,
       "market": {
@@ -318,19 +305,6 @@
         "earnings_days": null
       },
       "buys": [
-        {
-          "channel": "CouchInvestor",
-          "title": "If You Put $10,000 in These 10 Stocks in January, Here's What You'd Have",
-          "url": "https://www.youtube.com/watch?v=ehv5PkZLOaA",
-          "upload_date": "20261127",
-          "date_label": "27 Nov 2026",
-          "ticker": "AMZN",
-          "company_name": "Amazon",
-          "reason": "Revenue increased 15% over the last 12 months with operating cash flow up 29%. Despite heavy capex spending (up 79%), the company maintains strong profitability with operating cash flow of $168.3 billion. Valuation is attractive compared to historical levels. Amazon also owns a significant stake in Anthropic, which is now public and could provide upside in Q4 earnings. The creator suggests this is a name where investors can sleep well at night owning it going into 2027.",
-          "when_to_buy": null,
-          "target_price": null,
-          "cautions": "Company is currently free cash flow negative due to heavy AI capex investments, though operating cash flow remains strong and growing."
-        },
         {
           "channel": "CouchInvestor",
           "title": "I Just Sold Half of a Long Term Position. Here's Why",
@@ -517,9 +491,9 @@
     {
       "ticker": "AXON",
       "company_name": "Axon Enterprise",
-      "buy_count": 2,
+      "buy_count": 1,
       "avoid_count": 0,
-      "first_mention_date": "27 Nov 2026",
+      "first_mention_date": "29 Nov 2026",
       "price_at_first_mention": 363.48,
       "pct_change_since_rec": 21.2,
       "market": {
@@ -561,19 +535,6 @@
         "earnings_days": null
       },
       "buys": [
-        {
-          "channel": "CouchInvestor",
-          "title": "If You Put $10,000 in These 10 Stocks in January, Here's What You'd Have",
-          "url": "https://www.youtube.com/watch?v=ehv5PkZLOaA",
-          "upload_date": "20261127",
-          "date_label": "27 Nov 2026",
-          "ticker": "AXON",
-          "company_name": "Axon Enterprise",
-          "reason": "Revenue growth 34% year-over-year with operating cash flow up 18%. This is positioned as a defensive growth name that benefits from AI without being directly dependent on AI capex spending. The company has a growing ecosystem and should become more profitable in the future while returning value through share buybacks and appreciation. Good for investors seeking growth without direct AI capex exposure.",
-          "when_to_buy": null,
-          "target_price": null,
-          "cautions": "Trading at over 100x trailing PE and elevated forward PE, so it's expensive on absolute terms. Free cash flow was down 13%, showing some pressure. This is not a cheap name, just less expensive than before."
-        },
         {
           "channel": "CouchInvestor",
           "title": "I Just Sold Half of a Long Term Position. Here's Why",
@@ -1043,75 +1004,11 @@
       "description": "Designs and manufactures mixed-signal semiconductors and analog chips"
     },
     {
-      "ticker": "FICO",
-      "company_name": "Fair Isaac Corporation",
-      "buy_count": 1,
-      "avoid_count": 0,
-      "first_mention_date": "27 Nov 2026",
-      "price_at_first_mention": 708.57,
-      "pct_change_since_rec": -10.4,
-      "market": {
-        "ticker": "FICO",
-        "name": "Fair Isaac Corporation",
-        "currency": "USD",
-        "sector": "Technology",
-        "industry": "Software - Application",
-        "market_cap": 13580523520,
-        "current_price": 635.17,
-        "daily_change_pct": 1.59,
-        "month_change_pct": -9.24,
-        "week52_high": 1779.01,
-        "week52_high_date": "29 Dec 2025",
-        "week52_low": 586.05,
-        "week52_low_date": "30 Sep 2026",
-        "rsi": 43.5,
-        "rsi_label": "neutral",
-        "ma50": 695.48,
-        "ma200": 982.71,
-        "ma_signal": "death_cross",
-        "pe_trailing": 17.13434,
-        "pe_forward": 12.694922,
-        "peg_ratio": 0.79,
-        "revenue_growth": 0.274,
-        "earnings_growth": 0.265,
-        "free_cashflow": 843796608,
-        "profit_margins": 0.32939,
-        "debt_to_equity": null,
-        "beta": 1.329,
-        "short_percent": 0.1346,
-        "dividend_yield": 0.0,
-        "analyst_buy": 12,
-        "analyst_hold": 7,
-        "analyst_sell": 2,
-        "analyst_target": 779.33,
-        "analyst_upside_pct": 22.7,
-        "earnings_date": null,
-        "earnings_days": null
-      },
-      "buys": [
-        {
-          "channel": "CouchInvestor",
-          "title": "If You Put $10,000 in These 10 Stocks in January, Here's What You'd Have",
-          "url": "https://www.youtube.com/watch?v=ehv5PkZLOaA",
-          "upload_date": "20261127",
-          "date_label": "27 Nov 2026",
-          "ticker": "FICO",
-          "company_name": "Fair Isaac Corporation",
-          "reason": "While specific metrics were not detailed in the transcript, FICO was mentioned as being down 62% from 52-week highs and included in a list of potential opportunities. Creator indicates seven out of 16 names analyzed are down more than half, suggesting oversold conditions.",
-          "when_to_buy": null,
-          "target_price": null,
-          "cautions": "Stock is down 62% from 52-week highs, indicating significant market pressure."
-        }
-      ],
-      "avoids": [],
-      "description": "Provides credit scoring analytics and decision management software"
-    },
-    {
       "ticker": "GOOGL",
-      "company_name": "Alphabet",
-      "buy_count": 2,
+      "company_name": "Alphabet Inc.",
+      "buy_count": 1,
       "avoid_count": 1,
-      "first_mention_date": "27 Nov 2026",
+      "first_mention_date": "29 Nov 2026",
       "price_at_first_mention": 274.96,
       "pct_change_since_rec": 6.5,
       "market": {
@@ -1153,19 +1050,6 @@
         "earnings_days": null
       },
       "buys": [
-        {
-          "channel": "CouchInvestor",
-          "title": "If You Put $10,000 in These 10 Stocks in January, Here's What You'd Have",
-          "url": "https://www.youtube.com/watch?v=ehv5PkZLOaA",
-          "upload_date": "20261127",
-          "date_label": "27 Nov 2026",
-          "ticker": "GOOGL",
-          "company_name": "Alphabet",
-          "reason": "Revenue increased 22% year-over-year with operating cash flow up 19% despite capex more than doubling. Valuation is described as very favorable and undervalued. The creator explicitly states that going into 2027, most investors would sleep very well at night owning Alphabet. The company demonstrates strong underlying business fundamentals even while investing heavily in AI infrastructure.",
-          "when_to_buy": null,
-          "target_price": null,
-          "cautions": "Company is currently free cash flow negative due to heavy capex spending on AI infrastructure, though this is expected to improve as capex growth moderates."
-        },
         {
           "channel": "CouchInvestor",
           "title": "I Just Sold Half of a Long Term Position. Here's Why",
@@ -1258,70 +1142,6 @@
       ],
       "avoids": [],
       "description": "DevSecOps platform for software development lifecycle and deployment"
-    },
-    {
-      "ticker": "HOOD",
-      "company_name": "Robinhood Markets",
-      "buy_count": 1,
-      "avoid_count": 0,
-      "first_mention_date": "27 Nov 2026",
-      "price_at_first_mention": 67.92,
-      "pct_change_since_rec": 12.8,
-      "market": {
-        "ticker": "HOOD",
-        "name": "Robinhood Markets, Inc.",
-        "currency": "USD",
-        "sector": "Financial Services",
-        "industry": "Capital Markets",
-        "market_cap": 69013651456,
-        "current_price": 76.64,
-        "daily_change_pct": 1.16,
-        "month_change_pct": 16.51,
-        "week52_high": 126.74,
-        "week52_high_date": "23 Sep 2026",
-        "week52_low": 61.26,
-        "week52_low_date": "25 Nov 2026",
-        "rsi": 55.1,
-        "rsi_label": "neutral",
-        "ma50": 78.66,
-        "ma200": 90.11,
-        "ma_signal": "death_cross",
-        "pe_trailing": 35.31797,
-        "pe_forward": 24.237211,
-        "peg_ratio": 0.41,
-        "revenue_growth": 0.118,
-        "earnings_growth": -0.164,
-        "free_cashflow": null,
-        "profit_margins": 0.39040002,
-        "debt_to_equity": 223.775,
-        "beta": 2.571,
-        "short_percent": 0.0548,
-        "dividend_yield": 0.0,
-        "analyst_buy": 24,
-        "analyst_hold": 3,
-        "analyst_sell": 2,
-        "analyst_target": 115.81,
-        "analyst_upside_pct": 51.1,
-        "earnings_date": null,
-        "earnings_days": null
-      },
-      "buys": [
-        {
-          "channel": "CouchInvestor",
-          "title": "If You Put $10,000 in These 10 Stocks in January, Here's What You'd Have",
-          "url": "https://www.youtube.com/watch?v=ehv5PkZLOaA",
-          "upload_date": "20261127",
-          "date_label": "27 Nov 2026",
-          "ticker": "HOOD",
-          "company_name": "Robinhood Markets",
-          "reason": "Revenue growth 21% year-over-year (recently slowed to 12% in last quarter) with operating cash flow up 159% and free cash flow up 160%. Company is diversifying business model beyond just trading (savings accounts, retirement accounts, credit cards) to reduce cyclicality. Can profit from both high and low interest rate environments. Trading at more respectable PE multiples after decline from sky-high valuations.",
-          "when_to_buy": null,
-          "target_price": null,
-          "cautions": "Business is cyclical and sensitive to market conditions. Recent revenue growth has slowed to 12%. In bear markets, trading activity and growth company performance suffer. High interest rates help but could also hurt growth."
-        }
-      ],
-      "avoids": [],
-      "description": "Operates brokerage platform for stocks, ETFs, and crypto trading"
     },
     {
       "ticker": "ICE",
@@ -1456,7 +1276,7 @@
         "analyst_hold": 3,
         "analyst_sell": 1,
         "analyst_target": 36.76,
-        "analyst_upside_pct": 34.5,
+        "analyst_upside_pct": 34.6,
         "earnings_date": null,
         "earnings_days": null
       },
@@ -1851,9 +1671,9 @@
     {
       "ticker": "META",
       "company_name": "Meta Platforms",
-      "buy_count": 3,
+      "buy_count": 2,
       "avoid_count": 1,
-      "first_mention_date": "27 Nov 2026",
+      "first_mention_date": "29 Nov 2026",
       "price_at_first_mention": 628.96,
       "pct_change_since_rec": 17.2,
       "market": {
@@ -1895,19 +1715,6 @@
         "earnings_days": null
       },
       "buys": [
-        {
-          "channel": "CouchInvestor",
-          "title": "If You Put $10,000 in These 10 Stocks in January, Here's What You'd Have",
-          "url": "https://www.youtube.com/watch?v=ehv5PkZLOaA",
-          "upload_date": "20261127",
-          "date_label": "27 Nov 2026",
-          "ticker": "META",
-          "company_name": "Meta Platforms",
-          "reason": "Revenue up 28% year-over-year with operating cash flow up 24%. Despite heavy capex spending (up 66%), the company shows strong growth metrics. Valuation is described as quite undervalued compared to historical levels. The company is part of the AI ecosystem buildout with significant capital investments.",
-          "when_to_buy": null,
-          "target_price": null,
-          "cautions": "Company is currently free cash flow negative and expected to remain so through fiscal 2028 due to aggressive capex spending on AI and metaverse infrastructure."
-        },
         {
           "channel": "CouchInvestor",
           "title": "I Just Sold Half of a Long Term Position. Here's Why",
@@ -2196,9 +2003,9 @@
     {
       "ticker": "MU",
       "company_name": "Micron Technology",
-      "buy_count": 4,
+      "buy_count": 3,
       "avoid_count": 0,
-      "first_mention_date": "27 Nov 2026",
+      "first_mention_date": "29 Nov 2026",
       "price_at_first_mention": 646.95,
       "pct_change_since_rec": 17.5,
       "market": {
@@ -2240,19 +2047,6 @@
         "earnings_days": null
       },
       "buys": [
-        {
-          "channel": "CouchInvestor",
-          "title": "If You Put $10,000 in These 10 Stocks in January, Here's What You'd Have",
-          "url": "https://www.youtube.com/watch?v=ehv5PkZLOaA",
-          "upload_date": "20261127",
-          "date_label": "27 Nov 2026",
-          "ticker": "MU",
-          "company_name": "Micron Technology",
-          "reason": "Micron shows the most dramatic fundamentals with revenue up 256% year-over-year and operating cash flow up 411% year-over-year. Despite 94% capex growth, free cash flow has exploded. Trading at a trailing PE of 8x and forward PE of 3.3x versus a 10-year median of 15.7x provides extraordinary margin of safety. Even if the stock only returns to recent performance levels, it has significant upside potential. The creator describes the opportunity as very good with an exceptional margin of safety.",
-          "when_to_buy": null,
-          "target_price": null,
-          "cautions": "Creator describes Micron as either the most disconnected name on the street or one that bulls will get burned on over the next couple of years. This extreme valuation disconnect requires careful monitoring of fundamentals."
-        },
         {
           "channel": "CouchInvestor",
           "title": "I Just Sold Half of a Long Term Position. Here's Why",
@@ -2326,9 +2120,9 @@
     {
       "ticker": "NFLX",
       "company_name": "Netflix",
-      "buy_count": 3,
-      "avoid_count": 1,
-      "first_mention_date": "27 Nov 2026",
+      "buy_count": 2,
+      "avoid_count": 0,
+      "first_mention_date": "29 Nov 2026",
       "price_at_first_mention": 60.93,
       "pct_change_since_rec": 7.6,
       "market": {
@@ -2372,19 +2166,6 @@
       "buys": [
         {
           "channel": "CouchInvestor",
-          "title": "If You Put $10,000 in These 10 Stocks in January, Here's What You'd Have",
-          "url": "https://www.youtube.com/watch?v=ehv5PkZLOaA",
-          "upload_date": "20261127",
-          "date_label": "27 Nov 2026",
-          "ticker": "NFLX",
-          "company_name": "Netflix",
-          "reason": "Revenue growth 15% year-over-year with operating cash flow up 29% and free cash flow up 27%. Trading at 16.8x trailing PE and 16x forward PE versus a 10-year median of 56.1x, representing significant discount. Netflix is a highly profitable company with improving margins suitable as a defensive AI-unrelated play. This is an option for investors seeking lower-growth but profitable companies going into 2027.",
-          "when_to_buy": null,
-          "target_price": null,
-          "cautions": "Growth is slowing to low double digits (around 10-11% going forward) compared to historical rates. This is a defensive name, not a growth story."
-        },
-        {
-          "channel": "CouchInvestor",
           "title": "I Just Sold Half of a Long Term Position. Here's Why",
           "url": "https://www.youtube.com/watch?v=VMYAAk3YXxQ",
           "upload_date": "20261129",
@@ -2410,27 +2191,15 @@
           "cautions": null
         }
       ],
-      "avoids": [
-        {
-          "channel": "CouchInvestor",
-          "title": "If You Put $10,000 in These 10 Stocks in January, Here's What You'd Have",
-          "url": "https://www.youtube.com/watch?v=ehv5PkZLOaA",
-          "upload_date": "20261127",
-          "date_label": "27 Nov 2026",
-          "ticker": "NFLX",
-          "company_name": "Netflix",
-          "reason": "Actually not recommended to avoid but positioned as a defensive, lower-growth option. If seeking pure AI growth exposure, Netflix is not relevant. Growth is slowing to only 10-11% prospectively versus its historical rates.",
-          "risk": null
-        }
-      ],
+      "avoids": [],
       "description": "Produces and streams television series, films, and games"
     },
     {
       "ticker": "NVDA",
       "company_name": "Nvidia Corporation",
-      "buy_count": 5,
+      "buy_count": 4,
       "avoid_count": 0,
-      "first_mention_date": "27 Nov 2026",
+      "first_mention_date": "29 Nov 2026",
       "price_at_first_mention": 150.49,
       "pct_change_since_rec": -5.8,
       "market": {
@@ -2472,19 +2241,6 @@
         "earnings_days": null
       },
       "buys": [
-        {
-          "channel": "CouchInvestor",
-          "title": "If You Put $10,000 in These 10 Stocks in January, Here's What You'd Have",
-          "url": "https://www.youtube.com/watch?v=ehv5PkZLOaA",
-          "upload_date": "20261127",
-          "date_label": "27 Nov 2026",
-          "ticker": "NVDA",
-          "company_name": "Nvidia Corporation",
-          "reason": "Revenue up 93% year-over-year with operating cash flow up 91% and free cash flow up 92%. Nvidia is described as a very profitable and very cheap company on paper. Unlike competitors, Nvidia has positive and growing free cash flow while others are negative, making it a clear beneficiary of the AI infrastructure buildout without the capex drag.",
-          "when_to_buy": null,
-          "target_price": null,
-          "cautions": "Stock experienced a hit due to Jensen Huang situation, but valuation remains attractive even after decline."
-        },
         {
           "channel": "Jose Najarro Stocks",
           "title": "If You Own Nvidia Stock ... GET READY!!",
@@ -2565,146 +2321,6 @@
         }
       ],
       "description": null
-    },
-    {
-      "ticker": "ORCL",
-      "company_name": "Oracle",
-      "buy_count": 1,
-      "avoid_count": 1,
-      "first_mention_date": "27 Nov 2026",
-      "price_at_first_mention": 107.13,
-      "pct_change_since_rec": 12.1,
-      "market": {
-        "ticker": "ORCL",
-        "name": "Oracle Corporation",
-        "currency": "USD",
-        "sector": "Technology",
-        "industry": "Software - Infrastructure",
-        "market_cap": 376859230208,
-        "current_price": 120.04,
-        "daily_change_pct": 1.88,
-        "month_change_pct": 15.56,
-        "week52_high": 250.25,
-        "week52_high_date": "01 Jun 2026",
-        "week52_low": 92.27,
-        "week52_low_date": "07 Dec 2026",
-        "rsi": 58.2,
-        "rsi_label": "neutral",
-        "ma50": 116.85,
-        "ma200": 147.31,
-        "ma_signal": "death_cross",
-        "pe_trailing": 20.484642,
-        "pe_forward": 11.044844,
-        "peg_ratio": 1.85,
-        "revenue_growth": 0.376,
-        "earnings_growth": -0.248,
-        "free_cashflow": -53859749888,
-        "profit_margins": 0.22804001,
-        "debt_to_equity": 229.895,
-        "beta": 1.813,
-        "short_percent": 0.027999999,
-        "dividend_yield": 1.67,
-        "analyst_buy": 35,
-        "analyst_hold": 7,
-        "analyst_sell": 1,
-        "analyst_target": 204.25,
-        "analyst_upside_pct": 70.2,
-        "earnings_date": null,
-        "earnings_days": null
-      },
-      "buys": [
-        {
-          "channel": "CouchInvestor",
-          "title": "If You Put $10,000 in These 10 Stocks in January, Here's What You'd Have",
-          "url": "https://www.youtube.com/watch?v=ehv5PkZLOaA",
-          "upload_date": "20261127",
-          "date_label": "27 Nov 2026",
-          "ticker": "ORCL",
-          "company_name": "Oracle",
-          "reason": "Revenue up 22% year-over-year with operating cash flow surging 118% year-over-year while capex is up 176%. Valuation looks extremely cheap, trading at low multiples. Management has guided to returning to positive free cash flow in the second half of fiscal 2028 and generating $30 billion or more of free cash flow in fiscal 2029. If this materializes, even the debt concerns will dissipate over time.",
-          "when_to_buy": null,
-          "target_price": null,
-          "cautions": "Company currently has debt issues and negative free cash flow, though management's guidance suggests this will reverse soon. Stock has not yet reported quarterly earnings for the current season."
-        }
-      ],
-      "avoids": [
-        {
-          "channel": "CouchInvestor",
-          "title": "If You Put $10,000 in These 10 Stocks in January, Here's What You'd Have",
-          "url": "https://www.youtube.com/watch?v=ehv5PkZLOaA",
-          "upload_date": "20261127",
-          "date_label": "27 Nov 2026",
-          "ticker": "ORCL",
-          "company_name": "Oracle",
-          "reason": "While fundamentals are strong, there are debt issues that could concern some investors. Additionally, company has not yet reported quarterly figures and stock is down 46.7% year-to-date. Creator adds caveat to only consider this if setting debt issues aside.",
-          "risk": "Debt issues could impact credit profile if free cash flow guidance is not achieved. Down 46.7% YTD."
-        }
-      ],
-      "description": "Cloud-based enterprise software and database systems"
-    },
-    {
-      "ticker": "PLTR",
-      "company_name": "Palantir Technologies",
-      "buy_count": 1,
-      "avoid_count": 0,
-      "first_mention_date": "27 Nov 2026",
-      "price_at_first_mention": 172.17,
-      "pct_change_since_rec": 20.9,
-      "market": {
-        "ticker": "PLTR",
-        "name": "Palantir Technologies Inc.",
-        "currency": "USD",
-        "sector": "Technology",
-        "industry": "Software - Infrastructure",
-        "market_cap": 501561032704,
-        "current_price": 208.16,
-        "daily_change_pct": 0.16,
-        "month_change_pct": 27.24,
-        "week52_high": 212.94,
-        "week52_high_date": "12 Oct 2026",
-        "week52_low": 106.37,
-        "week52_low_date": "25 Jun 2026",
-        "rsi": 68.7,
-        "rsi_label": "neutral",
-        "ma50": 180.58,
-        "ma200": 158.92,
-        "ma_signal": "golden_cross",
-        "pe_trailing": 139.7047,
-        "pe_forward": 81.79497,
-        "peg_ratio": 1.41,
-        "revenue_growth": 0.959,
-        "earnings_growth": 1.444,
-        "free_cashflow": 2652487680,
-        "profit_margins": 0.50343,
-        "debt_to_equity": 1.986,
-        "beta": 1.637,
-        "short_percent": 0.0234,
-        "dividend_yield": 0.0,
-        "analyst_buy": 20,
-        "analyst_hold": 9,
-        "analyst_sell": 2,
-        "analyst_target": 224.84,
-        "analyst_upside_pct": 8.0,
-        "earnings_date": null,
-        "earnings_days": null
-      },
-      "buys": [
-        {
-          "channel": "CouchInvestor",
-          "title": "If You Put $10,000 in These 10 Stocks in January, Here's What You'd Have",
-          "url": "https://www.youtube.com/watch?v=ehv5PkZLOaA",
-          "upload_date": "20261127",
-          "date_label": "27 Nov 2026",
-          "ticker": "PLTR",
-          "company_name": "Palantir Technologies",
-          "reason": "Revenue up 87% year-over-year with operating cash flow up 125% and free cash flow up 126%. This is positioned as an AI winner with a super profitable business model featuring positive free cash flow, which distinguishes it from other expensive AI names. The company offers a way to play the AI winner story without paying for negative free cash flow. While forward PE is expensive, it's less expensive than before.",
-          "when_to_buy": null,
-          "target_price": null,
-          "cautions": "Forward PE valuation is still expensive, so this is for investors willing to pay a premium for growth and profitability."
-        }
-      ],
-      "avoids": [],
-      "description": "Data integration and analysis software for defense intelligence"
     },
     {
       "ticker": "QCOM",
@@ -3089,70 +2705,6 @@
       "description": "Small and medium-class launch and spacecraft services"
     },
     {
-      "ticker": "SHOP",
-      "company_name": "Shopify",
-      "buy_count": 1,
-      "avoid_count": 0,
-      "first_mention_date": "27 Nov 2026",
-      "price_at_first_mention": 141.78,
-      "pct_change_since_rec": 27.0,
-      "market": {
-        "ticker": "SHOP",
-        "name": "Shopify Inc.",
-        "currency": "USD",
-        "sector": "Technology",
-        "industry": "Software - Application",
-        "market_cap": 231561101312,
-        "current_price": 179.99,
-        "daily_change_pct": 0.85,
-        "month_change_pct": 34.93,
-        "week52_high": 184.5,
-        "week52_high_date": "24 Dec 2026",
-        "week52_low": 94.0,
-        "week52_low_date": "14 May 2026",
-        "rsi": 70.4,
-        "rsi_label": "overbought",
-        "ma50": 154.95,
-        "ma200": 134.21,
-        "ma_signal": "golden_cross",
-        "pe_trailing": 110.42332,
-        "pe_forward": 72.9925,
-        "peg_ratio": 3.75,
-        "revenue_growth": 0.316,
-        "earnings_growth": 0.795,
-        "free_cashflow": 1640999936,
-        "profit_margins": 0.15007,
-        "debt_to_equity": 1.475,
-        "beta": 2.678,
-        "short_percent": 0.0297,
-        "dividend_yield": 0.0,
-        "analyst_buy": 43,
-        "analyst_hold": 11,
-        "analyst_sell": 1,
-        "analyst_target": 177.72,
-        "analyst_upside_pct": -1.3,
-        "earnings_date": null,
-        "earnings_days": null
-      },
-      "buys": [
-        {
-          "channel": "CouchInvestor",
-          "title": "If You Put $10,000 in These 10 Stocks in January, Here's What You'd Have",
-          "url": "https://www.youtube.com/watch?v=ehv5PkZLOaA",
-          "upload_date": "20261127",
-          "date_label": "27 Nov 2026",
-          "ticker": "SHOP",
-          "company_name": "Shopify",
-          "reason": "Revenue growth 32% year-over-year with operating cash flow up 39% and free cash flow up 40%. This is a less expensive name than before while maintaining strong profitability. Investors still pay a premium valuation compared to the 10-year median, but the high-quality business fundamentals justify consideration for growth-oriented portfolios.",
-          "when_to_buy": null,
-          "target_price": null,
-          "cautions": "Still trading at a premium valuation relative to both 10-year median and mean, so this is for investors comfortable paying for growth."
-        }
-      ],
-      "avoids": [],
-      "description": "E-commerce platform and tools for merchants"
-    },
-    {
       "ticker": "SK",
       "company_name": "SK Hynix",
       "buy_count": 1,
@@ -3399,9 +2951,9 @@
     {
       "ticker": "SOFI",
       "company_name": "SoFi Technologies",
-      "buy_count": 2,
+      "buy_count": 1,
       "avoid_count": 0,
-      "first_mention_date": "27 Nov 2026",
+      "first_mention_date": "29 Nov 2026",
       "price_at_first_mention": 13.37,
       "pct_change_since_rec": -0.1,
       "market": {
@@ -3443,19 +2995,6 @@
         "earnings_days": null
       },
       "buys": [
-        {
-          "channel": "CouchInvestor",
-          "title": "If You Put $10,000 in These 10 Stocks in January, Here's What You'd Have",
-          "url": "https://www.youtube.com/watch?v=ehv5PkZLOaA",
-          "upload_date": "20261127",
-          "date_label": "27 Nov 2026",
-          "ticker": "SOFI",
-          "company_name": "SoFi Technologies",
-          "reason": "Despite taking a huge hit, revenue still increased 27% year-over-year with operating cash flow up 38% and free cash flow up 39%. Trailing PE of 19.3x, forward PE of 16.3x (fiscal estimates), and 14.7x (street estimates) versus 10-year median of 50x represents significant discount. The business model is sound and management has provided guidance for 2027 that looks impressive. The company benefits from high interest rate environments.",
-          "when_to_buy": null,
-          "target_price": null,
-          "cautions": "Company has faced political pressure and business model concerns, though fundamentals remain solid. High interest rate environment is favorable, but rates could decline. Stock has declined significantly from 52-week highs."
-        },
         {
           "channel": "CouchInvestor",
           "title": "I Just Sold Half of a Long Term Position. Here's Why",
@@ -3642,7 +3181,7 @@
         "analyst_buy": 3,
         "analyst_hold": 0,
         "analyst_sell": 0,
-        "analyst_target": 83.68,
+        "analyst_target": 83.69,
         "analyst_upside_pct": 82.6,
         "earnings_date": null,
         "earnings_days": null
@@ -3667,12 +3206,12 @@
     },
     {
       "ticker": "TSLA",
-      "company_name": "Tesla",
-      "buy_count": 2,
+      "company_name": "Tesla Inc.",
+      "buy_count": 1,
       "avoid_count": 0,
-      "first_mention_date": "27 Nov 2026",
-      "price_at_first_mention": 400.0,
-      "pct_change_since_rec": -1.6,
+      "first_mention_date": "30 Nov 2026",
+      "price_at_first_mention": 413.73,
+      "pct_change_since_rec": -4.9,
       "market": {
         "ticker": "TSLA",
         "name": "Tesla, Inc.",
@@ -3712,19 +3251,6 @@
         "earnings_days": null
       },
       "buys": [
-        {
-          "channel": "CouchInvestor",
-          "title": "If You Put $10,000 in These 10 Stocks in January, Here's What You'd Have",
-          "url": "https://www.youtube.com/watch?v=ehv5PkZLOaA",
-          "upload_date": "20261127",
-          "date_label": "27 Nov 2026",
-          "ticker": "TSLA",
-          "company_name": "Tesla",
-          "reason": "Stock is down only 15.5% year-to-date, outperforming the broader market decline among big tech names. This suggests relative resilience compared to other large-cap tech stocks.",
-          "when_to_buy": null,
-          "target_price": null,
-          "cautions": "While less negative than some peers, still down year-to-date. Creator did not provide detailed fundamental analysis or strong endorsement of the stock."
-        },
         {
           "channel": "FinTek",
           "title": "The Smart Money Just Doubled Down",
@@ -3809,9 +3335,9 @@
     {
       "ticker": "UBER",
       "company_name": "Uber Technologies",
-      "buy_count": 2,
+      "buy_count": 1,
       "avoid_count": 0,
-      "first_mention_date": "27 Nov 2026",
+      "first_mention_date": "29 Nov 2026",
       "price_at_first_mention": 66.63,
       "pct_change_since_rec": -7.4,
       "market": {
@@ -3853,19 +3379,6 @@
         "earnings_days": null
       },
       "buys": [
-        {
-          "channel": "CouchInvestor",
-          "title": "If You Put $10,000 in These 10 Stocks in January, Here's What You'd Have",
-          "url": "https://www.youtube.com/watch?v=ehv5PkZLOaA",
-          "upload_date": "20261127",
-          "date_label": "27 Nov 2026",
-          "ticker": "UBER",
-          "company_name": "Uber Technologies",
-          "reason": "Revenue growth 14% year-over-year with operating cash flow up 20% and free cash flow up 20%. The business appears stronger by the year despite concerns about autonomous vehicles. Trading at 37.7x trailing PE and 15x forward PE versus 18x 10-year median, representing decent value. This is a profitable, growing name that is under pressure but has solid fundamentals.",
-          "when_to_buy": null,
-          "target_price": null,
-          "cautions": "Stock is under pressure due to: (1) significant acquisition activity, and (2) concerns about whether autonomous vehicles will destroy or strengthen the business. The UK business change artificially depresses the revenue growth rate figure."
-        },
         {
           "channel": "CouchInvestor",
           "title": "I Just Sold Half of a Long Term Position. Here's Why",

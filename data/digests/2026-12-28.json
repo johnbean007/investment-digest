@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T02:03:38.163220",
+  "generated_at": "2026-12-28T03:05:56.152874",
   "video_count": 19,
   "stock_count": 63,
   "stocks": [
@@ -1275,8 +1275,8 @@
         "analyst_buy": 32,
         "analyst_hold": 3,
         "analyst_sell": 1,
-        "analyst_target": 36.7,
-        "analyst_upside_pct": 34.3,
+        "analyst_target": 36.75,
+        "analyst_upside_pct": 34.5,
         "earnings_date": null,
         "earnings_days": null
       },
@@ -3181,8 +3181,8 @@
         "analyst_buy": 3,
         "analyst_hold": 0,
         "analyst_sell": 0,
-        "analyst_target": 83.54,
-        "analyst_upside_pct": 82.3,
+        "analyst_target": 83.52,
+        "analyst_upside_pct": 82.2,
         "earnings_date": null,
         "earnings_days": null
       },

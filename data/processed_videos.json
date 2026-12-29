@@ -42071,6 +42071,15 @@
       "processed_at": "2026-12-26T23:15:12.322676",
       "transcript_fails": 1,
       "last_reason": "error"
+    },
+    "PHIhv_uflDo": {
+      "channel": "CouchInvestor",
+      "title": "Yandex Said No to Google's $130 Million",
+      "upload_date": "20261229",
+      "url": "https://www.youtube.com/watch?v=PHIhv_uflDo",
+      "processed_at": "2026-12-29T16:02:32.912603",
+      "transcript_fails": 1,
+      "last_reason": "error"
     }
   },
   "channel_ids": {
@@ -42084,6 +42093,6 @@
   },
   "last_eval_week": "2026-W49",
   "alerts": {
-    "fallback": "2026-12-26T23:15:16.061250"
+    "fallback": "2026-12-29T16:02:41.837150"
   }
 }

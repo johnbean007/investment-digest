@@ -1,0 +1,32 @@
+{
+  "generated_at": "2027-01-01T19:19:53.152437",
+  "video_count": 4,
+  "stock_count": 1,
+  "stocks": [
+    {
+      "ticker": "ANTHROPIC",
+      "company_name": "Anthropic",
+      "buy_count": 0,
+      "avoid_count": 1,
+      "first_mention_date": "02 Dec 2026",
+      "price_at_first_mention": null,
+      "pct_change_since_rec": null,
+      "market": null,
+      "buys": [],
+      "avoids": [
+        {
+          "channel": "FinTek",
+          "title": "Michael Burry\u2019s Warning for Anthropic Stock",
+          "url": "https://www.youtube.com/watch?v=rYA0FvKCA7Q",
+          "upload_date": "20261202",
+          "date_label": "02 Dec 2026",
+          "ticker": "ANTHROPIC",
+          "company_name": "Anthropic",
+          "reason": "Anthropic spent approximately $18.8 billion on computing and infrastructure in the first nine months of 2026 while earning $33.2 billion in revenue, meaning 57 cents of every dollar earned goes directly toward computer costs. The company has contractual agreements that require them to pay for computing resources regardless of whether they actually utilize them, creating a fixed cost burden that becomes problematic if AI demand lessens or grows slower than expected.",
+          "risk": "Structural cost burden and demand risk could significantly impact profitability if AI adoption slows"
+        }
+      ],
+      "description": "AI safety research company behind the Claude language models"
+    }
+  ]
+}

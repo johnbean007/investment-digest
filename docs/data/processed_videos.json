@@ -42080,6 +42080,15 @@
       "processed_at": "2026-12-29T16:02:32.912603",
       "transcript_fails": 1,
       "last_reason": "error"
+    },
+    "9BOXqw8E4FE": {
+      "channel": "Mr. FIRED Up Wealth",
+      "title": "I Already Bought Heavy, What's Next for the Stock Market, Best Stocks to Buy Now!",
+      "upload_date": "20261203",
+      "url": "https://www.youtube.com/watch?v=9BOXqw8E4FE",
+      "processed_at": "2027-01-01T19:19:32.136528",
+      "transcript_fails": 1,
+      "last_reason": "error"
     }
   },
   "channel_ids": {
@@ -42093,6 +42102,6 @@
   },
   "last_eval_week": "2026-W49",
   "alerts": {
-    "fallback": "2026-12-29T16:02:41.837150"
+    "fallback": "2027-01-01T19:19:51.911861"
   }
 }
